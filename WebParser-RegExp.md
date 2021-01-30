@@ -6,7 +6,7 @@ RegExp=(?s)^.*$
 ```
 
 ### `.*` and `.+` are greedy by defaut.
-Test string `ABCDEFG` by <https://regex101.com/>  
+Test string `ABCDE` by <https://regex101.com/>  
 |RegExp|-|match|steps|
 |:--|:--:|:--|:--:|
 |`.*`|greedy|`ABCDE`|2|
