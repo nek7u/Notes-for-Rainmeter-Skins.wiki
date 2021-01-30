@@ -1,4 +1,4 @@
 #### WebParser measure  
-- [RegExp](https://github.com/nek7u/Notes-Rainmeter/wiki/WebParser-RegExp)
-- [WebParser v.s. curl.exe](https://github.com/nek7u/Notes-Rainmeter/wiki/WebParser-v.s.-curl.exe)
+- [RegExp](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/WebParser-RegExp)
+- [WebParser v.s. curl.exe](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/WebParser-v.s.-curl.exe)
 
