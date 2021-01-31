@@ -5,7 +5,7 @@ URL=https://example.com/
 RegExp=(?s)^.*$
 ```
 
-### `.*` and `.+` are greedy by defaut.
+### `.*` and `.+` are greedy by default.
 Test string `ABCDE` by <https://regex101.com/>  
 |RegExp|-|match|steps|
 |:--|:--:|:--|:--:|
