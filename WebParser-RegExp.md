@@ -67,7 +67,7 @@ xyz
 
 > Steps by step **Regex debugger** on [https://regex101.com/](https://regex101.com/)  
 
-Basically, it desn't required to use the capture expression `()` in the WebParser measure to get the all strings.  
+Basically, it desn't be required to use the capture expression `()` in the WebParser measure to get the all strings.  
 `(?s)^.*$` and `^[\s\S]*$` are faster than others.
 ```ini
 [MeasureParent]
