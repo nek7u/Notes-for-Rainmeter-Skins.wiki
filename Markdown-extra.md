@@ -5,10 +5,10 @@
 
 <kbd>right-click</kbd>
 
-<img src="https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/FeedMoe_preview.png" alt="left" align="right" width="256" height="96">  
+<img src="https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/FeedMoe_preview.png" alt="left" align="left" width="256" height="96">  
 
 ```markdown
-<img src="https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/FeedMoe_preview.png" alt="left" align="right" width="256" height="96">
+<img src="https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/FeedMoe_preview.png" alt="left" align="left" width="256" height="96">
 ```
 
 
