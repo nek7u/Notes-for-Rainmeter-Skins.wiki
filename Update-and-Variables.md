@@ -40,3 +40,7 @@ LeftMouseUpAction=[!Log "#CURRENTSECTION# | Click | #*VAR*#=#VAR#, [#*VAR*]=[#VA
 MouseScrollUpAction=[!SetVariable VAR "([#VAR]+1)"][!Log "#CURRENTSECTION# | ScrollUp | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"]
 MouseScrollDownAction=[!SetVariable VAR "([#VAR]-1)"][!Log "#CURRENTSECTION# | ScrollDown | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"]
 ```
+
+> [Update](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Update) - Rainmeter Docs  
+> [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/) - Rainmeter Docs  
+> [Mouse Actions](https://docs.rainmeter.net/manual/mouse-actions/) - Rainmeter Docs  
