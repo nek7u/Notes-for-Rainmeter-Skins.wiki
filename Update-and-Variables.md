@@ -1,0 +1,42 @@
+```ini
+[Rainmeter]
+;Update=1000
+Update=-1
+DefaultUpdateDivider=-1
+AccurateText=1
+OnRefreshAction=[!About Log]
+
+[Variables]
+VAR=0
+
+[Style1]
+X=4R
+Antialias=1
+FontFace=Courier New
+FontSize=48
+DynamicVariables=1
+SolidColor=EFEFEFFF
+FontColor=171717FF
+Text=#VAR#
+
+[Meter1]
+Meter=String
+MeterStyle=Style1
+LeftMouseUpAction=[!Log "#CURRENTSECTION# | Click | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"]
+MouseScrollUpAction=[!SetVariable VAR "(#VAR#+1)"][!Log "#CURRENTSECTION# | ScrollUp | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"]
+MouseScrollDownAction=[!SetVariable VAR "(#VAR#-1)"][!Log "#CURRENTSECTION# | ScrollDown | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"]
+
+[Meter2]
+Meter=String
+MeterStyle=Style1
+LeftMouseUpAction=[!Log "#CURRENTSECTION# | Click | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"]
+MouseScrollUpAction=[!SetVariable VAR "(#VAR#+1)"][!Log "#CURRENTSECTION# | ScrollUp | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"][!UpdateMeter #CURRENTSECTION#]
+MouseScrollDownAction=[!SetVariable VAR "(#VAR#-1)"][!Log "#CURRENTSECTION# | ScrollDown | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"][!UpdateMeter #CURRENTSECTION#]
+
+[Meter3]
+Meter=String
+MeterStyle=Style1
+LeftMouseUpAction=[!Log "#CURRENTSECTION# | Click | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"]
+MouseScrollUpAction=[!SetVariable VAR "([#VAR]+1)"][!Log "#CURRENTSECTION# | ScrollUp | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"]
+MouseScrollDownAction=[!SetVariable VAR "([#VAR]-1)"][!Log "#CURRENTSECTION# | ScrollDown | #*VAR*#=#VAR#, [#*VAR*]=[#VAR]"]
+```
