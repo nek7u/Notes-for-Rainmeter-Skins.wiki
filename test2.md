@@ -3,7 +3,7 @@
 
 ### sub-title
 
-To create an anchor to a heading in github flavored markdown. Add - characters between each word in the heading and wrap the value in parens (#some-markdown-heading) so your link should look like so:
+To create an anchor to a heading in github flavored markdown. Add - characters between each word in the heading and wrap the value in parens (#anchors-in-markdown) so your link should look like so:
 
 ここは本文です[^anchor]。
 文末に脚注を挿入する場合は、この例のように、句読点の前にアンカーを設置してください。
