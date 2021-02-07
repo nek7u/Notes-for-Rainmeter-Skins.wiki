@@ -58,7 +58,8 @@ Meter=String
 InlineSetting=Typography | code | index
 ```
 [Feature Tag](https://docs.microsoft.com/en-us/typography/opentype/spec/featurelist) - Microsoft Docs  
-[Feature Preview](https://helpx.adobe.com/fonts/user-guide.html/fonts/using/open-type-syntax.ug.html) - Adobe   
+[Feature Preview](https://helpx.adobe.com/fonts/user-guide.html/fonts/using/open-type-syntax.ug.html) - Adobe  
+[OpenType features](https://helpx.adobe.com/fonts/user-guide.html/fonts/using/open-type-syntax.ug.html) - Adobe  
 </details>
 
 
