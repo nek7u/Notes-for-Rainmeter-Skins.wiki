@@ -6,3 +6,20 @@
 
 
 
+#### Color
+[Color Tool](https://material.io/resources/color/) - Material Design  
+[contrast ratio](https://contrast-ratio.com/)
+
+|Hex|Num|Alpha|
+|---|---:|---:|
+|FF|255|100%|
+E6|230|90%|
+CC|204|80%|
+B3|179|70%|
+99|153|60%|
+80|128|50%|
+66|102|40%|
+4D|77|30%|
+33|51|20%|
+1A|26|10%|
+00|0|0%|
