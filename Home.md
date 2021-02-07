@@ -27,3 +27,14 @@ B3|179|70%|
 33|51|20%|
 1A|26|10%|
 00|0|0%|
+
+
+### Font
+[Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
+
+
+
+### Locale
+[Units of Measurement by lcid](https://source.chromium.org/chromium/chromium/src/+/master:third_party/icu/source/data/unit/en.txt)  
+[Date format by country](https://en.wikipedia.org/wiki/Date_format_by_country) - Wikipedia  
+[Terminology Serarch](https://www.microsoft.com/en-us/language/Search) - Microsoft  
