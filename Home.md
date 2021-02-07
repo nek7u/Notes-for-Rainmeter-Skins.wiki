@@ -92,3 +92,6 @@ Usage: curl [options...] <url>
 
 ### Data formats
 
+### Lua
+[Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
+[Online Lua](https://www.tutorialspoint.com/execute_lua_online.php)  
