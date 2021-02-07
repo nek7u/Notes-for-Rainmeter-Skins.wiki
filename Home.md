@@ -18,6 +18,7 @@ AccurateText=1
 
 ### Color
 [Color options](https://docs.rainmeter.net/manual/skins/option-types/#Color) - Rainmeter Docs  
+[HTML color codes and names](https://www.computerhope.com/htmcolor.htm)  
 [Color Tool](https://material.io/resources/color/) - Material Design  
 [contrast ratio](https://contrast-ratio.com/)  
 <details><summary>Alpha channel table</summary>  
