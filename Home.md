@@ -21,6 +21,7 @@ AccurateText=1
 [Color Tool](https://material.io/resources/color/) - Material Design  
 [contrast ratio](https://contrast-ratio.com/)
 #### RRGGBBAA table
+<details>
 |Hex|Num|Alpha|
 |---|---:|---:|
 |FF|255|100%|
@@ -36,7 +37,7 @@ AccurateText=1
 |00|0|0%|
 
 01: clickable alpha value, invisible  
-
+</details>  
 ### Fonts
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 [Windows 10 font list](https://docs.microsoft.com/en-us/typography/fonts/windows_10_font_list) - Microsoft Docs  
