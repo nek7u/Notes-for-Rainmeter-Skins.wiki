@@ -19,9 +19,10 @@ AccurateText=1
 ### Color
 [Color options](https://docs.rainmeter.net/manual/skins/option-types/#Color) - Rainmeter Docs  
 [Color Tool](https://material.io/resources/color/) - Material Design  
-[contrast ratio](https://contrast-ratio.com/)
+[contrast ratio](https://contrast-ratio.com/)  
 #### RRGGBBAA table
-<details>
+<details>  
+
 |Hex|Num|Alpha|
 |---|---:|---:|
 |FF|255|100%|
