@@ -14,7 +14,7 @@ AccurateText=1
 
 ### [Rainmeter]
 [How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774) - Rainmeter Forum  
-[About a `Update=1000`](https://forum.rainmeter.net/viewtopic.php?t=28548#p148890) (once a second) - Rainmeter Forum  
+[About a `Update=1000`](https://forum.rainmeter.net/viewtopic.php?t=28548#p148890) - Rainmeter Forum  
 
 ### Color
 [Color options](https://docs.rainmeter.net/manual/skins/option-types/#Color) - Rainmeter Docs  
