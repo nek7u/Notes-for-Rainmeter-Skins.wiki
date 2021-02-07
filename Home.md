@@ -37,7 +37,7 @@ AccurateText=1
 
 01: clickable alpha value, invisible  
 
-### Font
+### Fonts
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 [Windows 10 font list](https://docs.microsoft.com/en-us/typography/fonts/windows_10_font_list) - Microsoft Docs  
 
