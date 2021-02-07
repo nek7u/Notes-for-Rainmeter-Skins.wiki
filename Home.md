@@ -125,6 +125,7 @@ Substitute="(?:^\s+|\s+$)":""
 [PCRE backreference (backtrack|backtracking)](https://www.google.com/search?q=PCRE%20backreference%20(backtrack|backtracking)&hl=en&nfpr=1&lr=lang_en) - Google search   
 
 ### Lua
+[Lua Scripting](https://docs.rainmeter.net/manual/lua-scripting/) - Rainmeter Docs  
 [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
 [Date and Time Format](https://www.lua.org/pil/22.1.html)  
 [Online Lua](https://www.tutorialspoint.com/execute_lua_online.php)  
