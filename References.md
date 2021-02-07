@@ -6,7 +6,7 @@
 
 
 
-#### Color
+### Color
 [Color Tool](https://material.io/resources/color/) - Material Design  
 [contrast ratio](https://contrast-ratio.com/)
 
