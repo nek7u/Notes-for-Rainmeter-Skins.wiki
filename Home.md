@@ -95,3 +95,4 @@ Usage: curl [options...] <url>
 ### Lua
 [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
 [Online Lua](https://www.tutorialspoint.com/execute_lua_online.php)  
+[Date and Time Format](https://www.lua.org/pil/22.1.html)  
