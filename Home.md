@@ -27,7 +27,7 @@ B3|179|70%|
 33|51|20%|
 1A|26|10%|
 00|0|0%|
-
+01 : clickable alpha value, invisible  
 
 ### Font
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
