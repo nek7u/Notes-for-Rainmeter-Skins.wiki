@@ -31,12 +31,12 @@ B3|179|70%|
 
 ### Font
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
+[Font Typography Features](https://docs.rainmeter.net/tips/font-features/) - Rainmeter Docs  
 ```ini
 [String1]
 Meter=String
 InlineSetting=Typography | code | index
 ```
-[Font Typography Features](https://docs.rainmeter.net/tips/font-features/) - Rainmeter Docs  
 [Feature Tag](https://docs.microsoft.com/en-us/typography/opentype/spec/featurelist) - Microsoft Docs  
 [Feature Preview](https://helpx.adobe.com/fonts/user-guide.html/fonts/using/open-type-syntax.ug.html) - Adobe   
 
