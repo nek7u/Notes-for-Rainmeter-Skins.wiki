@@ -22,6 +22,9 @@ AccurateText=1
 [contrast ratio](https://contrast-ratio.com/)  
 <details><summary>Alpha channel table</summary>  
 
+```
+```
+    
 |Hex|Num|Alpha|
 |---|---:|---:|
 |FF|255|100%|
@@ -44,6 +47,9 @@ AccurateText=1
 [Windows 10 font list](https://docs.microsoft.com/en-us/typography/fonts/windows_10_font_list) - Microsoft Docs  
 [Windows 10 system font by language](https://docs.microsoft.com/en-us/windows/uwp/design/globalizing/loc-international-fonts) - Microsoft Docs  
 <details><summary>Typography</summary>
+
+```
+```
     
 [Font Typography Features](https://docs.rainmeter.net/tips/font-features/) - Rainmeter Docs  
 ```ini
@@ -63,6 +69,25 @@ InlineSetting=Typography | code | index
 [Terminology Serarch](https://www.microsoft.com/en-us/language/Search) - Microsoft  
 
 ### Network protocol & tools
+[Latest user agents](https://www.whatismybrowser.com/guides/the-latest-user-agent/)  
+
+<details><summary>curl.exe</summary>
+
+```
+
+Usage: curl [options...] <url>
+     --compressed    Request compressed response
+ -b, --cookie <data> Send cookies from string/file
+ -c, --cookie-jar <filename> Write cookies to <filename> after operation
+ -d, --data <data>   HTTP POST data
+ -I, --head          Show document info only
+ -L, --location      Follow redirects
+ -e, --referer <URL> Referrer URL
+     --url <url>     URL to work with
+ -A, --user-agent <name> Send User-Agent <name> to server
+ -v, --verbose       Make the operation more talkative
+```
+</details>
 
 ### Data formats
 
