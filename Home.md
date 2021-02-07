@@ -102,7 +102,7 @@ Usage: curl [options...] <url>
 [Online Lua](https://www.tutorialspoint.com/execute_lua_online.php)  
 
 ### Misc
-[Unicode一覧](https://ja.wikipedia.org/wiki/Unicode一覧_0000-0FFF) - ja.Wikipedia
+[Unicode一覧](https://ja.wikipedia.org/wiki/Unicode一覧_0000-0FFF) - ja.Wikipedia  
 [Unicode Character reference](https://en.wikibooks.org/wiki/Unicode/Character_reference) - Wikibooks  
 [Rainmeter and DPI in Windows 10](https://forum.rainmeter.net/viewtopic.php?t=22272) - Rainmeter Forum  
 
