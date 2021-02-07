@@ -135,5 +135,6 @@ Substitute="(?:^\s+|\s+$)":""
 [Rainmeter and DPI in Windows 10](https://forum.rainmeter.net/viewtopic.php?t=22272) - Rainmeter Forum  
 
 ### Resources
+[Rainmeter Logo and Icons](https://forum.rainmeter.net/viewtopic.php?t=28819) - Rainmeter Forum  
 [Material Icons](https://material.io/resources/icons/) - Google  
 [VectorConverter](https://forum.rainmeter.net/viewtopic.php?t=25334) (svg to shape meter) - Rainmeter Forum  
