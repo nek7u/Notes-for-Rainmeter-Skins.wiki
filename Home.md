@@ -71,7 +71,7 @@ InlineSetting=Typography | code | index
 ### Network protocol & tools
 [Latest user agents](https://www.whatismybrowser.com/guides/the-latest-user-agent/)  
 
-<details><summary>curl.exe</summary>
+<details><summary>curl.exe command line options</summary>
 
 ```
 
