@@ -3,7 +3,7 @@
 - [RegExp](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/WebParser-RegExp)
 - [WebParser v.s. curl.exe](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/WebParser-v.s.-curl.exe)
 -->
-- [Rainmeter section](#rainmeter)  
+- [[Rainmeter]](#rainmeter)  
 - [Color](#color)  
 - [Fonts](#fonts)  
 - [Locale & Languages](#locale--languages)  
