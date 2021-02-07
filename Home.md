@@ -96,6 +96,28 @@ Usage: curl [options...] <url>
 [JSON Viewer](https://codebeautify.org/jsonviewer) - Code Beautify  
 [XML Viewer](https://codebeautify.org/xmlviewer) - Code Beautify  
 
+### Regular expressions
+[Online Tools](https://regex101.com/) - regular espressions 101  
+<details><summary>settings</summary>
+
+1. **`PCRE(PHP <7.3)`** REGEX FLAGS: **`none`** for WebParser measure `RegExp=`
+```ini
+[MeasureWebParser]
+Measure=Webparser
+URL=https://example.com/
+RegExp=.+
+```
+
+2. **`PCRE(PHP <7.3)`** REGEX FLAGS: **`/g`** for Measures `Substitute=`
+```ini
+[MeasureString]
+Measure=String
+String=something
+RegExpSubstitute=1
+Substitute="(?:^\s+|\s+$)":""
+```
+</details>
+
 ### Lua
 [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
 [Date and Time Format](https://www.lua.org/pil/22.1.html)  
