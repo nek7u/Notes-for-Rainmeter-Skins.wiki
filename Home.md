@@ -98,7 +98,7 @@ Usage: curl [options...] <url>
 
 ### Regular expressions
 [Online Tools](https://regex101.com/) - regular espressions 101  
-<details><summary>settings</summary>
+<details><summary>settings for Rainmeter suitable</summary>
 
 1. **`PCRE(PHP <7.3)`** REGEX FLAGS: **`none`** for WebParser measure `RegExp=`
 ```ini
