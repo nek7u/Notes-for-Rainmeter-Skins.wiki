@@ -96,3 +96,7 @@ Usage: curl [options...] <url>
 [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
 [Date and Time Format](https://www.lua.org/pil/22.1.html)  
 [Online Lua](https://www.tutorialspoint.com/execute_lua_online.php)  
+
+### Misc
+[Rainmeter and DPI in Windows 10](https://forum.rainmeter.net/viewtopic.php?t=22272) - Rainmeter Forum  
+
