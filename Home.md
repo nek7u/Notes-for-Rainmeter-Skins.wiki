@@ -3,8 +3,8 @@
 ---
 ```ini
 [Rainmeter]
-;Update=1000
-Update=-1
+Update=1000
+;Update=-1
 DefaultUpdateDivider=-1
 AccurateText=1
 ```
