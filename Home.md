@@ -128,6 +128,7 @@ Substitute="(?:^\s+|\s+$)":""
 [Lua Scripting](https://docs.rainmeter.net/manual/lua-scripting/) - Rainmeter Docs  
 [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
 [Date and Time Format](https://www.lua.org/pil/22.1.html)  
+[Pattern Match Functions](https://fhug.org.uk/kb/kb-article/understanding-lua-patterns/#ftoc-heading-2)  
 [Online Lua](https://www.tutorialspoint.com/execute_lua_online.php)  
 
 ### Misc
