@@ -118,6 +118,9 @@ Substitute="(?:^\s+|\s+$)":""
 ```
 </details>
 
+[about Regular Expressions](https://www.regular-expressions.info/)  
+[はじめての正規表現とベストプラクティス](https://techracho.bpsinc.jp/hachi8833/2020_11_12/62948)  
+
 ### Lua
 [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
 [Date and Time Format](https://www.lua.org/pil/22.1.html)  
