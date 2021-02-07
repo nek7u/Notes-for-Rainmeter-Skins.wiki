@@ -45,7 +45,8 @@ InlineSetting=Typography | code | index
 
 
 
-### Languages & Locale
+### Locale & Languages  
+[Language Code Identifier (LCID)](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-lcid/a9eac961-e77d-41a6-90a5-ce1a8b0cdb9c#5-appendix-a-product-behavior) - Microsoft Docs  
 [Units of Measurement by lcid](https://source.chromium.org/chromium/chromium/src/+/master:third_party/icu/source/data/unit/en.txt)  
 [Date format by country](https://en.wikipedia.org/wiki/Date_format_by_country) - Wikipedia  
 [Terminology Serarch](https://www.microsoft.com/en-us/language/Search) - Microsoft  
