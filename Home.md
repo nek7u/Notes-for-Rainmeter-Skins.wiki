@@ -70,6 +70,8 @@ InlineSetting=Typography | code | index
 [Terminology Serarch](https://www.microsoft.com/en-us/language/Search) - Microsoft  
 
 ### Network protocol & tools
+[HTTP headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers) - MDN Web Docs  
+[HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) - MDN Web Docs  
 [Latest user agents](https://www.whatismybrowser.com/guides/the-latest-user-agent/)  
 
 <details><summary>curl.exe command line options</summary>
