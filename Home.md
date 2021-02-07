@@ -97,6 +97,7 @@ Usage: curl [options...] <url>
 [XML Viewer](https://codebeautify.org/xmlviewer) - Code Beautify  
 
 ### Regular expressions
+[PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 [Online Tools](https://regex101.com/) - regular espressions 101  
 <details><summary>settings for Rainmeter suitable</summary>
 
@@ -120,6 +121,7 @@ Substitute="(?:^\s+|\s+$)":""
 
 [about Regular Expressions](https://www.regular-expressions.info/)  
 [はじめての正規表現とベストプラクティス](https://techracho.bpsinc.jp/hachi8833/2020_11_12/62948)  
+[PCRE backreference (backtrack|backtracking)](https://www.google.com/search?q=PCRE%20backreference%20(backtrack|backtracking)&hl=en&nfpr=1&lr=lang_en) - Google search   
 
 ### Lua
 [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
