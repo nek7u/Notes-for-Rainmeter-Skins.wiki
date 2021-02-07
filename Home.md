@@ -5,6 +5,9 @@
 [Rainmeter Documentation](https://docs.rainmeter.net/)  
 
 
+### [Rainmeter]
+[How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774) - Rainmeter Forum  
+
 
 ### Color
 [Color options](https://docs.rainmeter.net/manual/skins/option-types/#Color) - Rainmeter Docs  
