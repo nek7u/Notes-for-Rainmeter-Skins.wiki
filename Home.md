@@ -20,8 +20,8 @@ AccurateText=1
 [Color options](https://docs.rainmeter.net/manual/skins/option-types/#Color) - Rainmeter Docs  
 [Color Tool](https://material.io/resources/color/) - Material Design  
 [contrast ratio](https://contrast-ratio.com/)  
-#### RRGGBBAA table
 <details>  
+<summary>RRGGBBAA table</summary>
 
 |Hex|Num|Alpha|
 |---|---:|---:|
@@ -44,6 +44,7 @@ AccurateText=1
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 [Windows 10 font list](https://docs.microsoft.com/en-us/typography/fonts/windows_10_font_list) - Microsoft Docs  
 [Windows 10 system font by language](https://docs.microsoft.com/en-us/windows/uwp/design/globalizing/loc-international-fonts) - Microsoft Docs  
+<details><summary>Typography</summary>
 
 [Font Typography Features](https://docs.rainmeter.net/tips/font-features/) - Rainmeter Docs  
 ```ini
@@ -53,7 +54,7 @@ InlineSetting=Typography | code | index
 ```
 [Feature Tag](https://docs.microsoft.com/en-us/typography/opentype/spec/featurelist) - Microsoft Docs  
 [Feature Preview](https://helpx.adobe.com/fonts/user-guide.html/fonts/using/open-type-syntax.ug.html) - Adobe   
-
+</details>
 
 
 ### Locale & Languages  
