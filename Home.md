@@ -40,6 +40,7 @@ AccurateText=1
 ### Fonts
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 [Windows 10 font list](https://docs.microsoft.com/en-us/typography/fonts/windows_10_font_list) - Microsoft Docs  
+[Windows 10 system font by language](https://docs.microsoft.com/en-us/windows/uwp/design/globalizing/loc-international-fonts) - Microsoft Docs  
 
 [Font Typography Features](https://docs.rainmeter.net/tips/font-features/) - Rainmeter Docs  
 ```ini
