@@ -134,3 +134,5 @@ Substitute="(?:^\s+|\s+$)":""
 [Unicode Character reference](https://en.wikibooks.org/wiki/Unicode/Character_reference) - Wikibooks  
 [Rainmeter and DPI in Windows 10](https://forum.rainmeter.net/viewtopic.php?t=22272) - Rainmeter Forum  
 
+### Resources
+[VectorConverter](https://forum.rainmeter.net/viewtopic.php?t=25334) (svg to shape meter) - Rainmeter Forum  
