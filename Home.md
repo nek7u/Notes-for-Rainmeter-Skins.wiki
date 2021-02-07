@@ -93,6 +93,8 @@ Usage: curl [options...] <url>
 </details>
 
 ### Data formats
+[JSON Viewer](https://codebeautify.org/jsonviewer) - Code Beautify  
+[XML Viewer](https://codebeautify.org/xmlviewer) - Code Beautify  
 
 ### Lua
 [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
