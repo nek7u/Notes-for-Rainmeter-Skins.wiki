@@ -26,7 +26,7 @@ AccurateText=1
 ```
 ```
     
-|Hex|Num|Alpha|
+|Hex|Dec|Alpha|
 |---|---:|---:|
 |FF|255|100%|
 |E6|230|90%|
