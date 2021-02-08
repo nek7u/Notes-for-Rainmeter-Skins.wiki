@@ -12,3 +12,5 @@
 * [Regular expressions](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#regular-expressions)  
 * [Lua](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#lua)  
 * [Misc](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#misc)  
+* [Resources](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#resources)  
+
