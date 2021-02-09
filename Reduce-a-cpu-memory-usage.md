@@ -1,4 +1,4 @@
-## How to reduce a cpu/memory usage when creating a Rainmeter skin.
+## How to reduce a cpu/memory usage while creating a Rainmeter skin.
 
 * Define a proper update interval in the [Rainmeter] section. `Update=`
 * Use the `DefaultUpdateDivider=-1` in the [Rainmeter] section.
