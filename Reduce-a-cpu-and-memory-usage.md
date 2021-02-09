@@ -16,17 +16,14 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 
 |Update(ms)|UpadateDivider|Skin Type|
 |:---:|:-:|------|
-|-1|-|static panel, static wallpaper, image viewer, search box, volume controller|
+|-1|-|lanuncher, static panel, static wallpaper, image viewer, search box, volume controller|
 |16~100|1|audio visualizer, accurate clock with (milli)seconds|
-|<1000||
+|<1000|-|
 |1000|1|clock,audio player|
 |1000|2|cpu usage, gpu usage|
 |1000|5|memory usage, network stats|
 |1000|10|disk usage|
-|60000|1|weather, rss feed|
-
-
-|60000|||
+|60000|1|weather, rss feed (`UpdateRate=10` for WebParser measure)|
 
 
 
