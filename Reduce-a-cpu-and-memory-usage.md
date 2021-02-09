@@ -48,7 +48,6 @@ Digital clock skin
 ```
 ```
 ONLY 1 measure: [MeasureTime] requires to be defined the **`UpdateDivider=1`**  
-<details><summary>Skin.ini</summary>
 
 ```ini
 [Rainmeter]
@@ -72,7 +71,6 @@ FontFace=Segoe UI
 FontSize=48
 SolidColor=00000001
 ```
-</details>
 
 > [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider) - Rainmeter Docs  
 > [OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction) - Rainmeter Docs  
