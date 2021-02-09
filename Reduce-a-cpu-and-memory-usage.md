@@ -90,7 +90,8 @@ Disabled=1
 
 Q. In what cases can it be disabled?  
 A. If there is not a `function Update()` in the Script.lua, it can be disabled the Script measures.  
-And `function Initialize()` will be executed once when the skin is loaded or refreshed, even if the Script measure is disabled.
+And `function Initialize()` will be executed once when the skin is loaded or refreshed,  
+other functions are executabled when called, even if the Script measure is disabled.
 
 ```lua
 function Initialize()
@@ -101,3 +102,4 @@ end
 -- end
 ```
 
+***
