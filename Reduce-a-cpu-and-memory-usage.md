@@ -1,5 +1,5 @@
 
-## How to reduce a cpu and memory usage of Rainmeter skins.
+## How to reduce a cpu and memory usage of Rainmeter skins. - Staying calm -
 
 
 * [Define a proper skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#define-a-proper-skin-update-interval)
