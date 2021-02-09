@@ -102,4 +102,6 @@ end
 -- end
 ```
 
+> [Lua Scripting](https://docs.rainmeter.net/manual/lua-scripting/) - Rainmeter Docs  
+
 ***
