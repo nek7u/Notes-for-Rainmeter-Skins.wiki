@@ -1,0 +1,1 @@
+## How to reduce a cpu/memory usage when creating a Rainmeter skin.
