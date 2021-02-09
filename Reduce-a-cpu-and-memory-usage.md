@@ -95,7 +95,7 @@ other functions are executabled when called, even if the Script measure is disab
 
 ```lua
 function Initialize()
-  MyVariable = 'Hello world'
+  MyVariable = 'Hello World'
 end
 
 -- function Update()
