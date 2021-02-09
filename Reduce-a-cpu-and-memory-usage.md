@@ -4,7 +4,8 @@
 
 * [Define a proper skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#define-a-proper-skin-update-interval)
 * [Use the `DefaultUpdateDivider=-1`](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#use-the-defaultupdatedivider-1)
-* Use the `DynamicVariables=1` (measures or meters) only when necessary.
+* Use the `DynamicVariables=1` (measures or meters) only when necessary
+* Disable the Script measure if possible
 * Remove the unnecessary `measures` and `meters`
 * Don't load a lot of high resolution images.
 
@@ -78,5 +79,25 @@ SolidColor=00000001
 
 ***
 
+### Disable the Script measure if possible
 
- 
+```ini
+[MeasureScript]
+Measure=Script
+ScriptFile=#CURRENTPATH#Script.lua
+Disabled=1
+```
+
+Q. In what cases can it be disabled?  
+A. If there is not a `function Update()` in the Script.lua, it can be disabled the Script measures.  
+And `function Initialize()` will be executed once when the skin is loaded or refreshed, even if the Script measure is disabled.
+
+```lua
+function Initialize()
+  MyVariable = 'Hello world'
+end
+
+-- function Update()
+-- end
+```
+
