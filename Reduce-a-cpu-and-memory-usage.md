@@ -79,9 +79,8 @@ SolidColor=00000001
 ```
 </details>
 
-
 > [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider) - Rainmeter Docs  
-
+> [OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction) - Rainmeter Docs  
 
 
  
