@@ -32,6 +32,8 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 > [How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774) - Rainmeter Forum  
 > [About a `Update=1000`](https://forum.rainmeter.net/viewtopic.php?t=28548#p148890) - Rainmeter Forum  
 
+***
+
 ### Use the `DefaultUpdateDivider=-1`
 ```ini
 [Rainmeter]
@@ -39,6 +41,43 @@ Update=1000
 DefaultUpdateDivider=-1
 ```
 > All measures and meters are only updated once when the skin is loaded or refreshed by **`DefaultUpdateDivider=-1`**
+
+<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DefaultUpdateDivider.clock.png" alt="left" align="left" width="107" height="45">  
+Digital clock skin
+
+```
+```
+ONLY 1 measure: [MeasureSec] requires to define the `UpdateDivider=1`  
+<details><summary>Skin.ini</summary>
+
+```ini
+[Rainmeter]
+Update=1000
+DefaultUpdateDivider=-1
+AccurateText=1
+
+[MeasureSec]
+Measure=Time
+Format=%S
+OnChangeAction=[!UpdateMeasure "MeasureTime"]
+UpdateDivider=1
+
+[MeasureTime]
+Measure=Time
+Format=%H:%M
+OnChangeAction=[!UpdateMeter "MeterTime"]
+
+[MeterTime]
+Meter=String
+MeasureName=MeasureTime
+Text=%1
+AntiAlias=1
+FontColor=171717FF
+FontFace=Segoe UI
+FontSize=48
+SolidColor=00000001
+```
+</details>
 
 
 > [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider) - Rainmeter Docs  
