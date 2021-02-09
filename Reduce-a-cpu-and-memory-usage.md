@@ -40,7 +40,6 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 Update=1000
 DefaultUpdateDivider=-1
 ```
-> All measures and meters are only updated once when the skin is loaded or refreshed by **`DefaultUpdateDivider=-1`**
 
 <img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DefaultUpdateDivider.clock.png" alt="left" align="left" width="107" height="45">  
 Digital clock skin
@@ -48,6 +47,8 @@ Digital clock skin
 ```
 ```
 ONLY 1 measure: [MeasureTime] requires to be defined the **`UpdateDivider=1`**  
+
+> All measures and meters are only updated once when the skin is loaded or refreshed by **`DefaultUpdateDivider=-1`**
 
 ```ini
 [Rainmeter]
