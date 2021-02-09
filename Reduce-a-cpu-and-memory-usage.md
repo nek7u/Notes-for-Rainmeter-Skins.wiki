@@ -1,9 +1,9 @@
 ## How to reduce a cpu and memory usage of Rainmeter skins.
 
 * [Define a proper skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#define-a-proper-skin-update-interval)
-* Use the `DefaultUpdateDivider=-1`.
-* Remove the unnecessary `measures` and `meters`.
+* Use the `DefaultUpdateDivider=-1`
 * Use the `DynamicVariables=1` (measures or meters) only when necessary.
+* Remove the unnecessary `measures` and `meters`
 * Don't load a lot of high resolution images.
 
 ***
@@ -26,12 +26,18 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 |1000|10|disk usage|
 |60000|1|weather, rss feed (`UpdateRate=10` for WebParser measure)|
 
-
-
 > [Update](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Update) - Rainmeter Docs  
 > [How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774) - Rainmeter Forum  
 > [About a `Update=1000`](https://forum.rainmeter.net/viewtopic.php?t=28548#p148890) - Rainmeter Forum  
 
+### Use the `DefaultUpdateDivider=-1`
+```ini
+[Rainmeter]
+Update=1000
+DefaultUpdateDivider=-1
+```
+
+> [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider) - Rainmeter Docs  
 
 
 
