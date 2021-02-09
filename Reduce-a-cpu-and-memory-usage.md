@@ -47,7 +47,7 @@ Digital clock skin
 
 ```
 ```
-ONLY 1 measure: [MeasureSec] requires to define the **`UpdateDivider=1`**  
+ONLY 1 measure: [MeasureSec] requires to be defined the **`UpdateDivider=1`**  
 <details><summary>Skin.ini</summary>
 
 ```ini
