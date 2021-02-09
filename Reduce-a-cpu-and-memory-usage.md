@@ -1,4 +1,6 @@
+
 ## How to reduce a cpu and memory usage of Rainmeter skins.
+
 
 * [Define a proper skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#define-a-proper-skin-update-interval)
 * [Use the `DefaultUpdateDivider=-1`](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#use-the-defaultupdatedivider-1)
@@ -36,6 +38,8 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 Update=1000
 DefaultUpdateDivider=-1
 ```
+> All measures and meters are only updated once when the skin is loaded or refreshed by `DefaultUpdateDivider=-1`
+
 
 > [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider) - Rainmeter Docs  
 
