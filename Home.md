@@ -21,6 +21,7 @@ AccurateText=1
 [HTML color codes and names](https://www.computerhope.com/htmcolor.htm)  
 [Color Tool](https://material.io/resources/color/) - Material Design  
 [contrast ratio](https://contrast-ratio.com/)  
+[8 Tips for Dark Theme Design](https://uxplanet.org/8-tips-for-dark-theme-design-8dfc2f8f7ab6)  
 <details><summary>Alpha channel table</summary>  
 
 ```
