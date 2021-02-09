@@ -38,7 +38,7 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 Update=1000
 DefaultUpdateDivider=-1
 ```
-> All measures and meters are only updated once when the skin is loaded or refreshed by `DefaultUpdateDivider=-1`
+> All measures and meters are only updated once when the skin is loaded or refreshed by **`DefaultUpdateDivider=-1`**
 
 
 > [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider) - Rainmeter Docs  
