@@ -47,7 +47,7 @@ Digital clock skin
 
 ```
 ```
-ONLY 1 measure: [MeasureSec] requires to be defined the **`UpdateDivider=1`**  
+ONLY 1 measure: [MeasureTime] requires to be defined the **`UpdateDivider=1`**  
 <details><summary>Skin.ini</summary>
 
 ```ini
@@ -56,16 +56,11 @@ Update=1000
 DefaultUpdateDivider=-1
 AccurateText=1
 
-[MeasureSec]
-Measure=Time
-Format=%S
-OnChangeAction=[!UpdateMeasure "MeasureTime"]
-UpdateDivider=1
-
 [MeasureTime]
 Measure=Time
 Format=%H:%M
 OnChangeAction=[!UpdateMeter "MeterTime"]
+UpdateDivider=1
 
 [MeterTime]
 Meter=String
