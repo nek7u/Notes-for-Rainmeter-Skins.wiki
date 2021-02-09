@@ -6,6 +6,7 @@
 * Use the `DynamicVariables=1` (measures or meters) only when necessary.
 * Don't load a lot of high resolution images.
 
+***
 
 ### Define a proper skin update interval
 ```ini
