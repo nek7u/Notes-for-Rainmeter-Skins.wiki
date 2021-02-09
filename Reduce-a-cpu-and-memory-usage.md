@@ -1,6 +1,6 @@
 ## How to reduce a cpu and memory usage of Rainmeter skins.
 
-* Define a proper skin update interval
+* [Define a proper skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#define-a-proper-skin-update-interval)
 * Use the `DefaultUpdateDivider=-1` in the [Rainmeter] section.
 * Remove the unnecessary `measures` and `meters`.
 * Use the `DynamicVariables=1` (measures or meters) only when necessary.
