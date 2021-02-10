@@ -49,7 +49,7 @@ Digital clock skin
 ```
 ONLY 1 measure: [MeasureTime] requires to be defined the **`UpdateDivider=1`**  
 
-> All measures and meters are only updated once when the skin is loaded or refreshed by [Rainmeter] section **`DefaultUpdateDivider=-1`**
+> All measures and meters are only updated once when the skin is loaded or refreshed by [Rainmeter] section **`DefaultUpdateDivider=-1`** `Rainmeter Docs`  
 
 ```ini
 [Rainmeter]
