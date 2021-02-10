@@ -235,6 +235,7 @@ and other functions are executabled when called, even if the Script measure is d
 
 ```lua
 -- Script.lua
+
 function Initialize()
   SKIN:Bang('!Log', 'Hello World', 'Debug')
 end
