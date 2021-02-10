@@ -133,6 +133,11 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Set
 ```
 </details>
 
+> [Dynamic Variables](https://docs.rainmeter.net/manual/variables/#DynamicVariables) - Rainmeter Docs  
+> [Dynamic Cheat Sheet](https://docs.rainmeter.net/tips/dynamiccheatsheet/) - Rainmeter Docs  
+> `Clamp(x, low, high)`: Restricts value x to low and high limits.  
+> [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption) - Rainmeter Docs  
+
 ***
 
 ### Disable the Script measure if possible
