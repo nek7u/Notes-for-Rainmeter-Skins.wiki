@@ -95,7 +95,7 @@ and other functions are executabled when called, even if the Script measure is d
 
 ```lua
 function Initialize()
-  MyVariable = 'Hello World'
+  SKIN:Bang('!Log', 'Hello World', 'Debug')
 end
 
 -- function Update()
