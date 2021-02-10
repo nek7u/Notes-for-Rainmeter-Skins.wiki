@@ -30,7 +30,7 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 |60000|1|weather, rss feed (`UpdateRate=10` for WebParser measure)|
 
 > [Update](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Update) - Rainmeter Docs  
-> [How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774) - Rainmeter Forum  
+> **[How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774)** - Rainmeter Forum  
 > [About a `Update=1000`](https://forum.rainmeter.net/viewtopic.php?t=28548#p148890) - Rainmeter Forum  
 
 ***
