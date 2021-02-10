@@ -23,7 +23,7 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 |-1|-|lanuncher, static panel, static wallpaper, image viewer, search box, volume controller|
 |16~100|1|audio visualizer, accurate clock with (milli)seconds|
 |<1000|-|
-|1000|1|clock, audio player|
+|1000|1|clock, calendar, audio player|
 |1000|2|cpu usage, gpu usage|
 |1000|5|memory usage, network stats|
 |1000|10|disk usage|
