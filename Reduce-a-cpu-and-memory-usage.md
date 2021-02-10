@@ -80,7 +80,7 @@ SolidColor=00000001
 ***
 ### Use a `DynamicVariables=1` only when necessary
 
-> When a meter or measure has dynamic variables enabled, Rainmeter uses marginally more processor power. - snip - , it is recommended to use dynamic variables only when necessary, and use alternatives such as !SetOption in other cases. `Rainmeter Docs`
+> When a meter or measure has dynamic variables enabled, Rainmeter uses marginally more processor power. --snip-- , it is recommended to use dynamic variables only when necessary, and use alternatives such as !SetOption in other cases. `Rainmeter Docs`
 
 <img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png" alt="left" align="" width="160" height="40">  
 <details><summary>1. Using a !SetOption bang</summary>
