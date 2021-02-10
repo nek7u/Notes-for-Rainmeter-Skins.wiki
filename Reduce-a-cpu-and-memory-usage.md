@@ -149,7 +149,7 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Set
 
 > [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption) - Rainmeter Docs  
 
-<details><summary>2. Defines a MeasureName option to a meter</summary>
+<details><summary>2. Defines a MeasureName option to the meter</summary>
 
 ```
 ```
@@ -185,7 +185,7 @@ SolidColor=00000001
 DynamicVariables=1
 ```
 
-#### AFTER: difines `MeasureName` option to the meter.
+#### AFTER: difines a `MeasureName` option to the meter.
 
 ```ini
 [Rainmeter]
