@@ -80,6 +80,58 @@ SolidColor=00000001
 ***
 ### Use a `DynamicVariables=1` only when necessary
 
+<details><summary>1. Using a !SetOption bang</summary>
+
+#### From: with `DynamicVariables=1`
+
+```ini
+[Rainmeter]
+Update=-1
+;DefaultUpdateDivider=-1
+AccurateText=1
+
+[Variables]
+FONT_SIZE=20
+
+[MeterGreeting]
+Meter=String
+Text=Hello World
+AntiAlias=1
+FontColor=171717FF
+FontFace=Segoe UI
+FontSize=#FONT_SIZE#
+SolidColor=00000001
+MouseScrollDownAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#-1,10,48))"][!UpdateMeter #CURRENTSECTION#][!Redraw]
+MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!UpdateMeter #CURRENTSECTION#][!Redraw]
+
+DynamicVariables=1
+```
+
+#### To: without `DynamicVariables=1`
+```ini
+[Rainmeter]
+Update=-1
+;DefaultUpdateDivider=-1
+AccurateText=1
+
+[Variables]
+FONT_SIZE=20
+
+[MeterGreeting]
+Meter=String
+Text=Hello World
+AntiAlias=1
+FontColor=171717FF
+FontFace=Segoe UI
+FontSize=#FONT_SIZE#
+SolidColor=00000001
+MouseScrollDownAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#-1,10,48))"][!SetOption #CURRENTSECTION# FontSize "[#FONT_SIZE]"][!UpdateMeter #CURRENTSECTION#][!Redraw]
+MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!SetOption #CURRENTSECTION# FontSize "[#FONT_SIZE]"][!UpdateMeter #CURRENTSECTION#][!Redraw]
+
+;DynamicVariables=1
+```
+</details>
+
 ***
 
 ### Disable the Script measure if possible
