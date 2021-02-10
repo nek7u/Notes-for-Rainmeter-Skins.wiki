@@ -70,7 +70,7 @@ Text=%1
 AntiAlias=1
 FontColor=171717FF
 FontFace=Segoe UI
-FontSize=32
+FontSize=24
 SolidColor=00000001
 ```
 
@@ -214,6 +214,8 @@ SolidColor=00000001
 > Counter: The number of update cycles from the time the skin is loaded. `Rainmeter Docs`
 
 </details>
+
+> [MeasureName](https://docs.rainmeter.net/manual/meters/general-options/#MeasureName) - Rainmeter Docs  
 
 ***
 
