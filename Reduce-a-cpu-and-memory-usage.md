@@ -157,6 +157,7 @@ A. If there is not a `function Update()` in the Script.lua, it can be disabled t
 and other functions are executabled when called, even if the Script measure is disabled.
 
 ```lua
+-- Script.lua
 function Initialize()
   SKIN:Bang('!Log', 'Hello World', 'Debug')
 end
