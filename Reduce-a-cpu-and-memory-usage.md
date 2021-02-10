@@ -3,7 +3,7 @@
 
 
 * [Define a proper skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#define-a-proper-skin-update-interval)  
-* [Use the `DefaultUpdateDivider=-1`](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#use-the-defaultupdatedivider-1)  
+* [Use a `DefaultUpdateDivider=-1`](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#use-a-defaultupdatedivider-1)  
 * Use the `DynamicVariables=1` (measures or meters) only when necessary  
 * [Disable the Script measure if possible](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#disable-the-script-measure-if-possible)  
 * Remove the unnecessary `measures` and `meters`  
@@ -35,7 +35,7 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 
 ***
 
-### Use the `DefaultUpdateDivider=-1`
+### Use a `DefaultUpdateDivider=-1`
 ```ini
 [Rainmeter]
 Update=1000
