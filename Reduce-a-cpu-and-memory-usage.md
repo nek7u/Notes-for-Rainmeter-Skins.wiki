@@ -43,7 +43,7 @@ DefaultUpdateDivider=-1
 ```
 
 <img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DefaultUpdateDivider.clock.png" alt="left" align="left" width="107" height="45">  
-Digital clock skin
+Skin: Digital clock
 
 ```
 ```
@@ -82,7 +82,12 @@ SolidColor=00000001
 
 > When a meter or measure has dynamic variables enabled, Rainmeter uses marginally more processor power. --snip-- , it is recommended to use dynamic variables only when necessary, and use alternatives such as !SetOption in other cases. `Rainmeter Docs`
 
-<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png" alt="left" align="" width="160" height="40">  
+<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png" alt="left" align="left" width="160" height="40">  
+Skin: Change font size by scrolling the mouse wheel button.
+
+```
+```
+
 <details><summary>1. Using a !SetOption bang</summary>
 
 #### From: with `DynamicVariables=1`
