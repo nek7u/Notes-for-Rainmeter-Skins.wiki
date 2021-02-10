@@ -4,7 +4,7 @@
 
 * [Define a proper skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#define-a-proper-skin-update-interval)  
 * [Use a `DefaultUpdateDivider=-1`](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#use-a-defaultupdatedivider-1)  
-* Use the `DynamicVariables=1` (measures or meters) only when necessary  
+* [Use a `DynamicVariables=1` only when necessary](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage/_edit#use-a-dynamicvariables1-only-when-necessary)  
 * [Disable the Script measure if possible](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#disable-the-script-measure-if-possible)  
 * Remove the unnecessary `measures` and `meters`  
 * Don't load a lot of high resolution images.  
@@ -76,6 +76,9 @@ SolidColor=00000001
 
 > [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider) - Rainmeter Docs  
 > [OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction) - Rainmeter Docs  
+
+***
+### Use a `DynamicVariables=1` only when necessary
 
 ***
 
