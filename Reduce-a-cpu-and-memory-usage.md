@@ -102,6 +102,7 @@ end
 -- end
 ```
 
+> [Script measure](https://docs.rainmeter.net/manual/measures/script/) - Rainmeter Docs  
 > [Lua Scripting](https://docs.rainmeter.net/manual/lua-scripting/) - Rainmeter Docs  
 
 ***
