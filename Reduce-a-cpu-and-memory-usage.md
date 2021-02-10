@@ -93,7 +93,7 @@ Skin: Change the font size by scrolling the mouse wheel button.
 ```
 ```
 
-#### From: with `DynamicVariables=1`
+#### BEFORE: with `DynamicVariables=1`
 
 ```ini
 [Rainmeter]
@@ -118,7 +118,7 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Upd
 DynamicVariables=1
 ```
 
-#### To: without `DynamicVariables=1`
+#### AFTER: without `DynamicVariables=1`
 ```ini
 [Rainmeter]
 Update=-1
