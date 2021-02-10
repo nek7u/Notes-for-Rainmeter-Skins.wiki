@@ -70,7 +70,7 @@ Text=%1
 AntiAlias=1
 FontColor=171717FF
 FontFace=Segoe UI
-FontSize=48
+FontSize=32
 SolidColor=00000001
 ```
 
