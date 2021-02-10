@@ -82,6 +82,9 @@ SolidColor=00000001
 
 > When a meter or measure has dynamic variables enabled, Rainmeter uses marginally more processor power. --snip-- , it is recommended to use dynamic variables only when necessary, and use alternatives such as !SetOption in other cases. `Rainmeter Docs`
 
+> [Dynamic Variables](https://docs.rainmeter.net/manual/variables/#DynamicVariables) - Rainmeter Docs  
+> [Dynamic Cheat Sheet](https://docs.rainmeter.net/tips/dynamiccheatsheet/) - Rainmeter Docs  
+
 <details><summary>1. Using a !SetOption bang</summary>
 
 ```
@@ -102,7 +105,7 @@ Update=-1
 AccurateText=1
 
 [Variables]
-FONT_SIZE=20
+FONT_SIZE=24
 
 [MeterGreeting]
 Meter=String
@@ -114,7 +117,6 @@ FontSize=#FONT_SIZE#
 SolidColor=00000001
 MouseScrollDownAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#-1,10,48))"][!UpdateMeter #CURRENTSECTION#][!Redraw]
 MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!UpdateMeter #CURRENTSECTION#][!Redraw]
-
 DynamicVariables=1
 ```
 
@@ -126,7 +128,7 @@ Update=-1
 AccurateText=1
 
 [Variables]
-FONT_SIZE=20
+FONT_SIZE=24
 
 [MeterGreeting]
 Meter=String
@@ -138,19 +140,80 @@ FontSize=#FONT_SIZE#
 SolidColor=00000001
 MouseScrollDownAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#-1,10,48))"][!SetOption #CURRENTSECTION# FontSize "[#FONT_SIZE]"][!UpdateMeter #CURRENTSECTION#][!Redraw]
 MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!SetOption #CURRENTSECTION# FontSize "[#FONT_SIZE]"][!UpdateMeter #CURRENTSECTION#][!Redraw]
-
 ;DynamicVariables=1
 ```
-</details>
 
-<details><summary>2. Defines a MeasureName option</summary>
-
-</details>
-
-> [Dynamic Variables](https://docs.rainmeter.net/manual/variables/#DynamicVariables) - Rainmeter Docs  
-> [Dynamic Cheat Sheet](https://docs.rainmeter.net/tips/dynamiccheatsheet/) - Rainmeter Docs  
 > `Clamp(x, low, high)`: Restricts value x to low and high limits.  
+
+</details>
+
 > [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption) - Rainmeter Docs  
+
+<details><summary>2. Defines a MeasureName option to a meter</summary>
+
+```
+```
+
+<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.MeasureName.1.png" alt="left" align="left" width="50" height="40">  
+Skin: Displays a counter value of the skin.  
+
+```
+```
+
+#### BEFORE: with `DynamicVariables=1`
+
+```ini
+[Rainmeter]
+Update=1000
+DefaultUpdateDivider=-1
+AccurateText=1
+
+[MeasureCounter]
+Measure=Calc
+Formula=Counter
+OnChangeAction=[!UpdateMeter "MeterCounter"]
+UpdateDivider=1
+
+[MeterCounter]
+Meter=String
+Text=[MeasureCounter]
+AntiAlias=1
+FontColor=171717FF
+FontFace=Segoe UI
+FontSize=24
+SolidColor=00000001
+DynamicVariables=1
+```
+
+#### AFTER: difines `MeasureName` option to the meter.
+
+```ini
+[Rainmeter]
+Update=1000
+DefaultUpdateDivider=-1
+AccurateText=1
+
+[MeasureCounter]
+Measure=Calc
+Formula=Counter
+OnChangeAction=[!UpdateMeter "MeterCounter"]
+UpdateDivider=1
+
+[MeterCounter]
+Meter=String
+MeasureName=MeasureCounter
+Text=%1
+AntiAlias=1
+FontColor=171717FF
+FontFace=Segoe UI
+FontSize=24
+SolidColor=00000001
+;DynamicVariables=1
+```
+
+> Counter: The number of update cycles from the time the skin is loaded. `Rainmeter Docs`
+
+</details>
 
 ***
 
