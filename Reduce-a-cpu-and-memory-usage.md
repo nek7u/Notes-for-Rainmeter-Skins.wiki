@@ -80,6 +80,7 @@ SolidColor=00000001
 ***
 ### Use a `DynamicVariables=1` only when necessary
 
+<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png" alt="left" align="" width="160" height="40">  
 <details><summary>1. Using a !SetOption bang</summary>
 
 #### From: with `DynamicVariables=1`
