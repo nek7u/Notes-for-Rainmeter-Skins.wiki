@@ -120,7 +120,7 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Upd
 DynamicVariables=1
 ```
 
-#### AFTER: without `DynamicVariables=1`
+#### AFTER: use !SetOption bang to modify the FontSize
 ```ini
 [Rainmeter]
 Update=-1
