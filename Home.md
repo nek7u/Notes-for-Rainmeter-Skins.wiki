@@ -95,6 +95,7 @@ Usage: curl [options...] <url>
 </details>
 
 ### Data formats
+[JSON.org](https://www.json.org/json-en.html)  
 [JSON Viewer](https://codebeautify.org/jsonviewer) - Code Beautify  
 [XML Viewer](https://codebeautify.org/xmlviewer) - Code Beautify  
 
