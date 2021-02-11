@@ -184,7 +184,7 @@ FontSize=24
 SolidColor=00000001
 DynamicVariables=1
 ```
-> Section variables are always dynamic. DynamicVariables=1 will always be needed on a measure or meter section where the variable is used in an option value. `Rainmeter Docs`
+> Section variables are always dynamic. DynamicVariables=1 will always be needed on a measure or meter section where the variable is used in an option value. `Rainmeter Docs`  
 
 
 #### AFTER: difines a `MeasureName` option to the meter.
@@ -212,8 +212,9 @@ FontSize=24
 SolidColor=00000001
 ;DynamicVariables=1
 ```
+> If you are "binding" a measure to a meter with the MeasureName option, you don't need either [] or DynamicVariables. `Rainmeter Docs`  
 
-> Counter: The number of update cycles from the time the skin is loaded. `Rainmeter Docs`
+> Counter: The number of update cycles from the time the skin is loaded. `Rainmeter Docs`  
 
 </details>
 
