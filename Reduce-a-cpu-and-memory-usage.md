@@ -184,6 +184,8 @@ FontSize=24
 SolidColor=00000001
 DynamicVariables=1
 ```
+> Section variables are always dynamic. DynamicVariables=1 will always be needed on a measure or meter section where the variable is used in an option value. `Rainmeter Docs`
+
 
 #### AFTER: difines a `MeasureName` option to the meter.
 
