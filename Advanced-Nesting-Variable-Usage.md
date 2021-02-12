@@ -108,7 +108,7 @@ DynamicVariables=1
 ### !SetVariable and Nesting Variables  
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/SetVariable.NestedVariables.png) 
-Skin: Left-click to toggle OFF/ON status. The status is saved by `!WriteKeyValue` bang.
+Skin: Left-click to toggle the OFF/ON status. The status is saved by `!WriteKeyValue` bang.
 
 <details><summary>!SetVariable and Variable</summary>
 
