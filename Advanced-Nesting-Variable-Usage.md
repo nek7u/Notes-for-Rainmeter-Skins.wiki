@@ -3,8 +3,8 @@
 [Variables]
 VAR=0
 ```
-> `#VAR#` Normal variables syntax of the reference  
-> `[#VAR]` Nested variables syntax of the reference  
+> `#VAR#` Normal variables syntax to be referenced  
+> `[#VAR]` Nested variables syntax to be referenced  
 
 > [Variables](https://docs.rainmeter.net/manual/variables/) - Rainmeter Docs  
 > [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/) - Rainmeter Docs  
