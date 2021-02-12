@@ -3,11 +3,108 @@
 [Variables]
 VAR=0
 ```
-> `#VAR#` Normal variables syntax  
-> `[#VAR]` Nested variables syntax  
+> `#VAR#` Normal variables syntax of the reference  
+> `[#VAR]` Nested variables syntax of the reference  
 
 > [Variables](https://docs.rainmeter.net/manual/variables/) - Rainmeter Docs  
 > [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/) - Rainmeter Docs  
 
+***
 
-### 
+### Nesting Variables in a [Rainmeter] section  
+
+<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png" alt="left" align="left" width="160" height="40">  
+Skin: Change the font size by scrolling the mouse wheel button.  
+
+```
+```
+
+<details><summary>Variables in the Meter.</summary>
+
+```ini
+[Rainmeter]
+Update=-1
+AccurateText=1
+
+[Variables]
+FONT_SIZE=20
+
+[MeterGreeting]
+Meter=String
+Text=Hello World
+AntiAlias=1
+FontColor=000000DE
+FontFace=Segoe UI
+FontSize=#FONT_SIZE#
+SolidColor=00000001
+MouseScrollDownAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#-1,10,48))"][!UpdateMeter #CURRENTSECTION#][!Redraw]
+MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!UpdateMeter #CURRENTSECTION#][!Redraw]
+DynamicVariables=1
+```
+
+There are **`#FONT_SIZE#`** in the Mouse Actions. **`DynamicVariables=1`** is defined to the Meter.  
+**This code works.**  
+</details>
+
+
+<details><summary>Variables in the [Rainmeter] section</summary>
+
+```ini
+[Rainmeter]
+Update=-1
+AccurateText=1
+MouseScrollDownAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#-1,10,48))"][!UpdateMeter MeterGreeting][!Redraw]
+MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!UpdateMeter MeterGreeting][!Redraw]
+
+[Variables]
+FONT_SIZE=20
+
+[MeterGreeting]
+Meter=String
+Text=Hello World
+AntiAlias=1
+FontColor=000000DE
+FontFace=Segoe UI
+FontSize=#FONT_SIZE#
+SolidColor=00000001
+DynamicVariables=1
+```
+
+The variables in the [Rainmeter] section can not be resolved dynamically.  
+**This code doesn't work.**  
+> The following are sections where dynamic variables cannot be used:  
+> [Rainmeter] [Variables] [Metadata] etc. `Rainmeter Docs`  
+</details>
+
+<details><summary>Nesting Variables in the [Rainmeter] section</summary>
+
+```ini
+[Rainmeter]
+Update=-1
+AccurateText=1
+MouseScrollDownAction=[!SetVariable FONT_SIZE "(Clamp([#FONT_SIZE]-1,10,48))"][!UpdateMeter MeterGreeting][!Redraw]
+MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp([#FONT_SIZE]+1,10,48))"][!UpdateMeter MeterGreeting][!Redraw]
+
+[Variables]
+FONT_SIZE=20
+
+[MeterGreeting]
+Meter=String
+Text=Hello World
+AntiAlias=1
+FontColor=000000DE
+FontFace=Segoe UI
+FontSize=#FONT_SIZE#
+SolidColor=00000001
+DynamicVariables=1
+```
+
+Differences: **`#FONT_SIZE#`** to **`[#FONT_SIZE]`**.  
+**This code works.**  
+> when the Nesting Variables syntax is used in bangs, the values are always dynamically resolved when they are used, including in the [Rainmeter] section of the skin. `Rainmeter Docs` 
+</details>
+
+***
+
+### !SetVariable and Nesting Variables  
+
