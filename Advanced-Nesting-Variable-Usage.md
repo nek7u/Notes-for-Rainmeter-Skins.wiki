@@ -100,8 +100,8 @@ FontSize=#FONT_SIZE#
 SolidColor=00000001
 DynamicVariables=1
 ```
-
-Code differences: **`#FONT_SIZE#`** to **`[#FONT_SIZE]`**.  
+**BEFORE:** **`#FONT_SIZE#`**  
+**AFTER:** **`[#FONT_SIZE]`**  
 **This code works.**  
 > when the Nesting Variables syntax is used in bangs, the values are always dynamically resolved when they are used, including in the [Rainmeter] section of the skin. `Rainmeter Docs` 
 </details>
@@ -167,4 +167,9 @@ SolidColor=00000001
 ;LeftMouseUpAction=[!SetVariable TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!WriteKeyValue Variables TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!UpdateMeasure MeasureToggle]
 LeftMouseUpAction=[!SetVariable TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!WriteKeyValue Variables TOGGLE_STATE "[#TOGGLE_STATE]"][!UpdateMeasure MeasureToggle]
 ```
+
+**BEFORE:** `[!WriteKeyValue Variables TOGGLE_STATE "(1-#TOGGLE_STATE#)"]`  
+**AFTER:** `[!WriteKeyValue Variables TOGGLE_STATE "[#TOGGLE_STATE]"]`  
+
+Sets a new value by `!SetVariable` bang and the new value can be resolved by using `[#TOGGLE_STATE]` (Nestede Variable) in the same Action.
 </details>
