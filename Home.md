@@ -89,6 +89,7 @@ Usage: curl [options...] <url>
  -L, --location      Follow redirects
  -e, --referer <URL> Referrer URL
      --url <url>     URL to work with
+ -X, --request <command> Specify request command to use
  -A, --user-agent <name> Send User-Agent <name> to server
  -v, --verbose       Make the operation more talkative
 ```
