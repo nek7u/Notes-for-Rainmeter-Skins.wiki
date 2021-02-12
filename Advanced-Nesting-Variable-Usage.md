@@ -110,7 +110,7 @@ DynamicVariables=1
 
 ### !SetVariable and Nesting Variables  
 
-<details><summary></summary>
+<details><summary>!SetVariable and Variable</summary>
 
 ```ini
 [Rainmeter]
@@ -139,7 +139,7 @@ LeftMouseUpAction=[!SetVariable TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!WriteKeyValu
 ```
 </details>
 
-<details><summary></summary>
+<details><summary>!SetVariable and Nesting Variable</summary>
 
 ```ini
 [Rainmeter]
