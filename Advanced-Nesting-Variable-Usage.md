@@ -14,7 +14,7 @@ VAR=0
 ### Nesting Variables in a [Rainmeter] section  
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png)
-Skin: Change the font size by scrolling the mouse wheel button.  
+Skin: Changing the font size by scrolling the mouse wheel button.  
 
 <details><summary>Variables in the Meter.</summary>
 
