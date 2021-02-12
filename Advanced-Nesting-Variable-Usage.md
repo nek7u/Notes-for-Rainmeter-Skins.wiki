@@ -13,11 +13,8 @@ VAR=0
 
 ### Nesting Variables in a [Rainmeter] section  
 
-<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png" alt="left" align="left" width="160" height="40">  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png)
 Skin: Change the font size by scrolling the mouse wheel button.  
-
-```
-```
 
 <details><summary>Variables in the Meter.</summary>
 
@@ -110,7 +107,7 @@ DynamicVariables=1
 
 ### !SetVariable and Nesting Variables  
 
-<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/SetVariable.NestedVariables.png" alt="left" align="left" width="60" height="40">  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/SetVariable.NestedVariables.png)
 Skin: Left-click to toggle OFF/ON status. The status is saved by !WriteKeyValue bang.
 
 ```
