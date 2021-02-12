@@ -171,5 +171,5 @@ LeftMouseUpAction=[!SetVariable TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!WriteKeyValu
 **BEFORE:** `[!WriteKeyValue Variables TOGGLE_STATE "(1-#TOGGLE_STATE#)"]`  
 **AFTER:** `[!WriteKeyValue Variables TOGGLE_STATE "[#TOGGLE_STATE]"]`  
 
-Sets a new value by `!SetVariable` bang and the new value can be resolved by using `[#TOGGLE_STATE]` (Nestede Variable) in the same Action.
+Sets a new value by `!SetVariable` bang and the new value can be resolved by using `[#TOGGLE_STATE]` (Nested Variable) in the same Action.
 </details>
