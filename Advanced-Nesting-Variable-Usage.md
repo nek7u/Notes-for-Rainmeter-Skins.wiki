@@ -82,7 +82,9 @@ The variables in the [Rainmeter] section can not be resolved dynamically.
 [Rainmeter]
 Update=-1
 AccurateText=1
+;MouseScrollDownAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#-1,10,48))"][!UpdateMeter MeterGreeting][!Redraw]
 MouseScrollDownAction=[!SetVariable FONT_SIZE "(Clamp([#FONT_SIZE]-1,10,48))"][!UpdateMeter MeterGreeting][!Redraw]
+;MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!UpdateMeter MeterGreeting][!Redraw]
 MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp([#FONT_SIZE]+1,10,48))"][!UpdateMeter MeterGreeting][!Redraw]
 
 [Variables]
@@ -108,3 +110,61 @@ Code differences: **`#FONT_SIZE#`** to **`[#FONT_SIZE]`**.
 
 ### !SetVariable and Nesting Variables  
 
+<details><summary></summary>
+
+```ini
+[Rainmeter]
+Update=-1
+AccurateText=1
+
+[Variables]
+TOGGLE_STATE=0
+
+[MeasureToggle]
+Measure=String
+IfCondition=0=#TOGGLE_STATE#
+IfTrueAction=[!SetOption MeterState Text "OFF"]
+IfFalseAction=[!SetOption MeterState Text "ON"]
+OnUpdateAction=[!UpdateMeter MeterState][!Redraw]
+DynamicVariables=1
+
+[MeterState]
+Meter=String
+AntiAlias=1
+FontColor=000000DE
+FontFace=Segoe UI
+FontSize=20
+SolidColor=00000001
+LeftMouseUpAction=[!SetVariable TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!WriteKeyValue Variables TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!UpdateMeasure MeasureToggle]
+```
+</details>
+
+<details><summary></summary>
+
+```ini
+[Rainmeter]
+Update=-1
+AccurateText=1
+
+[Variables]
+TOGGLE_STATE=1
+
+[MeasureToggle]
+Measure=String
+IfCondition=0=#TOGGLE_STATE#
+IfTrueAction=[!SetOption MeterState Text "OFF"]
+IfFalseAction=[!SetOption MeterState Text "ON"]
+OnUpdateAction=[!UpdateMeter MeterState][!Redraw]
+DynamicVariables=1
+
+[MeterState]
+Meter=String
+AntiAlias=1
+FontColor=000000DE
+FontFace=Segoe UI
+FontSize=20
+SolidColor=00000001
+;LeftMouseUpAction=[!SetVariable TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!WriteKeyValue Variables TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!UpdateMeasure MeasureToggle]
+LeftMouseUpAction=[!SetVariable TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!WriteKeyValue Variables TOGGLE_STATE "[#TOGGLE_STATE]"][!UpdateMeasure MeasureToggle]
+```
+</details>
