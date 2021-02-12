@@ -42,11 +42,9 @@ Update=1000
 DefaultUpdateDivider=-1
 ```
 
-<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DefaultUpdateDivider.clock.png" alt="left" align="left" width="107" height="45">  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DefaultUpdateDivider.Clock.png)
 Skin: Digital clock
 
-```
-```
 ONLY 1 measure: [MeasureTime] requires to be defined the **`UpdateDivider=1`**  
 
 > All measures and meters are only updated once when the skin is loaded or refreshed by [Rainmeter] section **`DefaultUpdateDivider=-1`** `Rainmeter Docs`  
@@ -90,11 +88,8 @@ SolidColor=00000001
 ```
 ```
 
-<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png" alt="left" align="left" width="160" height="40">  
-Skin: Change the font size by scrolling the mouse wheel button.  
-
-```
-```
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png)
+Skin: Changing the font size by scrolling the mouse wheel button.  
 
 #### BEFORE: with `DynamicVariables=1`
 
@@ -154,11 +149,8 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Set
 ```
 ```
 
-<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.MeasureName.1.png" alt="left" align="left" width="50" height="40">  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.MeasureName.1.png)
 Skin: Displays a counter value of the skin.  
-
-```
-```
 
 #### BEFORE: with `DynamicVariables=1`
 
