@@ -145,9 +145,10 @@ Usage: curl [options...] <url>
 #### HTTP response status codes
 > curl -s -I -w "%{http_code}" -o nul https://github.com
 ```
-</details>
 
 > [-w "%{\<format\>}"](https://curl.se/docs/manpage.html#-w) - curl Docs  
+
+</details>
 
 ### Data formats
 [JSON.org](https://www.json.org/json-en.html)  
