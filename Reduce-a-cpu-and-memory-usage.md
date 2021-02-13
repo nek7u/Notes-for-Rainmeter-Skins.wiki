@@ -150,6 +150,7 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Set
 </details>
 
 > [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption) - Rainmeter Docs  
+> [!SetOption Guide](https://docs.rainmeter.net/tips/setoption-guide/) - Rainmeter Docs  
 
 <details><summary>2. Defines a MeasureName option to the meter</summary>
 
