@@ -126,6 +126,7 @@ Usage: curl [options...] <url>
  -c, --cookie-jar <filename> Write cookies to <filename> after operation
  -d, --data <data>   HTTP POST data
  -I, --head          Show document info only
+ -i, --include       Include protocol response headers in the output
  -L, --location      Follow redirects
  -e, --referer <URL> Referrer URL
      --url <url>     URL to work with
