@@ -80,6 +80,7 @@ SolidColor=00000001
 
 > [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider) - Rainmeter Docs  
 > [OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction) - Rainmeter Docs  
+> [Time measure Format Codes](https://docs.rainmeter.net/manual/measures/time/#FormatCodes) - Rainmeter Docs  
 
 ***
 ### Use a `DynamicVariables=1` only when necessary
