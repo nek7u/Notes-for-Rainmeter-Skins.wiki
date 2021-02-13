@@ -12,6 +12,7 @@ WebParser Measure vs. RunCommand plugin + curl.exe[^1]
 |Cookie||:heavy_check_mark:|
 |via Proxy server|:heavy_check_mark:|:heavy_check_mark:|
 |UTF-8|:heavy_check_mark:|:heavy_check_mark:|
+|Response Header||:heavy_check_mark:|
 
 [^1]: curl.exe need to be allowed to access network by Windows Defender Firewall.  
 [^2]: curl.exe --compressed option  
