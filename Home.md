@@ -135,6 +135,11 @@ Usage: curl [options...] <url>
 ```
 </details>
 
+`utf-8` and curl.exe 
+```cmd
+> chcp 65001
+> curl https://github.com
+```
 
 ### Data formats
 [JSON.org](https://www.json.org/json-en.html)  
