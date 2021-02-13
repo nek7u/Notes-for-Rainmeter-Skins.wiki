@@ -11,6 +11,7 @@ AccurateText=1
 
 [Rainmeter Documentation](https://docs.rainmeter.net/)  
 
+## References
 
 ### [Rainmeter]
 [How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774) - Rainmeter Forum  
