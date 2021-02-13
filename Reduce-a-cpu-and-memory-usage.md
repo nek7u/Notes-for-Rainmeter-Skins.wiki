@@ -42,8 +42,9 @@ Update=1000
 DefaultUpdateDivider=-1
 ```
 
-Rainmeter skins are defined `Update=1000` `DefaultUpdateDivider=1` by default.  
+Rainmeter skins are defined the `Update=1000` `DefaultUpdateDivider=1` by default.  
 This means that all measures and meters are updating once every 1 second.  
+To change this behavior, defines a **`DefaultUpdateDivider=-1`** to the [Rainmeter] section.  
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DefaultUpdateDivider.Clock.png)
 Skin: Digital clock
