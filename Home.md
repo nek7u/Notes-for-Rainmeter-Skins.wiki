@@ -131,6 +131,7 @@ Usage: curl [options...] <url>
  -e, --referer <URL> Referrer URL
      --url <url>     URL to work with
  -X, --request <command> Specify request command to use
+ -u, --user <user:password> Server user and password
  -A, --user-agent <name> Send User-Agent <name> to server
  -w, --write-out <format> Use output FORMAT after completion
  -v, --verbose       Make the operation more talkative
@@ -143,10 +144,12 @@ Usage: curl [options...] <url>
 #### download a file
 > curl -O -L https://example.com/something.zip 
 #### HTTP response status codes
-> curl -s -I -w "%{http_code}" -o nul https://github.com
+> curl -s -I -w "%{response_code}" -o nul https://github.com
+#### Respose Header ETag
+curl -s -I https://github.com | findstr /r /i /c:"^ETag: .*$"
 ```
 
-> [-w "%{\<format\>}"](https://curl.se/docs/manpage.html#-w) - curl Docs  
+> [-w "%{variables}"](https://curl.se/docs/manpage.html#-w) - curl Docs  
 
 </details>
 
