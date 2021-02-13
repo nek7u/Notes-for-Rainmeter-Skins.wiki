@@ -132,18 +132,22 @@ Usage: curl [options...] <url>
      --url <url>     URL to work with
  -X, --request <command> Specify request command to use
  -A, --user-agent <name> Send User-Agent <name> to server
+ -w, --write-out <format> Use output FORMAT after completion
  -v, --verbose       Make the operation more talkative
 
+```
+
+```
+#### utf-8
+> chcp 65001
 #### download a file
-curl.exe -O -L https://example.com/something.zip 
+> curl -O -L https://example.com/something.zip 
+#### HTTP response status codes
+> curl -s -I -w "%{http_code}" -o nul https://github.com
 ```
 </details>
 
-* `utf-8` and curl.exe 
-```cmd
-> chcp 65001
-> curl https://github.com
-```
+> [-w "%{\<format\>}"](https://curl.se/docs/manpage.html#-w) - curl Docs  
 
 ### Data formats
 [JSON.org](https://www.json.org/json-en.html)  
