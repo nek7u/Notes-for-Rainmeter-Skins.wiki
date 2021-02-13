@@ -84,6 +84,31 @@ InlineSetting=Typography | code | index
 [HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) - MDN Web Docs  
 [Latest user agents](https://www.whatismybrowser.com/guides/the-latest-user-agent/)  
 
+<details><summary>Default HTTP Request headers and User-Agent by applications.</summary>
+
+
+
+```  
+
+curl.exe | curl 7.55.1 (Windows) libcurl/7.55.1 WinSSL  
+
+GET / HTTP/1.1
+Host: github.com
+User-Agent: curl/7.55.1
+Accept: */*
+```  
+
+```  
+WebParser measure | Rainmeter 4.4.0.3410 beta
+
+GET / HTTP/1.1
+Host: github.com
+User-Agent: Rainmeter WebParser plugin
+```  
+
+</details>
+
+
 <details><summary>curl.exe command line options</summary>
 
 ```
@@ -102,6 +127,7 @@ Usage: curl [options...] <url>
  -v, --verbose       Make the operation more talkative
 ```
 </details>
+
 
 ### Data formats
 [JSON.org](https://www.json.org/json-en.html)  
