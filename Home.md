@@ -86,10 +86,23 @@ InlineSetting=Typography | code | index
 
 <details><summary>Default HTTP Request headers and User-Agent by applications.</summary>
 
+```  
+WebParser measure | Rainmeter 4.4.0.3410 beta
 
-
+GET / HTTP/1.1
+Host: github.com
+User-Agent: Rainmeter WebParser plugin
 ```  
 
+```  
+FeedReader.dll plugin | FeedReader 2.3.0.0
+
+GET / HTTP/1.1
+Host: github.com
+Connection: Keep-Alive
+```  
+
+```  
 curl.exe | curl 7.55.1 (Windows) libcurl/7.55.1 WinSSL  
 
 GET / HTTP/1.1
@@ -98,13 +111,7 @@ User-Agent: curl/7.55.1
 Accept: */*
 ```  
 
-```  
-WebParser measure | Rainmeter 4.4.0.3410 beta
 
-GET / HTTP/1.1
-Host: github.com
-User-Agent: Rainmeter WebParser plugin
-```  
 
 </details>
 
