@@ -84,7 +84,7 @@ InlineSetting=Typography | code | index
 [HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) - MDN Web Docs  
 [Latest user agents](https://www.whatismybrowser.com/guides/the-latest-user-agent/)  
 
-<details><summary>Default HTTP Request headers and User-Agent by applications.</summary>
+<details><summary>Default HTTP Request headers and User-Agent by application.</summary>
 
 ```  
 WebParser measure | Rainmeter 4.4.0.3410 beta
