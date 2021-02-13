@@ -132,10 +132,13 @@ Usage: curl [options...] <url>
  -X, --request <command> Specify request command to use
  -A, --user-agent <name> Send User-Agent <name> to server
  -v, --verbose       Make the operation more talkative
+
+#### download a file
+curl.exe -O -L https://example.com/something.zip 
 ```
 </details>
 
-`utf-8` and curl.exe 
+* `utf-8` and curl.exe 
 ```cmd
 > chcp 65001
 > curl https://github.com
