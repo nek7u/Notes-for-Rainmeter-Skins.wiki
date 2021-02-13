@@ -101,9 +101,9 @@ Usage: curl [options...] <url>
 [XML Viewer](https://codebeautify.org/xmlviewer) - Code Beautify  
 
 ### Regular expressions
-[PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 [Online Tools](https://regex101.com/) - regular espressions 101  
-<details><summary>settings for Rainmeter suitable</summary>
+<details><summary>Regex101 settings for Rainmeter suitable</summary>
+[PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 
 1. **`PCRE(PHP <7.3)`** REGEX FLAGS: **`none`** for WebParser measure `RegExp=`
 ```ini
@@ -128,11 +128,13 @@ Substitute="(?:^\s+|\s+$)":""
 [PCRE backreference (backtrack|backtracking)](https://www.google.com/search?q=PCRE%20backreference%20(backtrack|backtracking)&hl=en&nfpr=1&lr=lang_en) - Google search   
 
 ### Lua
+[Online Lua](https://www.tutorialspoint.com/execute_lua_online.php)  
 [Lua Scripting](https://docs.rainmeter.net/manual/lua-scripting/) - Rainmeter Docs  
 [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
 [Date and Time Format](https://www.lua.org/pil/22.1.html)  
 [Pattern Match Functions](https://fhug.org.uk/kb/kb-article/understanding-lua-patterns/#ftoc-heading-2)  
-[Online Lua](https://www.tutorialspoint.com/execute_lua_online.php)  
+[lua](https://stackoverflow.com/questions/tagged/lua) [lua-table](https://stackoverflow.com/questions/tagged/lua-table) [lua-patterns](https://stackoverflow.com/questions/tagged/lua-patterns) - Stack Overflow Tags  
+[time - search](https://gist.github.com/search?l=Lua&q=time) [Lua](https://gist.github.com/search?q=language%3ALua) - GitHub Gist
 
 ### Misc
 [Unicode一覧](https://ja.wikipedia.org/wiki/Unicode一覧_0000-0FFF) - ja.Wikipedia  
