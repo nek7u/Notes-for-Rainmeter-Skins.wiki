@@ -2,7 +2,7 @@
 [MeasureParent]
 Measure=WebParser
 URL=https://example.com/
-RegExp=(?s)^.*$
+RegExp=(?s)^[\s\S]*$
 ```
 
 ### `.*` and `.+` are greedy by default.
