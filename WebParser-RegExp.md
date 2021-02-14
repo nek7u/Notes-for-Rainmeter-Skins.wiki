@@ -21,7 +21,7 @@ Test string `ABCDE` by <https://regex101.com/>
 ### What is the best Regular expressions for WebaParser measure to fetch a whole contents?
 #### 1. Online tool for testing
 [https://regex101.com/](https://regex101.com/)  
-`PCRE(PHP <7.3)` `REGEX FLAGS: none`  
+FLAVOR `PCRE(PHP <7.3)` FUNCTION `Match` REGEX FLAGS `none`  
 > [PCRE in the Rainmeter](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/pcre.h) not PCRE2  
 
 #### 2. Sample text
