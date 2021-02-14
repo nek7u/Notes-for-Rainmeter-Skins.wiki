@@ -160,18 +160,21 @@ curl -s -I https://github.com | findstr /r /i /c:"^ETag: .*$"
 
 ### Regular expressions
 [Online Tools](https://regex101.com/) - regular espressions 101  
-<details><summary>Regex101 settings for Rainmeter suitable</summary>
-[PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 
-1. **`PCRE(PHP <7.3)`** REGEX FLAGS: **`none`** for WebParser measure `RegExp=`
+<details><summary>Regex101 settings for Rainmeter suitable</summary>
+
+#### 1. WebParser measure `RegExp=`
 ```ini
 [MeasureWebParser]
 Measure=Webparser
 URL=https://example.com/
-RegExp=.+
+RegExp=^[\s\S]*$
 ```
 
-2. **`PCRE(PHP <7.3)`** REGEX FLAGS: **`/g`** for Measures `Substitute=`
+![](https://github.com/nek7u/Notes-for-Rainmeter-Skins/blob/main/m/regex101.WebParser.RegExp.png)  
+FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Match`** REGEX FLAGS **`none`**  
+
+#### 2. Measures `Substitute=`
 ```ini
 [MeasureString]
 Measure=String
@@ -179,8 +182,12 @@ String=something
 RegExpSubstitute=1
 Substitute="(?:^\s+|\s+$)":""
 ```
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/regex101.Measure.Substitute.png)  
+FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Substitution`** REGEX FLAGS **`g`**  
+
 </details>
 
+[PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 [about Regular Expressions](https://www.regular-expressions.info/)  
 [はじめての正規表現とベストプラクティス](https://techracho.bpsinc.jp/hachi8833/2020_11_12/62948)  
 [PCRE backreference (backtrack|backtracking)](https://www.google.com/search?q=PCRE%20backreference%20(backtrack|backtracking)&hl=en&nfpr=1&lr=lang_en) - Google search   
