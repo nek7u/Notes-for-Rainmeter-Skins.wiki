@@ -36,7 +36,7 @@ AccurateText=1
 ```
     
 |Hex|Dec|Alpha|
-|---|---:|---:|
+|:---:|---:|---:|
 |FF|255|100%|
 |E6|230|90%|
 |CC|204|80%|
@@ -50,6 +50,15 @@ AccurateText=1
 |00|0|0%|
 
 01: clickable alpha value, invisible  
+
+|Hex|Dec|Alpha||
+|:---:|---:|---:|---|
+|FF|255|100%|Default|
+|DE|222|87%|High Emphasis|
+|99|153|60%|Middle Empashis|
+|61|97|38%|Disabled|
+
+Material Design recommendation
 </details>  
 
 ### Fonts
