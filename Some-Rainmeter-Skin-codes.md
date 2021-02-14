@@ -1,4 +1,6 @@
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/ToggleN.png) Skin: Toggle a number by scrolling the mouse wheel.
+<details><summary>Toggle and Counter Loop Numbers</summary>
+
 ```ini
 [Rainmeter]
 Update=-1
@@ -51,3 +53,4 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 ```
 
 > [Counters Guide](https://docs.rainmeter.net/tips/counters-guide/) - Rainmeter Docs  
+</details>
