@@ -76,7 +76,7 @@ Basically, it desn't be required to use the capture expression `()` in the WebPa
 [MeasureParent]
 Measure=WebParser
 URL=https://example.com/
-RegExp=(?s)^.*$
+RegExp=(?s)^[\s\S]*$
 ```
 
 #### 4. References
