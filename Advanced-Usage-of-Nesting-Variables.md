@@ -107,39 +107,10 @@ DynamicVariables=1
 
 ### !SetVariable and Nesting Variables  
 
+<details><summary>Mouse Action</summary>
+
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/SetVariable.NestedVariables.png) 
 Skin: Left-click to toggle the OFF/ON status. The status is saved by `!WriteKeyValue` bang.
-
-<details><summary>!SetVariable and Variable</summary>
-
-```ini
-[Rainmeter]
-Update=-1
-AccurateText=1
-
-[Variables]
-TOGGLE_STATE=0
-
-[MeasureToggle]
-Measure=String
-IfCondition=0=#TOGGLE_STATE#
-IfTrueAction=[!SetOption MeterState Text "OFF"]
-IfFalseAction=[!SetOption MeterState Text "ON"]
-OnUpdateAction=[!UpdateMeter MeterState][!Redraw]
-DynamicVariables=1
-
-[MeterState]
-Meter=String
-AntiAlias=1
-FontColor=000000DE
-FontFace=Segoe UI
-FontSize=20
-SolidColor=00000001
-LeftMouseUpAction=[!SetVariable TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!WriteKeyValue Variables TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!UpdateMeasure MeasureToggle]
-```
-</details>
-
-<details><summary>!SetVariable and Nesting Variable</summary>
 
 ```ini
 [Rainmeter]
@@ -172,4 +143,64 @@ LeftMouseUpAction=[!SetVariable TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!WriteKeyValu
 **AFTER:** `[!WriteKeyValue Variables TOGGLE_STATE "[#TOGGLE_STATE]"]`  
 
 Sets a new value by `!SetVariable` bang and the new value can be resolved by using `[#TOGGLE_STATE]` (Nested Variable) in the same Action.
+
+> [IfConditions](https://docs.rainmeter.net/manual/measures/general-options/ifconditions/) - Rainmeter Docs  
+> [!SetVariable](https://docs.rainmeter.net/manual/bangs/#SetVariable) - Rainmeter Docs  
+> [!WriteKeyValue](https://docs.rainmeter.net/manual/bangs/#WriteKeyValue) - Rainmeter Docs  
+> [LeftMouseUpAction](https://docs.rainmeter.net/manual/mouse-actions/#LeftMouseUpAction) - Rainmeter Docs  
+
+</details>
+
+<details><summary>Context Menu</summary>
+
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/SetVariable.NestedVariables.ContextMenu.png) 
+Skin: Changing a scale factor of the font size with context menu.
+
+```ini
+[Rainmeter]
+Update=-1
+AccurateText=1
+ContextTitle=Scale Factor (#SCALE_FACTOR#)
+ContextAction=[]
+ContextTitle2=-
+ContextAction2=[]
+ContextTitle3=1
+ContextAction3=[!SetVariable SCALE_FACTOR 1]#ACTION1#
+ContextTitle4=2
+ContextAction4=[!SetVariable SCALE_FACTOR 2]#ACTION1#
+ContextTitle5=3
+ContextAction5=[!SetVariable SCALE_FACTOR 3]#ACTION1#
+ContextTitle6=-
+ContextAction6=[]
+ContextTitle7=Skin menu...
+ContextAction7=[!SkinMenu]
+ContextTitle8=&Edit skin
+ContextAction8=[!EditSkin]
+ContextTitle9=&Refresh skin
+ContextAction9=[!Refresh]
+ContextTitle10=&Unload skin
+ContextAction10=[!DeactivateConfig]
+RightMouseUpAction=[!SkinCustomMenu]
+
+[Variables]
+SCALE_FACTOR=1
+FONT_SIZE=20
+ACTION1=[!SetOption MeterString1 FontSize "(#FONT_SIZE#*[#*SCALE_FACTOR*])"][!UpdateMeter MeterString1][!Redraw]
+
+[MeterString1]
+Meter=String
+Text=Right-Click
+AntiAlias=1
+FontColor=000000DE
+FontFace=Segoe UI
+FontSize=#FONT_SIZE#
+SolidColor=00000001
+```
+
+`[#*SCALE_FACTOR*]` Escaping Variable
+
+> [Context options](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context) - Rainmeter Docs  
+> [!SkinCustomMenu](https://docs.rainmeter.net/manual/bangs/#SkinCustomMenu) - Rainmeter Docs  
+> [Escaping Variables](https://docs.rainmeter.net/manual/variables/#Escape) - Rainmeter Docs  
+
 </details>
