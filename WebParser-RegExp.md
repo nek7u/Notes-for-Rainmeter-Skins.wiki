@@ -2,7 +2,7 @@
 [MeasureParent]
 Measure=WebParser
 URL=https://example.com/
-RegExp=(?s)^[\s\S]*$
+RegExp=^[\s\S]*$
 ```
 
 ### `.*` and `.+` are greedy by default.
@@ -76,7 +76,7 @@ Basically, it desn't be required to use the capture expression `()` in the WebPa
 [MeasureParent]
 Measure=WebParser
 URL=https://example.com/
-RegExp=(?s)^[\s\S]*$
+RegExp=^[\s\S]*$
 ```
 
 #### 4. References
