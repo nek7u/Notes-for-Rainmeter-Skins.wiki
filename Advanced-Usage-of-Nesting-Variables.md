@@ -101,6 +101,9 @@ DynamicVariables=1
 **AFTER:** **`[#FONT_SIZE]`**  
 **This code works.**  
 > when the Nesting Variables syntax is used in bangs, the values are always dynamically resolved when they are used, including in the [Rainmeter] section of the skin. `Rainmeter Docs` 
+
+> [MouseScrollDownAction](https://docs.rainmeter.net/manual/mouse-actions/#MouseScrollDownAction) - Rainmeter Docs  
+
 </details>
 
 ***
