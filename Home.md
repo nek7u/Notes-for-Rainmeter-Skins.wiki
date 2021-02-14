@@ -121,7 +121,7 @@ Accept: */*
 ```
 
 Usage: curl [options...] <url>
-     --compressed    Request compressed response
+ (    --compressed    Request compressed response)
  -b, --cookie <data> Send cookies from string/file
  -c, --cookie-jar <filename> Write cookies to <filename> after operation
  -d, --data <data>   HTTP POST data
