@@ -31,6 +31,7 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 
 > [Update](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Update) - Rainmeter Docs  
 > **[How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774)** - Rainmeter Forum  
+> [void Skin::Update(bool refresh)](https://github.com/rainmeter/rainmeter/blob/master/Library/Skin.cpp#L3124) - Github Rainmeter Skin.cpp  
 > [About a `Update=1000`](https://forum.rainmeter.net/viewtopic.php?t=28548#p148890) - Rainmeter Forum  
 
 ***
