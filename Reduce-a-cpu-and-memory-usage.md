@@ -227,7 +227,7 @@ SolidColor=00000001
 ```ini
 [MeasureScript]
 Measure=Script
-ScriptFile=#CURRENTPATH#Script.lua
+ScriptFile=#@#Script.lua
 Disabled=1
 ```
 
