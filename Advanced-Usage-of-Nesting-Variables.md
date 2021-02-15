@@ -6,8 +6,7 @@ VAR=0
 > `#VAR#` Normal variables syntax to be referenced  
 > `[#VAR]` Nested variables syntax to be referenced  
 
-> [Variables](https://docs.rainmeter.net/manual/variables/) - Rainmeter Docs  
-> [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/) - Rainmeter Docs  
+> [Variables](https://docs.rainmeter.net/manual/variables/), [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/) - Rainmeter Docs  
 
 ***
 
@@ -102,7 +101,7 @@ DynamicVariables=1
 **This code works.**  
 > when the Nesting Variables syntax is used in bangs, the values are always dynamically resolved when they are used, including in the [Rainmeter] section of the skin. `Rainmeter Docs` 
 
-> [MouseScrollDownAction](https://docs.rainmeter.net/manual/mouse-actions/#MouseScrollDownAction) - Rainmeter Docs  
+> [MouseScrollDownAction](https://docs.rainmeter.net/manual/mouse-actions/#MouseScrollDownAction), [MouseScrollUpAction](https://docs.rainmeter.net/manual/mouse-actions/#MouseScrollUpAction) - Rainmeter Docs  
 
 See also: [!SetOption bang and avoid using `DynamicVariables=1`](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#use-a-dynamicvariables1-only-when-necessary)  
 </details>
@@ -148,10 +147,7 @@ LeftMouseUpAction=[!SetVariable TOGGLE_STATE "(1-#TOGGLE_STATE#)"][!WriteKeyValu
 
 Sets a new value by `!SetVariable` bang and the new value can be resolved by using `[#TOGGLE_STATE]` (Nested Variable) in the same Action.
 
-> [IfConditions](https://docs.rainmeter.net/manual/measures/general-options/ifconditions/) - Rainmeter Docs  
-> [!SetVariable](https://docs.rainmeter.net/manual/bangs/#SetVariable) - Rainmeter Docs  
-> [!WriteKeyValue](https://docs.rainmeter.net/manual/bangs/#WriteKeyValue) - Rainmeter Docs  
-> [LeftMouseUpAction](https://docs.rainmeter.net/manual/mouse-actions/#LeftMouseUpAction) - Rainmeter Docs  
+> [IfConditions](https://docs.rainmeter.net/manual/measures/general-options/ifconditions/), [!SetVariable](https://docs.rainmeter.net/manual/bangs/#SetVariable), [!WriteKeyValue](https://docs.rainmeter.net/manual/bangs/#WriteKeyValue), [LeftMouseUpAction](https://docs.rainmeter.net/manual/mouse-actions/#LeftMouseUpAction) - Rainmeter Docs  
 
 </details>
 
@@ -203,8 +199,6 @@ SolidColor=00000001
 
 `[#*SCALE_FACTOR*]` Escaping Variable
 
-> [Context options](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context) - Rainmeter Docs  
-> [!SkinCustomMenu](https://docs.rainmeter.net/manual/bangs/#SkinCustomMenu) - Rainmeter Docs  
-> [Escaping Variables](https://docs.rainmeter.net/manual/variables/#Escape) - Rainmeter Docs  
+> [Context options](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context), [!SkinCustomMenu](https://docs.rainmeter.net/manual/bangs/#SkinCustomMenu), [Escaping Variables](https://docs.rainmeter.net/manual/variables/#Escape) - Rainmeter Docs  
 
 </details>
