@@ -81,8 +81,7 @@ RegExp=^[\s\S]*$
 
 #### 4. References
 > [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
-> [WebParser measure](https://docs.rainmeter.net/manual/measures/webparser/) - Rainmeter Docs  
-> [Resources for regular expressions](https://docs.rainmeter.net/manual/skins/option-types/#Resources) - Rainmeter Docs  
+> [WebParser measure](https://docs.rainmeter.net/manual/measures/webparser/), [Resources for regular expressions](https://docs.rainmeter.net/manual/skins/option-types/#Resources) - Rainmeter Docs  
 > [PCRE backreference (backtrack|backtracking)](https://www.google.com/search?q=PCRE%20backreference%20(backtrack|backtracking)&hl=en&nfpr=1&lr=lang_en) - Google search   
 
 
