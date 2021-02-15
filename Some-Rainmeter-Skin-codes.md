@@ -4,7 +4,6 @@
 ```ini
 [Rainmeter]
 Update=-1
-;DefaultUpdateDivider=-1
 AccurateText=1
 
 [Variables]
