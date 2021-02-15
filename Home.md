@@ -154,8 +154,12 @@ Usage: curl [options...] <url>
 > curl -O -L https://example.com/something.zip 
 #### HTTP response status codes
 > curl -s -I -w "%{response_code}" -o nul https://github.com
+#### Respose Header
+> curl -s -I https://github.com
 #### Respose Header ETag
-curl -s -I https://github.com | findstr /r /i /c:"^ETag: .*$"
+> curl -s -I https://github.com | findstr /r /i /c:"^ETag: .*$"
+#### Respose Header & Body
+> curl -s -i https://github.com
 ```
 
 > [-w "%{variables}"](https://curl.se/docs/manpage.html#-w) - curl Docs  
