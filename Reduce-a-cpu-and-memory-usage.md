@@ -145,6 +145,10 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Set
 > `Clamp(x, low, high)`: Restricts value x to low and high limits.  
 > [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption), [!SetOption Guide](https://docs.rainmeter.net/tips/setoption-guide/) - Rainmeter Docs  
 
+> A measure has `Initialize()` `Reload()` `Update()` `Finalize()` in the source code. `DynamicVariables=1` causes both `Reload()` and `Update()` to be run on each update, instead of just Update().  
+> What !SetOption does is in effect set DynamicVariables=1 on the measure or meter for the next update, then it is turned back off again. [Rainmeter - Forum](https://forum.rainmeter.net/viewtopic.php?t=31266&hilit=DynamicVariables#p158648)  
+> Tips: Force a measure or meter to resolve and reread the option values, use `!SetOption` and overwrite EXISTING option value. `[!SetOption MeterName AntiAlias 1]` from "1" to "1". [Rainmeter - Forum](https://forum.rainmeter.net/viewtopic.php?t=31266&start=10&hilit=!SetOption#p158661)
+
 </details>
 
 
