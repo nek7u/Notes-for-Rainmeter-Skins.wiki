@@ -249,6 +249,9 @@ end
 -- end
 ```
 
+Setting a measure `UpdateDivider=-1`, it will be updated once when the skin is loaded or refreshed.  
+Setting a measure 'Disabled=1' or `Paused=1`, it doesn't be updated.  
+
 > [Script measure](https://docs.rainmeter.net/manual/measures/script/), [Lua Scripting](https://docs.rainmeter.net/manual/lua-scripting/) - Rainmeter Docs  
 
 ***
