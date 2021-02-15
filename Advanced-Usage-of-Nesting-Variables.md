@@ -104,6 +104,7 @@ DynamicVariables=1
 
 > [MouseScrollDownAction](https://docs.rainmeter.net/manual/mouse-actions/#MouseScrollDownAction) - Rainmeter Docs  
 
+See also: [!SetOption bang and avoid using `DynamicVariables=1`](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#use-a-dynamicvariables1-only-when-necessary)  
 </details>
 
 ***
