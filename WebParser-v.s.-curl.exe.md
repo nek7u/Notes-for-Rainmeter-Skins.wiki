@@ -19,8 +19,7 @@ WebParser Measure vs. RunCommand plugin + curl.exe[^1]
 gzip not avairable | curl 7.55.1 (Windows) libcurl/7.55.1 | Windows 10 1909  
 gzip avairable | curl 7.70.0 (x86_64-pc-win32) libcurl/7.70.0  
 
-> [WebParser Measure](https://docs.rainmeter.net/manual/measures/webparser/) - Rainmeter Docs  
-> [RunCommand plugin](https://docs.rainmeter.net/manual/plugins/runcommand/) - Rainmeter Docs  
+> [WebParser Measure](https://docs.rainmeter.net/manual/measures/webparser/), [RunCommand plugin](https://docs.rainmeter.net/manual/plugins/runcommand/) - Rainmeter Docs  
 > [curl.exe for windows](https://curl.haxx.se/windows/)  
 
 2020-05-28 Windows 10 1909
