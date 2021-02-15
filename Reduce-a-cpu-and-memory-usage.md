@@ -30,8 +30,7 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 |60000|1|weather, rss feed (`UpdateRate=10` to WebParser measure)|
 
 > [Update](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Update) - Rainmeter Docs  
-> **[How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774)** - Rainmeter Forum  
-> [void Skin::Update(bool refresh)](https://github.com/rainmeter/rainmeter/blob/master/Library/Skin.cpp#L3124) - Github Rainmeter Skin.cpp  
+> **[How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774)** - Rainmeter Forum, [void Skin::Update(bool refresh)](https://github.com/rainmeter/rainmeter/blob/master/Library/Skin.cpp#L3124) - Github Rainmeter Skin.cpp  
 > [About a `Update=1000`](https://forum.rainmeter.net/viewtopic.php?t=28548#p148890) - Rainmeter Forum  
 
 ***
@@ -79,17 +78,14 @@ SolidColor=00000001
 ; Update every 60 seconds.
 ```
 
-> [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider) - Rainmeter Docs  
-> [OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction) - Rainmeter Docs  
-> [Time measure Format Codes](https://docs.rainmeter.net/manual/measures/time/#FormatCodes) - Rainmeter Docs  
+> [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider), [OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction), [Time measure Format Codes](https://docs.rainmeter.net/manual/measures/time/#FormatCodes) - Rainmeter Docs  
 
 ***
 ### Use a `DynamicVariables=1` only when necessary
 
 > When a meter or measure has dynamic variables enabled, Rainmeter uses marginally more processor power. --snip-- , it is recommended to use dynamic variables only when necessary, and use alternatives such as !SetOption in other cases. `Rainmeter Docs`
 
-> [Dynamic Variables](https://docs.rainmeter.net/manual/variables/#DynamicVariables) - Rainmeter Docs  
-> [Dynamic Cheat Sheet](https://docs.rainmeter.net/tips/dynamiccheatsheet/) - Rainmeter Docs  
+> [Dynamic Variables](https://docs.rainmeter.net/manual/variables/#DynamicVariables), [Dynamic Cheat Sheet](https://docs.rainmeter.net/tips/dynamiccheatsheet/) - Rainmeter Docs  
 
 <details><summary>1. Using a !SetOption bang</summary>
 
@@ -150,8 +146,7 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Set
 
 </details>
 
-> [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption) - Rainmeter Docs  
-> [!SetOption Guide](https://docs.rainmeter.net/tips/setoption-guide/) - Rainmeter Docs  
+> [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption), [!SetOption Guide](https://docs.rainmeter.net/tips/setoption-guide/) - Rainmeter Docs  
 
 <details><summary>2. Defines a MeasureName option to the meter</summary>
 
@@ -250,7 +245,6 @@ end
 -- end
 ```
 
-> [Script measure](https://docs.rainmeter.net/manual/measures/script/) - Rainmeter Docs  
-> [Lua Scripting](https://docs.rainmeter.net/manual/lua-scripting/) - Rainmeter Docs  
+> [Script measure](https://docs.rainmeter.net/manual/measures/script/), [Lua Scripting](https://docs.rainmeter.net/manual/lua-scripting/) - Rainmeter Docs  
 
 ***
