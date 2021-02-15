@@ -205,7 +205,7 @@ FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Substitution`** REGEX FLAGS **`g`**
 [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 [about Regular Expressions](https://www.regular-expressions.info/)  
 [はじめての正規表現とベストプラクティス](https://techracho.bpsinc.jp/hachi8833/2020_11_12/62948)  
-[PCRE backreference (backtrack|backtracking)](https://www.google.com/search?q=PCRE%20backreference%20(backtrack|backtracking)&hl=en&nfpr=1&lr=lang_en) - Google search   
+[PCRE (backtrack|backtracking)](https://www.google.com/search?q=PCRE%20(backtrack|backtracking)&hl=en&nfpr=1&lr=lang_en) - Google search   
 
 ### Lua
 [Online Lua](https://www.tutorialspoint.com/execute_lua_online.php)  
