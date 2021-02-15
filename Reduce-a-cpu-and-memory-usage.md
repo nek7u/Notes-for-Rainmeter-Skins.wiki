@@ -143,10 +143,10 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Set
 ```
 
 > `Clamp(x, low, high)`: Restricts value x to low and high limits.  
+> [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption), [!SetOption Guide](https://docs.rainmeter.net/tips/setoption-guide/) - Rainmeter Docs  
 
 </details>
 
-> [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption), [!SetOption Guide](https://docs.rainmeter.net/tips/setoption-guide/) - Rainmeter Docs  
 
 <details><summary>2. Defines a MeasureName option to the meter</summary>
 
@@ -208,13 +208,13 @@ FontSize=24
 SolidColor=00000001
 ;DynamicVariables=1
 ```
-> If you are "binding" a measure to a meter with the MeasureName option, you don't need either [] or DynamicVariables. `Rainmeter Docs`  
-
+> If you are "binding" a measure to a meter with the MeasureName option, you don't need either [] or DynamicVariables.  
 > Counter: The number of update cycles from the time the skin is loaded. `Rainmeter Docs`  
 
+> [MeasureName](https://docs.rainmeter.net/manual/meters/general-options/#MeasureName) - Rainmeter Docs 
 </details>
 
-> [MeasureName](https://docs.rainmeter.net/manual/meters/general-options/#MeasureName) - Rainmeter Docs  
+ 
 
 ***
 
