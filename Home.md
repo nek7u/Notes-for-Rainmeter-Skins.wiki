@@ -130,7 +130,7 @@ Accept: */*
 ```
 
 Usage: curl [options...] <url>
-     --compressed    Request compressed response. not supported ver.7.55.1
+     --compressed    Request compressed response | not supported ver.7.55.1
  -b, --cookie <data> Send cookies from string/file
  -c, --cookie-jar <filename> Write cookies to <filename> after operation
  -d, --data <data>   HTTP POST data
@@ -138,8 +138,10 @@ Usage: curl [options...] <url>
  -i, --include       Include protocol response headers in the output
  -L, --location      Follow redirects
  -e, --referer <URL> Referrer URL
-     --url <url>     URL to work with
+ -O, --remote-name   Write output to a file named as the remote file
  -X, --request <command> Specify request command to use
+ -s, --silent        Silent mode
+     --url <url>     URL to work with
  -u, --user <user:password> Server user and password
  -A, --user-agent <name> Send User-Agent <name> to server
  -w, --write-out <format> Use output FORMAT after completion
