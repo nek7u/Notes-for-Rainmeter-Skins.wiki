@@ -130,7 +130,7 @@ Accept: */*
 ```
 
 Usage: curl [options...] <url>
- (    --compressed    Request compressed response)
+     --compressed    Request compressed response. not supported ver.7.55.1
  -b, --cookie <data> Send cookies from string/file
  -c, --cookie-jar <filename> Write cookies to <filename> after operation
  -d, --data <data>   HTTP POST data
