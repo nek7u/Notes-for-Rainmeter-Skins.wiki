@@ -99,7 +99,7 @@ FinishAction=[!SetOptionGroup groupResponse String "[#CURRENTSECTION#]"][!Update
 [msResponseHeader]
 Measure=String
 RegExpSubstitute=1
-;;Following regular expression is NOT strict. This code might cause Rainmeter.exe to crash.
+;;The following regular expression is NOT strict. This code might cause Rainmeter.exe to crash.
 Substitute="^([\s\S]+?)[\n]{2,}(?(?!(?:HTTP\/))[\s\S]+)$":"\1"
 Group=groupResponse
 
