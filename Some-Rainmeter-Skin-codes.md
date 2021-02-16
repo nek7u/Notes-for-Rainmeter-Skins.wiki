@@ -56,6 +56,11 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 ***
 
 <img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/RunCommand.curl.png" width="240" height="160" /> Skin: Displays HTTP response headers and response body. Testing a possibility of RunCommand Plugin + curl.exe.  
+
+<details><summary>Animated Demo</summary>
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/RunCommand.curl.gif)  
+</details>
+
 <details><summary>HTTP response headers and body</summary>
 
 `RunCommand.curl.ini`
