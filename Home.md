@@ -91,7 +91,7 @@ InlineSetting=Typography | code | index
 ### Network protocol & tools
 [HTTP headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers) - MDN Web Docs  
 [HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) - MDN Web Docs  
-[Latest user agents](https://www.whatismybrowser.com/guides/the-latest-user-agent/)  
+[Latest user agents](https://www.whatismybrowser.com/guides/the-latest-user-agent/) - WhatIsMyBrowser.com  
 
 <details><summary>Default HTTP Request headers and User-Agent by application.</summary>
 
