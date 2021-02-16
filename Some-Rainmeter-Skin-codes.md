@@ -2,66 +2,6 @@
 <details><summary>Toggle and Counter Loop Numbers</summary>
 
 ```ini
-[Rainmeter]
-Update=-1
-AccurateText=1
-
-[Variables]
-VAR01=0
-VAR03=0
-VAR14=1
-
-[Style1]
-X=4R
-W=40
-AntiAlias=1
-FontColor=000000DE
-FontFace=Segoe UI
-FontSize=20
-SolidColor=EFEFEFFF
-StringAlign=Center
-
-; Toggle 0..1
-[MeterToggle01]
-Meter=String
-Text=#VAR01#
-X=20
-MeterStyle=Style1
-ToolTipText=0..1
-MouseScrollDownAction=[!SetVariable VAR01 "(1-#VAR01#)"][!SetOption #CURRENTSECTION# Text "[#VAR01]"][!UpdateMeter #CURRENTSECTION#][!Redraw]
-MouseScrollUpAction=[!SetVariable VAR01 "(1-#VAR01#)"][!SetOption #CURRENTSECTION# Text "[#VAR01]"][!UpdateMeter #CURRENTSECTION#][!Redraw]
-
-; Loop 0..1..2..3
-[MeterToggle03]
-Meter=String
-Text=#VAR03#
-MeterStyle=Style1
-ToolTipText=0..3
-MouseScrollDownAction=[!SetVariable VAR03 "((0=#VAR03#)?3:(#VAR03#-1))"][!SetOption #CURRENTSECTION# Text "[#VAR03]"][!UpdateMeter #CURRENTSECTION#][!Redraw]
-MouseScrollUpAction=[!SetVariable VAR03 "((3=#VAR03#)?0:(#VAR03#+1))"][!SetOption #CURRENTSECTION# Text "[#VAR03]"][!UpdateMeter #CURRENTSECTION#][!Redraw]
-
-; Loop 1..2..3..4
-[MeterToggle14]
-Meter=String
-Text=#VAR14#
-MeterStyle=Style1
-ToolTipText=1..4
-MouseScrollDownAction=[!SetVariable VAR14 "((1=#VAR14#)?4:(#VAR14#-1))"][!SetOption #CURRENTSECTION# Text "[#VAR14]"][!UpdateMeter #CURRENTSECTION#][!Redraw]
-MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOption #CURRENTSECTION# Text "[#VAR14]"][!UpdateMeter #CURRENTSECTION#][!Redraw]
-
-```
-
-> [Counters Guide](https://docs.rainmeter.net/tips/counters-guide/) - Rainmeter Docs  
-</details>
-
-***
-
-<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/RunCommand.curl.png" width="240" height="160" /> Skin: Displays HTTP response headers and response body. Testing a possibility of RunCommand Plugin + curl.exe.  
-<details><summary>HTTP response headers and body</summary>
-
-`RunCommand.curl.ini`
-
-```ini
 ;;20210217
 ;;UTF-16LE BOM / UCS-2 LE BOM
 
@@ -73,7 +13,7 @@ CONTENT_HEIGHT=0
 SKIN_WIDTH=480
 SKIN_HEIGHT=320
 URL=https://twitter.com/
-USER_AGENT="-A "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.152 Mobile Safari/537.36""
+USER_AGENT=
 
 [msScript]
 Measure=Script
@@ -257,6 +197,7 @@ Version=20210217
 License=Creative Commons BY-NC-ND 3.0
 Information=Displays HTTP response headers and response body.|Testing a possibility of RunCommand Plugin + curl.exe.
 ;;Scrolling Text in a Container by jsmorley | https://forum.rainmeter.net/viewtopic.php?t=31531
+
 ```
 
 `RunCommand.curl.lua`
