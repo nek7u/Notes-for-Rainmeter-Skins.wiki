@@ -106,6 +106,7 @@ Group=groupResponse
 [msResponseBody]
 Measure=String
 RegExpSubstitute=1
+;;The following regular expression is NOT strict. This code might cause Rainmeter.exe to crash.
 Substitute="^[\s\S]+?[\n]{2,}(?(?!(?:HTTP\/))([\s\S]+))$":"\1"
 Group=groupResponse
 OnUpdateAction=[!UpdateMeter mtContent][!Redraw][!CommandMeasure msScript "setCONTENT_HEIGHT('mtContent')"]
