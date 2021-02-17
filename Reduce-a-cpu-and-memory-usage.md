@@ -218,7 +218,100 @@ SolidColor=00000001
 > [MeasureName](https://docs.rainmeter.net/manual/meters/general-options/#MeasureName) - Rainmeter Docs 
 </details>
 
- 
+<details><summary>3. Force dynamically resolve the variables at the next measure or meter update.</summary>
+
+```
+```
+
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.1time.png)
+Skin: Lock/Unlock the skin (Draggable or not) by context menu.  
+
+#### BEFORE: with `DynamicVariables=1`
+
+```ini
+[Rainmeter]
+Update=-1
+;DefaultUpdateDivider=-1
+AccurateText=1
+ContextTitle=#MENU1#
+ContextAction=[!WriteKeyValue Variables LOCK_SKIN (1-#LOCK_SKIN#)][!SetVariable LOCK_SKIN (1-#LOCK_SKIN#)][!UpdateMeasure msAction_LOCK_SKIN]
+ContextTitle2=-
+ContextAction2=[]
+ContextTitle3=Skin menu...
+ContextAction3=[!SkinMenu]
+ContextTitle4=&Edit skin
+ContextAction4=[!EditSkin]
+ContextTitle5=&Refresh skin
+ContextAction5=[!Refresh]
+ContextTitle6=&Unload skin
+ContextAction6=[!DeactivateConfig]
+RightMouseUpAction=[!SkinCustomMenu]
+
+[Variables]
+LOCK_SKIN=0
+
+[msAction_LOCK_SKIN]
+Measure=String
+IfCondition=1=#LOCK_SKIN#
+IfTrueAction=[!Draggable 0][!SetVariable MENU1 "&Lock the skin [\x2714]"]
+IfFalseAction=[!Draggable 1][!SetVariable MENU1 "&Lock the skin"]
+DynamicVariables=1
+
+[MeterString]
+Meter=String
+Text=Right-click
+AntiAlias=1
+FontColor=000000DE
+FontFace=Segoe UI
+FontSize=20
+SolidColor=00000001
+```
+
+#### AFTER: `[!SetOption measure/meter DynamicVariables 0]`
+
+```ini
+[Rainmeter]
+Update=-1
+;DefaultUpdateDivider=-1
+AccurateText=1
+ContextTitle=#MENU1#
+;ContextAction=[!WriteKeyValue Variables LOCK_SKIN (1-#LOCK_SKIN#)][!SetVariable LOCK_SKIN (1-#LOCK_SKIN#)][!UpdateMeasure msAction_LOCK_SKIN]
+ContextAction=[!WriteKeyValue Variables LOCK_SKIN (1-#LOCK_SKIN#)][!SetVariable LOCK_SKIN (1-#LOCK_SKIN#)][!SetOption msAction_LOCK_SKIN DynamicVariables 0][!UpdateMeasure msAction_LOCK_SKIN]
+ContextTitle2=-
+ContextAction2=[]
+ContextTitle3=Skin menu...
+ContextAction3=[!SkinMenu]
+ContextTitle4=&Edit skin
+ContextAction4=[!EditSkin]
+ContextTitle5=&Refresh skin
+ContextAction5=[!Refresh]
+ContextTitle6=&Unload skin
+ContextAction6=[!DeactivateConfig]
+RightMouseUpAction=[!SkinCustomMenu]
+
+[Variables]
+LOCK_SKIN=0
+
+[msAction_LOCK_SKIN]
+Measure=String
+IfCondition=1=#LOCK_SKIN#
+IfTrueAction=[!Draggable 0][!SetVariable MENU1 "&Lock the skin [\x2714]"]
+IfFalseAction=[!Draggable 1][!SetVariable MENU1 "&Lock the skin"]
+;DynamicVariables=1
+
+[MeterString]
+Meter=String
+Text=Right-click
+AntiAlias=1
+FontColor=000000DE
+FontFace=Segoe UI
+FontSize=20
+SolidColor=00000001
+```
+
+
+</details>
+
 
 ***
 
