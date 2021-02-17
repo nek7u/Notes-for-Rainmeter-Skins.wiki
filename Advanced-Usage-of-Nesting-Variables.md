@@ -165,11 +165,11 @@ ContextAction=[]
 ContextTitle2=-
 ContextAction2=[]
 ContextTitle3=1
-ContextAction3=[!SetVariable SCALE_FACTOR 1]#ACTION1#
+ContextAction3=[!SetVariable SCALE_FACTOR 1]#ACTIONS1#
 ContextTitle4=2
-ContextAction4=[!SetVariable SCALE_FACTOR 2]#ACTION1#
+ContextAction4=[!SetVariable SCALE_FACTOR 2]#ACTIONS1#
 ContextTitle5=3
-ContextAction5=[!SetVariable SCALE_FACTOR 3]#ACTION1#
+ContextAction5=[!SetVariable SCALE_FACTOR 3]#ACTIONS1#
 ContextTitle6=-
 ContextAction6=[]
 ContextTitle7=Skin menu...
@@ -185,7 +185,7 @@ RightMouseUpAction=[!SkinCustomMenu]
 [Variables]
 SCALE_FACTOR=1
 FONT_SIZE=20
-ACTION1=[!SetOption MeterString1 FontSize "(#FONT_SIZE#*[#*SCALE_FACTOR*])"][!UpdateMeter MeterString1][!Redraw]
+ACTIONS1=[!SetOption MeterString1 FontSize "(#FONT_SIZE#*[#*SCALE_FACTOR*])"][!UpdateMeter MeterString1][!Redraw]
 
 [MeterString1]
 Meter=String
