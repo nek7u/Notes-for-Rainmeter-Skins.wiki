@@ -73,7 +73,7 @@ SHA256 `1644b91b28a2d49acf696cda95878ee140e506d8c76fe38d0521fde363928435`
 <details><summary>Code</summary>
 
 * `Update=-1` in the [Rainmeter] section.
-* There are not sections those have a `DynamicVariables=1`
+* There are not sections having a `DynamicVariables=1`
 * Using a Mouse.dll plugin to grab a scrollbar button.
 * Advanced context menus with tree structures.
 
