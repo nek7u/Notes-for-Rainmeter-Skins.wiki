@@ -138,6 +138,7 @@ Usage: curl [options...] <url>
  -I, --head          Show document info only
  -i, --include       Include protocol response headers in the output
  -L, --location      Follow redirects
+ -o, --output <file> Write to file instead of stdout
  -e, --referer <URL> Referrer URL
  -O, --remote-name   Write output to a file named as the remote file
  -X, --request <command> Specify request command to use
