@@ -224,7 +224,14 @@ FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Substitution`** REGEX FLAGS **`g`**
 [Rainmeter and DPI in Windows 10](https://forum.rainmeter.net/viewtopic.php?t=22272) - Rainmeter Forum  
 
 ### Resources
-[Rainmeter Logo and Icons](https://forum.rainmeter.net/viewtopic.php?t=28819) - Rainmeter Forum  
 [Material Icons](https://material.io/resources/icons/) - Google  
-[VectorConverter](https://forum.rainmeter.net/viewtopic.php?t=25334) (svg to shape meter) - Rainmeter Forum  
 [Shields.io](https://shields.io/) (badges)  
+
+### Rainmeter
+#### General
+[Rainmeter Logo and Icons](https://forum.rainmeter.net/viewtopic.php?t=28819) - Rainmeter Forum  
+[VectorConverter](https://forum.rainmeter.net/viewtopic.php?t=25334) (svg to shape meter) - Rainmeter Forum  
+
+#### Plugins
+[Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by NighthawkSLO  
+
