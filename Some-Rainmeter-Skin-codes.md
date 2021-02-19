@@ -96,7 +96,7 @@ SKIN_WIDTH=480
 SKIN_HEIGHT=320
 LOCK_SKIN=1
 URL=https://twitter.com/
-USER_AGENT="-A "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.152 Mobile Safari/537.36""
+USER_AGENT=
 ACT0=[!WriteKeyValue Variables CALLER_CONFIG "#CURRENTCONFIG#" "[#*FP*]"][!WriteKeyValue Variables CALLER_FILE "#CURRENTFILE#" "[#*FP*]"]
 
 ;;Script measure | https://docs.rainmeter.net/manual/measures/script/
