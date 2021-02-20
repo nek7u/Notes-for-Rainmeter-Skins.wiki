@@ -65,8 +65,8 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 
 <details><summary>Download</summary>
 
-[RunCommand+curl_20210220.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210220/RunCommand+curl_20210220.rmskin)  (120 KB, github.com)  
-SHA256 `6fa0a4648466af280ef481a6ff3115549b002d842f76d74f8e5bfd35c28aeef4`
+[RunCommand+curl_20210221.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210221/RunCommand+curl_20210221.rmskin)  (120 KB, github.com)  
+SHA256 `3b7f20ee942d9d7c526aefeffc4520d0e585e67920b1a8e03f632d2a5d0e9cb2`
 
 </details>
 
@@ -81,20 +81,21 @@ SHA256 `6fa0a4648466af280ef481a6ff3115549b002d842f76d74f8e5bfd35c28aeef4`
 
 ```ini
 
-;;20210220
+;;20210221
 ;;UTF-16LE BOM / UCS-2 LE BOM
 
 [Variables]
-FONT_HEIGHT=18
-CRNT_Y=0
-INIT_Y=0
 CONTENT_HEIGHT=0
+CRNT_Y=0
+FONT_HEIGHT=18
 FONT_NAME=Segoe UI
 FONT_SIZE=10
-FONT_WEIGHT=500
-SKIN_WIDTH=480
-SKIN_HEIGHT=320
+FONT_WEIGHT=600
+INIT_Y=0
 LOCK_SKIN=0
+SCROLLBAR_BUTTON_HEIGHT=20
+SKIN_HEIGHT=320
+SKIN_WIDTH=480
 URL=https://twitter.com/
 USER_AGENT=
 ACT0=[!WriteKeyValue Variables CALLER_CONFIG "#CURRENTCONFIG#" "[#*FP*]"][!WriteKeyValue Variables CALLER_FILE "#CURRENTFILE#" "[#*FP*]"]
@@ -112,24 +113,29 @@ Plugin=RunCommand
 Parameter=curl.exe -s -i -L --url #URL# #USER_AGENT#
 OutputType=UTF8
 Timeout=-1
-FinishAction=[!CommandMeasure msScript "setHEIGHT('mtFontHeight','FONT_HEIGHT')"][!HideMeter mtFontHeight][!EnableMeasureGroup groupResponse][!SetOptionGroup groupResponse String "[#CURRENTSECTION#]"][!UpdateMeasureGroup groupResponse]
+FinishAction=[!EnableMeasure msAction_UpdateContent][!EnableMeasureGroup groupResponse][!SetOptionGroup groupResponse String "[#CURRENTSECTION#]"][!UpdateMeasureGroup groupResponse]
 
 ;;Substitute | https://docs.rainmeter.net/manual/measures/general-options/substitute/
 [msResponseHeader]
 Measure=String
 RegExpSubstitute=1
 ;;The following regular expression is NOT strict. This code might cause Rainmeter.exe to crash.
-Substitute="^([\s\S]+?)[\n]{2,}(?(?!(?:HTTP\/))[\s\S]+)$":"\1"
-Group=groupResponse
+Substitute="^([\s\S]+?)[\n]{2,}(?(?!(?:HTTP\/\d))[\s\S]+)$":"\1"
 Disabled=1
+Group=groupResponse
 
 [msResponseBody]
 Measure=String
 RegExpSubstitute=1
 ;;The following regular expression is NOT strict. This code might cause Rainmeter.exe to crash.
-Substitute="^[\s\S]+?[\n]{2,}(?(?!(?:HTTP\/))([\s\S]+))$":"\1"
+Substitute="^[\s\S]+?[\n]{2,}(?(?!(?:HTTP\/\d))([\s\S]+))$":"\1"
+Disabled=1
 Group=groupResponse
-OnUpdateAction=[!UpdateMeter mtContent][!CommandMeasure msScript "setHEIGHT('mtContent','CONTENT_HEIGHT')"][!SetOption msAction_Toggle_ScrollBar DynamicVariables 0][!UpdateMeasure msAction_Toggle_ScrollBar][!Redraw]
+OnUpdateAction=[!UpdateMeasure msAction_UpdateContent]
+
+[msAction_UpdateContent]
+Measure=String
+OnUpdateAction=[!SetVariable CRNT_Y "#INIT_Y#"][!CommandMeasure msScript "setHEIGHT('mtFontHeight','FONT_HEIGHT')"][!SetOption mtContent Y #INIT_Y#][!UpdateMeter mtContent][!CommandMeasure msScript "setHEIGHT('mtContent','CONTENT_HEIGHT')"][!SetOption msMouse DynamicVariables 0][!UpdateMeasure msMouse][!SetOption mtVrtScrollBarButton Y "[mtHeader:YH]"][!SetOptionGroup grDynamicMeters DynamicVariables 0][!UpdateMeterGroup grDynamicMeters][!SetOption msAction_Toggle_ScrollBar DynamicVariables 0][!UpdateMeasure msAction_Toggle_ScrollBar][!Redraw]
 Disabled=1
 
 [msAction_LOCK_SKIN]
@@ -149,11 +155,11 @@ IfFalseAction=[!HideMeterGroup grScrollBar]
 [msMouse]
 Measure=Plugin
 Plugin=Mouse
-;;10=[mtVrtScrollBarButton:H]/2, 60=[mtBar:H]+[mtHeader:H], 20=[mtVrtScrollBarButton:H]
-LeftMouseDragAction=[!SetOption mtVrtScrollBarButton Y "(Clamp($MouseY$-10,60,#SKIN_HEIGHT#-20))"][!UpdateMeter mtVrtScrollBarButton][!Redraw]
-LeftMouseUpAction=[!CommandMeasure #CURRENTSECTION# "Stop"][!SetVariable CRNT_Y "(Clamp(-(([#CONTENT_HEIGHT]-[mtContentContainer:H])*(([mtVrtScrollBarButton:Y]-60)/([mtVrtScrollBarArea:H]-[mtVrtScrollBarButton:H]))),(-([#CONTENT_HEIGHT]-[mtContentContainer:H])),#INIT_Y#))"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!Redraw][!Delay 100][!EnableMouseAction mtVrtScrollBarArea "LeftMouseUpAction"]
 RelativeToSkin=1
 RequireDragging=1
+;;60=[mtBar:H]+[mtHeader:H]
+LeftMouseDragAction=[!SetOption mtVrtScrollBarButton Y "(Clamp($MouseY$-#SCROLLBAR_BUTTON_HEIGHT#/2,60,#SKIN_HEIGHT#-#SCROLLBAR_BUTTON_HEIGHT#))"][!UpdateMeter mtVrtScrollBarButton][!Redraw]
+LeftMouseUpAction=[!CommandMeasure #CURRENTSECTION# "Stop"][!SetVariable CRNT_Y "(Clamp(-((#CONTENT_HEIGHT#-[mtContentContainer:H])*(([mtVrtScrollBarButton:Y]-60)/([mtVrtScrollBarArea:H]-#SCROLLBAR_BUTTON_HEIGHT#))),(-(#CONTENT_HEIGHT#-[mtContentContainer:H])),#INIT_Y#))"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!Redraw][!Delay 100][!EnableMouseAction mtVrtScrollBarArea "LeftMouseUpAction"]
 ;DynamicVariables=1
 
 [stContent]
@@ -165,8 +171,8 @@ FontWeight=#FONT_WEIGHT#
 [mtFontHeight]
 Meter=String
 MeterStyle=stContent
+Text=.
 FontColor=00000000
-Text=.[\x3000]
 Hidden=0
 
 [mtBackground]
@@ -206,7 +212,7 @@ Text=Header
 X=([mtBackground:W]-95)
 W=50
 StringAlign=Center
-LeftMouseUpAction=[!SetOption mtContent MeasureName "msResponseHeader"][!SetVariable CRNT_Y #INIT_Y#][!SetOption mtContent Y #INIT_Y#][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y "[mtHeader:YH]"][!UpdateMeter mtVrtScrollBarButton][!CommandMeasure msScript "setHEIGHT('mtContent','CONTENT_HEIGHT')"][!SetOption msAction_Toggle_ScrollBar DynamicVariables 0][!UpdateMeasure msAction_Toggle_ScrollBar][!Redraw]
+LeftMouseUpAction=[!SetOption mtContent MeasureName "msResponseHeader"][!UpdateMeter mtContent][!UpdateMeasure msAction_UpdateContent]
 
 [mtButtonBody]
 Meter=String
@@ -215,7 +221,7 @@ Text=Body
 X=([mtBackground:W]-50-10+25)
 W=50
 StringAlign=Center
-LeftMouseUpAction=[!SetOption mtContent MeasureName "msResponseBody"][!SetVariable CRNT_Y #INIT_Y#][!SetOption mtContent Y #INIT_Y#][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y "[mtHeader:YH]"][!UpdateMeter mtVrtScrollBarButton][!CommandMeasure msScript "setHEIGHT('mtContent','CONTENT_HEIGHT')"][!SetOption msAction_Toggle_ScrollBar DynamicVariables 0][!UpdateMeasure msAction_Toggle_ScrollBar][!Redraw]
+LeftMouseUpAction=[!SetOption mtContent MeasureName "msResponseBody"][!UpdateMeter mtContent][!UpdateMeasure msAction_UpdateContent]
 
 [mtHeader]
 Meter=Image
@@ -243,10 +249,11 @@ Meter=Image
 X=10
 Y=([mtHeader:YH]+10)
 W=([mtBackground:W]-20)
-H=([mtBackground:H]-[mtBar:H]-[mtHeader:H]-20)
+H=([mtBackground:H]-[mtHeader:YH]-20)
+Group=grDynamicMeters
 SolidColor=FFFFFFFF
-MouseScrollDownAction=[!SetVariable CRNT_Y "([#CONTENT_HEIGHT]>[#CURRENTSECTION#:H]?(Clamp(([#CRNT_Y]-([#FONT_HEIGHT]*3)),(-([#CONTENT_HEIGHT]-[#CURRENTSECTION#:H])),#INIT_Y#)):#INIT_Y#)"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y (60+([mtBackground:H]-[mtBar:H]-[mtHeader:H]-[mtVrtScrollBarButton:H])*(ABS([#CRNT_Y])/([#CONTENT_HEIGHT]-[#CURRENTSECTION#:H])))][!UpdateMeter mtVrtScrollBarButton][!Redraw]
-MouseScrollUpAction=[!SetVariable CRNT_Y "([#CONTENT_HEIGHT]>[#CURRENTSECTION#:H]?(Clamp(([#CRNT_Y]+([#FONT_HEIGHT]*3)),(-([#CONTENT_HEIGHT]-[#CURRENTSECTION#:H])),#INIT_Y#)):#INIT_Y#)"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y (60+([mtBackground:H]-[mtBar:H]-[mtHeader:H]-[mtVrtScrollBarButton:H])*(ABS([#CRNT_Y])/([#CONTENT_HEIGHT]-[#CURRENTSECTION#:H])))][!UpdateMeter mtVrtScrollBarButton][!Redraw]
+MouseScrollDownAction=[!SetVariable CRNT_Y "(#CONTENT_HEIGHT#>[#CURRENTSECTION#:H]?(Clamp(([#CRNT_Y]-(#FONT_HEIGHT#*3)),(-(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])),#INIT_Y#)):#INIT_Y#)"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y (60+([mtBackground:H]-[mtHeader:YH]-#SCROLLBAR_BUTTON_HEIGHT#)*(ABS([#CRNT_Y])/(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])))][!UpdateMeter mtVrtScrollBarButton][!Redraw]
+MouseScrollUpAction=[!SetVariable CRNT_Y "(#CONTENT_HEIGHT#>[#CURRENTSECTION#:H]?(Clamp(([#CRNT_Y]+(#FONT_HEIGHT#*3)),(-(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])),#INIT_Y#)):#INIT_Y#)"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y (60+([mtBackground:H]-[mtHeader:YH]-#SCROLLBAR_BUTTON_HEIGHT#)*(ABS([#CRNT_Y])/(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])))][!UpdateMeter mtVrtScrollBarButton][!Redraw]
 
 [mtContent]
 Meter=String
@@ -256,7 +263,8 @@ Y=#INIT_Y#
 W=[mtContentContainer:W]
 AntiAlias=1
 Container=mtContentContainer
-;;If ClipString=1 or 2, It can not get proper CONTENT_HEIGHT with huge strings. It always returns 9985 or 9986.
+Group=grDynamicMeters
+;;If ClipString=1 or 2, It can not get proper CONTENT_HEIGHT with huge strings. `function setHEIGHT(MeterName, VariableName)` always returns 9985 or 9986.
 ;;ClipString | https://docs.rainmeter.net/manual/meters/string/#ClipString
 ;;Wrapping Text | https://docs.rainmeter.net/tips/wrapping-text/
 ClipString=0
@@ -268,11 +276,11 @@ X=(#SKIN_WIDTH#-15)
 Y=[mtHeader:YH]
 W=15
 H=(#SKIN_HEIGHT#-[mtHeader:YH])
-SolidColor=FFFFFF33
-Group=grScrollBar
+Group=grScrollBar|grDynamicMeters
 Hidden=1
+SolidColor=FFFFFF33
 LeftMouseDownAction=[]
-LeftMouseUpAction=[!SetOption mtVrtScrollBarButton Y "(Clamp(60+$MouseY$-10,60,#SKIN_HEIGHT#-[mtVrtScrollBarButton:H]))"][!UpdateMeter mtVrtScrollBarButton][!SetVariable CRNT_Y "(Clamp(-(([#CONTENT_HEIGHT]-[mtContentContainer:H])*(([mtVrtScrollBarButton:Y]-60)/([mtVrtScrollBarArea:H]-[mtVrtScrollBarButton:H]))),(-([#CONTENT_HEIGHT]-[mtContentContainer:H])),#INIT_Y#))"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!Redraw]
+LeftMouseUpAction=[!SetOption mtVrtScrollBarButton Y "(Clamp(60+$MouseY$-#SCROLLBAR_BUTTON_HEIGHT#/2,60,#SKIN_HEIGHT#-#SCROLLBAR_BUTTON_HEIGHT#))"][!UpdateMeter mtVrtScrollBarButton][!SetVariable CRNT_Y "(Clamp(-((#CONTENT_HEIGHT#-[mtContentContainer:H])*(([mtVrtScrollBarButton:Y]-60)/([mtVrtScrollBarArea:H]-#SCROLLBAR_BUTTON_HEIGHT#))),(-(#CONTENT_HEIGHT#-[mtContentContainer:H])),#INIT_Y#))"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!Redraw]
 
 ;;Button Height is fixed.
 [mtVrtScrollBarButton]
@@ -280,10 +288,10 @@ Meter=Image
 X=(#SKIN_WIDTH#-14)
 Y=[mtHeader:YH]
 W=13
-H=20
-SolidColor=CDCDCDFF
-Group=grScrollBar
+H=#SCROLLBAR_BUTTON_HEIGHT#
+Group=grScrollBar|grDynamicMeters
 Hidden=1
+SolidColor=CDCDCDFF
 LeftMouseDownAction=[!DisableMouseAction mtVrtScrollBarArea "LeftMouseUpAction"][!CommandMeasure msMouse "Start"]
 
 [Rainmeter]
@@ -335,7 +343,7 @@ OnRefreshAction=[!CommandMeasure msRunCommand "Run"]
 [Metadata]
 Name=RunCommand+curl
 Author=https://github.com/nek7u
-Version=20210220
+Version=20210221
 License=Creative Commons BY-NC-ND 3.0
 Information=Displays HTTP response headers and response body.|Testing a possibility of RunCommand Plugin + curl.exe.|Requires Windows 10, Rainmeter4.3 or later.
 ;;Scrolling Text in a Container by jsmorley | https://forum.rainmeter.net/viewtopic.php?t=31531
