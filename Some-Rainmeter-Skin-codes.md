@@ -65,8 +65,8 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 
 <details><summary>Download</summary>
 
-[RunCommand+curl_20210221.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210221/RunCommand+curl_20210221.rmskin)  (120 KB, github.com)  
-SHA256 `3b7f20ee942d9d7c526aefeffc4520d0e585e67920b1a8e03f632d2a5d0e9cb2`
+[RunCommand+curl_20210223.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210223/RunCommand+curl_20210223.rmskin)  (120 KB, github.com)  
+SHA256 `4a3d3bea96a8eec03f49f66aa752d93c804274a1260c8fc86342da763a1e61b8`
 
 </details>
 
@@ -81,7 +81,7 @@ SHA256 `3b7f20ee942d9d7c526aefeffc4520d0e585e67920b1a8e03f632d2a5d0e9cb2`
 
 ```ini
 
-;;20210221
+;;20210223
 ;;UTF-16LE BOM / UCS-2 LE BOM
 
 [Variables]
@@ -113,7 +113,7 @@ Plugin=RunCommand
 Parameter=curl.exe -s -i -L --url #URL# #USER_AGENT#
 OutputType=UTF8
 Timeout=-1
-FinishAction=[!EnableMeasure msAction_UpdateContent][!EnableMeasureGroup groupResponse][!SetOptionGroup groupResponse String "[#CURRENTSECTION#]"][!UpdateMeasureGroup groupResponse]
+FinishAction=[!EnableMeasure msAction_Toggle_ScrollBar][!EnableMeasure msAction_UpdateContent][!EnableMeasureGroup groupResponse][!SetOptionGroup groupResponse String "[#CURRENTSECTION#]"][!UpdateMeasureGroup groupResponse]
 
 ;;Substitute | https://docs.rainmeter.net/manual/measures/general-options/substitute/
 [msResponseHeader]
@@ -146,10 +146,10 @@ IfFalseAction=[!Draggable 1][!SetVariable MENU1 "Lock the skin"]
 
 [msAction_Toggle_ScrollBar]
 Measure=String
-;;60=[mtBar:H]+[mtHeader:H], 20=#SKIN_HEIGHT#-[mtBar:H]-[mtHeader:H]-[mtContentContainer:H]
-IfCondition=#CONTENT_HEIGHT#>(#SKIN_HEIGHT#-60-20)
-IfTrueAction=[!ShowMeterGroup grScrollBar]
-IfFalseAction=[!HideMeterGroup grScrollBar]
+IfCondition=#CONTENT_HEIGHT#>[mtContentContainer:H]
+IfTrueAction=[!EnableMouseAction mtContentContainer "MouseScrollDownAction|MouseScrollUpAction"][!ShowMeterGroup grScrollBar]
+IfFalseAction=[!DisableMouseAction mtContentContainer "MouseScrollDownAction|MouseScrollUpAction"][!HideMeterGroup grScrollBar]
+Disabled=1
 
 ;;Mouse plugin | https://github.com/NighthawkSLO/Mouse.dll/wiki/Documentation
 [msMouse]
@@ -252,8 +252,8 @@ W=([mtBackground:W]-20)
 H=([mtBackground:H]-[mtHeader:YH]-20)
 Group=grDynamicMeters
 SolidColor=FFFFFFFF
-MouseScrollDownAction=[!SetVariable CRNT_Y "(#CONTENT_HEIGHT#>[#CURRENTSECTION#:H]?(Clamp(([#CRNT_Y]-(#FONT_HEIGHT#*3)),(-(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])),#INIT_Y#)):#INIT_Y#)"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y (60+([mtBackground:H]-[mtHeader:YH]-#SCROLLBAR_BUTTON_HEIGHT#)*(ABS([#CRNT_Y])/(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])))][!UpdateMeter mtVrtScrollBarButton][!Redraw]
-MouseScrollUpAction=[!SetVariable CRNT_Y "(#CONTENT_HEIGHT#>[#CURRENTSECTION#:H]?(Clamp(([#CRNT_Y]+(#FONT_HEIGHT#*3)),(-(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])),#INIT_Y#)):#INIT_Y#)"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y (60+([mtBackground:H]-[mtHeader:YH]-#SCROLLBAR_BUTTON_HEIGHT#)*(ABS([#CRNT_Y])/(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])))][!UpdateMeter mtVrtScrollBarButton][!Redraw]
+MouseScrollDownAction=[!SetVariable CRNT_Y "(#CONTENT_HEIGHT#>[#CURRENTSECTION#:H]?(Clamp(([#CRNT_Y]-(#FONT_HEIGHT#*3)),(-(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])),#INIT_Y#)):#INIT_Y#)"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y (#CONTENT_HEIGHT#<=[#CURRENTSECTION#:H]?[mtHeader:YH]:(60+([mtBackground:H]-[mtHeader:YH]-#SCROLLBAR_BUTTON_HEIGHT#)*(ABS([#CRNT_Y])/(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H]))))][!UpdateMeter mtVrtScrollBarButton][!Redraw]
+MouseScrollUpAction=[!SetVariable CRNT_Y "(#CONTENT_HEIGHT#>[#CURRENTSECTION#:H]?(Clamp(([#CRNT_Y]+(#FONT_HEIGHT#*3)),(-(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])),#INIT_Y#)):#INIT_Y#)"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y (#CONTENT_HEIGHT#<=[#CURRENTSECTION#:H]?[mtHeader:YH]:(60+([mtBackground:H]-[mtHeader:YH]-#SCROLLBAR_BUTTON_HEIGHT#)*(ABS([#CRNT_Y])/(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H]))))][!UpdateMeter mtVrtScrollBarButton][!Redraw]
 
 [mtContent]
 Meter=String
@@ -343,9 +343,9 @@ OnRefreshAction=[!CommandMeasure msRunCommand "Run"]
 [Metadata]
 Name=RunCommand+curl
 Author=https://github.com/nek7u
-Version=20210221
+Version=20210223
 License=Creative Commons BY-NC-ND 3.0
-Information=Displays HTTP response headers and response body.|Testing a possibility of RunCommand Plugin + curl.exe.|Requires Windows 10, Rainmeter4.3 or later.
+Information=Displays HTTP response headers and response body.|Testing a possibility of RunCommand Plugin + curl.exe.|Requires Windows 10 1803 or later, Rainmeter4.3 or later.
 ;;Scrolling Text in a Container by jsmorley | https://forum.rainmeter.net/viewtopic.php?t=31531
 ;;Mouse.dll plugin by NighthawkSLO | https://github.com/NighthawkSLO/Mouse.dll
 ;;Color Tool by Material Design | https://material.io/resources/color/
