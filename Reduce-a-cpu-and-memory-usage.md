@@ -5,8 +5,9 @@
 * [What is the best Regular expressions for WebaParser measure to fetch a whole contents?](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/WebParser-RegExp)  
 * [WebParser measure and curl.exe features comparation](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/WebParser-v.s.-curl.exe)  
 
-## How to reduce a cpu and memory usage of Rainmeter skins. - Staying calm -
+***
 
+## How to reduce a cpu and memory usage of Rainmeter skins. - Staying calm -
 
 * [Defines a skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#defines-a-skin-update-interval)  
 * [Defines a `DefaultUpdateDivider=-1`](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#defines-a-defaultupdatedivider-1)  
