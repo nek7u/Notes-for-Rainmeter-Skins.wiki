@@ -96,31 +96,32 @@ InlineSetting=Typography | code | index
 
 <details><summary>Default HTTP Request headers and User-Agent by application.</summary>
 
+#### WebParser measure | Rainmeter 4.4.0.3410 beta
 ```  
-WebParser measure | Rainmeter 4.4.0.3410 beta
-
 GET / HTTP/1.1
 Host: github.com
 User-Agent: Rainmeter WebParser plugin
 ```  
-
+#### FeedReader.dll plugin | FeedReader 2.3.0.0
 ```  
-FeedReader.dll plugin | FeedReader 2.3.0.0
-
 GET / HTTP/1.1
 Host: github.com
 Connection: Keep-Alive
 ```  
-
+#### curl.exe | curl 7.55.1 (Windows) libcurl/7.55.1 WinSSL | Windows 10 1909  
 ```  
-curl.exe | curl 7.55.1 (Windows) libcurl/7.55.1 WinSSL  
-
 GET / HTTP/1.1
 Host: github.com
 User-Agent: curl/7.55.1
 Accept: */*
 ```  
-
+#### powershell.exe | 5.1.18362.1171 (Invoke-WebRequest / Invoke-RestMethod) | Windows 10 1909  
+```
+GET / HTTP/1.1
+Host: github.com
+User-Agent: Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.18362.1171
+Connection: Keep-Alive
+```
 
 
 </details>
