@@ -353,9 +353,10 @@ OnRefreshAction=[!CommandMeasure msRunCommand "Run"]
 Name=RunCommand+curl
 Author=https://github.com/nek7u
 Version=20210223
-License=Creative Commons BY-NC-ND 3.0
+License=feel free to use / copy all codes.
 Information=Displays HTTP response headers and response body.|Testing a possibility of RunCommand Plugin + curl.exe.|Requires Windows 10 1803 or later, Rainmeter4.3 or later.
 ;;Scrolling Text in a Container by jsmorley | https://forum.rainmeter.net/viewtopic.php?t=31531
+;;Advanced context menus by jsmorley | https://forum.rainmeter.net/viewtopic.php?t=20050
 ;;Mouse.dll plugin by NighthawkSLO | https://github.com/NighthawkSLO/Mouse.dll
 ;;Color Tool by Material Design | https://material.io/resources/color/
 
