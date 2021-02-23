@@ -157,14 +157,14 @@ Usage: curl [options...] <url>
 > chcp 65001
 #### download a file
 > curl -O -L https://example.com/something.zip 
-#### HTTP response status codes
-> curl -s -I -w "%{response_code}" -o nul https://github.com
-#### Respose Header
-> curl -s -I https://github.com
-#### Respose Header ETag
-> curl -s -I https://github.com | findstr /r /i /c:"^ETag: .*$"
 #### Respose Header & Body
 > curl -s -i https://github.com
+#### Respose Header
+> curl -s -I https://github.com
+#### HTTP response status codes
+> curl -s -I -w "%{response_code}" -o nul https://github.com
+#### Respose Header ETag
+> curl -s -I https://github.com | findstr /r /i /c:"^ETag: .*$"
 ```
 
 > [-w "%{variables}"](https://curl.se/docs/manpage.html#-w) - curl Docs  
