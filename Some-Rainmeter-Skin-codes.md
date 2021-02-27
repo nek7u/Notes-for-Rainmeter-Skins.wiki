@@ -74,8 +74,8 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 
 <details><summary>Download</summary>
 
-[RunCommand+curl_20210223.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210223/RunCommand+curl_20210223.rmskin)  (120 KB, github.com)  
-SHA256 `4a3d3bea96a8eec03f49f66aa752d93c804274a1260c8fc86342da763a1e61b8`
+[RunCommand+curl_20210227.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210227/RunCommand+curl_20210227.rmskin)  (120 KB, github.com)  
+SHA256 `0ad7d6c1ee9896bb7340094216d9bbea72cc9a0103498d27175c847df4303e51`
 
 </details>
 
@@ -90,11 +90,12 @@ SHA256 `4a3d3bea96a8eec03f49f66aa752d93c804274a1260c8fc86342da763a1e61b8`
 
 ```ini
 
-;;20210223
+;;20210227
 ;;UTF-16LE BOM / UCS-2 LE BOM
 
 [Variables]
 CONTENT_HEIGHT=0
+CURRENT_CONTENT=msResponseHeader
 CRNT_Y=0
 FONT_HEIGHT=18
 FONT_NAME=Segoe UI
@@ -106,7 +107,7 @@ SCROLLBAR_BUTTON_HEIGHT=20
 SKIN_HEIGHT=320
 SKIN_WIDTH=480
 URL=https://twitter.com/
-USER_AGENT=
+USER_AGENT="-A "Mozilla/5.0 (iPhone; CPU iPhone OS 14_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1""
 ACT0=[!WriteKeyValue Variables CALLER_CONFIG "#CURRENTCONFIG#" "[#*FP*]"][!WriteKeyValue Variables CALLER_FILE "#CURRENTFILE#" "[#*FP*]"]
 
 ;;Script measure | https://docs.rainmeter.net/manual/measures/script/
@@ -128,8 +129,9 @@ FinishAction=[!EnableMeasure msAction_Toggle_ScrollBar][!EnableMeasure msAction_
 [msResponseHeader]
 Measure=String
 RegExpSubstitute=1
+;;Newline | https://en.wikipedia.org/wiki/Newline | Unix \n, Windows \r\n, Mac \r
 ;;The following regular expression is NOT strict. This code might cause Rainmeter.exe to crash.
-Substitute="^([\s\S]+?)[\n]{2,}(?(?!(?:HTTP\/\d))[\s\S]+)$":"\1"
+Substitute="^(?(?!HTTP\/\d)[\s\S]+)":"","^([\s\S]+?)[\n]{2,}(?(?!(?:HTTP\/\d))[\s\S]+)$":"\1"
 Disabled=1
 Group=groupResponse
 
@@ -137,7 +139,7 @@ Group=groupResponse
 Measure=String
 RegExpSubstitute=1
 ;;The following regular expression is NOT strict. This code might cause Rainmeter.exe to crash.
-Substitute="^[\s\S]+?[\n]{2,}(?(?!(?:HTTP\/\d))([\s\S]+))$":"\1"
+Substitute="^(?(?!HTTP\/\d)[\s\S]+)":"","^[\s\S]+?[\n]{2,}(?(?!(?:HTTP\/\d))([\s\S]+))$":"\1"
 Disabled=1
 Group=groupResponse
 OnUpdateAction=[!UpdateMeasure msAction_UpdateContent]
@@ -147,6 +149,7 @@ Measure=String
 OnUpdateAction=[!SetVariable CRNT_Y "#INIT_Y#"][!CommandMeasure msScript "setHEIGHT('mtFontHeight','FONT_HEIGHT')"][!SetOption mtContent Y #INIT_Y#][!UpdateMeter mtContent][!CommandMeasure msScript "setHEIGHT('mtContent','CONTENT_HEIGHT')"][!SetOption msMouse DynamicVariables 0][!UpdateMeasure msMouse][!SetOption mtVrtScrollBarButton Y "[mtHeader:YH]"][!SetOptionGroup grDynamicMeters DynamicVariables 0][!UpdateMeterGroup grDynamicMeters][!SetOption msAction_Toggle_ScrollBar DynamicVariables 0][!UpdateMeasure msAction_Toggle_ScrollBar][!Redraw]
 Disabled=1
 
+;;IfConditions | https://docs.rainmeter.net/manual/measures/general-options/ifconditions/
 [msAction_LOCK_SKIN]
 Measure=String
 IfCondition=1=#LOCK_SKIN#
@@ -184,6 +187,7 @@ Text=.
 FontColor=00000000
 Hidden=0
 
+;;Image Meter | https://docs.rainmeter.net/manual/meters/image/
 [mtBackground]
 Meter=Image
 W=#SKIN_WIDTH#
@@ -207,13 +211,18 @@ MouseActionCursor=1
 MouseLeaveAction=[!SetOption #CURRENTSECTION# FontColor "FFFFFF99"][!UpdateMeter #CURRENTSECTION#][!Redraw]
 MouseOverAction=[!SetOption #CURRENTSECTION# FontColor "FFFFFFDE"][!UpdateMeter #CURRENTSECTION#][!Redraw]
 
+;;Tooltips | https://docs.rainmeter.net/manual/meters/general-options/tooltips/
 [mtURL]
 Meter=String
 MeterStyle=stButton
 Text=#URL#
 X=10
+W=([mtBackground:W]-140)
 LeftMouseUpAction=["#URL#"]
+ToolTipText=#URL#
+ClipString=1
 
+;;StringAlign | https://docs.rainmeter.net/manual/meters/string/#StringAlign
 [mtButtonHeader]
 Meter=String
 MeterStyle=stButton
@@ -221,7 +230,7 @@ Text=Header
 X=([mtBackground:W]-95)
 W=50
 StringAlign=Center
-LeftMouseUpAction=[!SetOption mtContent MeasureName "msResponseHeader"][!UpdateMeter mtContent][!UpdateMeasure msAction_UpdateContent]
+LeftMouseUpAction=[!SetVariable CURRENT_CONTENT "msResponseHeader"][!UpdateMeter mtContent][!UpdateMeasure msAction_UpdateContent]
 
 [mtButtonBody]
 Meter=String
@@ -230,7 +239,7 @@ Text=Body
 X=([mtBackground:W]-50-10+25)
 W=50
 StringAlign=Center
-LeftMouseUpAction=[!SetOption mtContent MeasureName "msResponseBody"][!UpdateMeter mtContent][!UpdateMeasure msAction_UpdateContent]
+LeftMouseUpAction=[!SetVariable CURRENT_CONTENT "msResponseBody"][!UpdateMeter mtContent][!UpdateMeasure msAction_UpdateContent]
 
 [mtHeader]
 Meter=Image
@@ -267,13 +276,13 @@ MouseScrollUpAction=[!SetVariable CRNT_Y "(#CONTENT_HEIGHT#>[#CURRENTSECTION#:H]
 [mtContent]
 Meter=String
 MeterStyle=stContent
-MeasureName=msResponseHeader
+MeasureName=#CURRENT_CONTENT#
 Y=#INIT_Y#
 W=[mtContentContainer:W]
 AntiAlias=1
 Container=mtContentContainer
 Group=grDynamicMeters
-;;If ClipString=1 or 2, It can not get proper CONTENT_HEIGHT with huge strings. `function setHEIGHT(MeterName, VariableName)` always returns 9985 or 9986.
+;;If ClipString=1 or 2, It can not get proper CONTENT_HEIGHT with huge strings. `function setHEIGHT(MeterName, VariableName)` always set variable 9985 or 9986.
 ;;ClipString | https://docs.rainmeter.net/manual/meters/string/#ClipString
 ;;Wrapping Text | https://docs.rainmeter.net/tips/wrapping-text/
 ClipString=0
@@ -303,6 +312,8 @@ Hidden=1
 SolidColor=CDCDCDFF
 LeftMouseDownAction=[!DisableMouseAction mtVrtScrollBarArea "LeftMouseUpAction"][!CommandMeasure msMouse "Start"]
 
+;;Context options | https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context
+;;OnRefreshAction | https://docs.rainmeter.net/manual/skins/rainmeter-section/#OnRefreshAction
 [Rainmeter]
 Update=-1
 ;DefaultUpdateDivider=-1
@@ -333,18 +344,20 @@ ContextTitle12=1200 x 800
 ContextAction12=[!WriteKeyValue Variables SKIN_WIDTH 1200][!WriteKeyValue Variables SKIN_HEIGHT 800][!Refresh]
 ContextTitle13=-
 ContextAction13=[]
-ContextTitle14=#MENU1#
-ContextAction14=[!WriteKeyValue Variables LOCK_SKIN (1-#LOCK_SKIN#)][!SetVariable LOCK_SKIN (1-#LOCK_SKIN#)][!SetOption msAction_LOCK_SKIN DynamicVariables 0][!UpdateMeasure msAction_LOCK_SKIN]
-ContextTitle15=-
-ContextAction15=[]
-ContextTitle16=Skin menu...
-ContextAction16=[!SkinMenu]
-ContextTitle17=&Edit skin
-ContextAction17=[!EditSkin]
-ContextTitle18=&Refresh skin
-ContextAction18=[!Refresh]
-ContextTitle19=&Unload skin
-ContextAction19=[!DeactivateConfig]
+ContextTitle14=&Copy to clipboard
+ContextAction14=[!SetClip [#CURRENT_CONTENT#]]
+ContextTitle15=#MENU1#
+ContextAction15=[!WriteKeyValue Variables LOCK_SKIN (1-#LOCK_SKIN#)][!SetVariable LOCK_SKIN (1-#LOCK_SKIN#)][!SetOption msAction_LOCK_SKIN DynamicVariables 0][!UpdateMeasure msAction_LOCK_SKIN]
+ContextTitle16=-
+ContextAction16=[]
+ContextTitle17=Skin menu...
+ContextAction17=[!SkinMenu]
+ContextTitle18=&Edit skin
+ContextAction18=[!EditSkin]
+ContextTitle19=&Refresh skin
+ContextAction19=[!Refresh]
+ContextTitle20=&Unload skin
+ContextAction20=[!DeactivateConfig]
 RightMouseUpAction=[!SkinCustomMenu]
 MouseActionCursor=0
 OnRefreshAction=[!CommandMeasure msRunCommand "Run"]
@@ -352,8 +365,8 @@ OnRefreshAction=[!CommandMeasure msRunCommand "Run"]
 [Metadata]
 Name=RunCommand+curl
 Author=https://github.com/nek7u
-Version=20210223
-License=feel free to use / copy all codes.
+Version=20210227
+License=Feel free to copy and use these codes.
 Information=Displays HTTP response headers and response body.|Testing a possibility of RunCommand Plugin + curl.exe.|Requires Windows 10 1803 or later, Rainmeter4.3 or later.
 ;;Scrolling Text in a Container by jsmorley | https://forum.rainmeter.net/viewtopic.php?t=31531
 ;;Advanced context menus by jsmorley | https://forum.rainmeter.net/viewtopic.php?t=20050
