@@ -7,16 +7,16 @@
 2. Execute function `Initialize()` in the Lua Script.
 3. Update All Measures by defined order.
 4. Update All Meters by defined order.
-5. Exectute `OnUpdateAction` action in the [Rainmeter] section.
-6. Exectute `OnRefreshAction` action in the [Rainmeter] section.  
+5. Exectute `OnUpdateAction` in the [Rainmeter] section.
+6. Exectute `OnRefreshAction` in the [Rainmeter] section.  
 -Next Update-  
 7. Update All Measures by defined order.
 8. Update All Meters by defined order.
-9. Exectute `OnUpdateAction` action in the [Rainmeter] section.  
+9. Exectute `OnUpdateAction` in the [Rainmeter] section.  
 -Next Update-  
 10. Update All Measures by defined order.
 11. Update All Meters by defined order.
-12. Exectute `OnUpdateAction` action in the [Rainmeter] section.
+12. Exectute `OnUpdateAction` in the [Rainmeter] section.
 
 
 ### Numbering the load order to the sections
