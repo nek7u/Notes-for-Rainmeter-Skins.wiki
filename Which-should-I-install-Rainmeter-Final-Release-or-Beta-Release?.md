@@ -1,0 +1,1 @@
+I strongly recommend to install the **Beta Release** of Rainmeter.  
