@@ -3,7 +3,7 @@
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/LoadOrder.png)
 
 ### Outline
-1. Start Skin load
+1. Start a Skin load
 2. Execute function `Initialize()` in the Lua Script.
 3. Update All Measures by defined order.
 4. Update All Meters by defined order.
