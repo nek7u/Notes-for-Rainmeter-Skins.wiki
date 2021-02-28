@@ -168,6 +168,6 @@ end
 
 </details>
 
-> [@Include Guide](https://docs.rainmeter.net/tips/include-guide/) - Rainmeter Docs  
+> [@Include Guide](https://docs.rainmeter.net/tips/include-guide/), [`Formula=Counter`](https://docs.rainmeter.net/manual/measures/calc/#Formulas) - Rainmeter Docs  
 > [How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774) - Rainmeter Forum  
 
