@@ -5,7 +5,7 @@
 -->
 ### [Topics](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#topics)
 
-### References  
+### [References](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#references)  
 * [[Rainmeter]](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#rainmeter)  
 * [Color](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#color)  
 * [Fonts](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#fonts)  
