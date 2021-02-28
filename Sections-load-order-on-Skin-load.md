@@ -21,6 +21,8 @@
 
 ### Numbering the load order to the sections
 
+`#1` - `#19`
+
 <details><summary>Skin.ini</summary>
 
 ```ini
