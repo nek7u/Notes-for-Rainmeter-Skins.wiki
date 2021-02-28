@@ -1,7 +1,5 @@
 ## Sections load order on Skin load
 
-![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/LoadOrder.png)
-
 ### Outline
 1. Start a Skin load
 2. Execute function `Initialize()` in the Lua Script.
@@ -18,6 +16,7 @@
 11. Update All Meters by defined order.
 12. Exectute `OnUpdateAction` in the [Rainmeter] section.
 
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/LoadOrder.png)
 
 ### Numbering the load order to the sections
 
