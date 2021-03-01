@@ -1,5 +1,5 @@
 ### Outline
-0. Starting a Skin load
+0. Start a Skin loading
 1. Execute function `Initialize()` in the Lua Script.
 2. Update All Measures by defined order.
 3. Update All Meters by defined order.
