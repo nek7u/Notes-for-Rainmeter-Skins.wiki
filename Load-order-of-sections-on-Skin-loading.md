@@ -109,12 +109,6 @@ OnUpdateAction=[]
 
 [MeterString2]
 Meter=String
-Text=TEMPLATE
-AntiAlias=1
-FontColor=000000DE
-FontFace=Segoe UI
-FontSize=20
-SolidColor=00000001
 ;;#15 OnUpdateAction
 OnUpdateAction=[]
 ```
@@ -137,12 +131,6 @@ OnUpdateAction=[]
 
 [MeterString3]
 Meter=String
-Text=TEMPLATE
-AntiAlias=1
-FontColor=000000DE
-FontFace=Segoe UI
-FontSize=20
-SolidColor=00000001
 ;;#17 OnUpdateAction
 OnUpdateAction=[]
 ```
