@@ -1,24 +1,25 @@
 ### Outline
 0. Start a Skin loading
-1. Execute function `Initialize()` in the Lua Script.
-2. Update All Measures by defined order.
-3. Update All Meters by defined order.
-4. Exectute `OnUpdateAction` in the [Rainmeter] section.
-5. Exectute `OnRefreshAction` in the [Rainmeter] section.  
+1. Defines variables.
+2. Execute function `Initialize()` in the Lua Script.
+3. Update All Measures by defined order.
+4. Update All Meters by defined order.
+5. Exectute `OnUpdateAction` in the [Rainmeter] section.
+6. Exectute `OnRefreshAction` in the [Rainmeter] section.  
 -Next Update-  
-6. Update All Measures by defined order.
-7. Update All Meters by defined order.
-8. Exectute `OnUpdateAction` in the [Rainmeter] section.  
+7. Update All Measures by defined order.
+8. Update All Meters by defined order.
+9. Exectute `OnUpdateAction` in the [Rainmeter] section.  
 -Next Update-  
-9. Update All Measures by defined order.
-10. Update All Meters by defined order.
-11. Exectute `OnUpdateAction` in the [Rainmeter] section.
+10. Update All Measures by defined order.
+11. Update All Meters by defined order.
+12. Exectute `OnUpdateAction` in the [Rainmeter] section.
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/LoadOrder.png)
 
 ### Numbering the load order to the sections
 
-`#1` - `#19`
+`#1` - `#20`
 
 <details><summary>Skin.ini</summary>
 
@@ -26,54 +27,55 @@
 [Rainmeter]
 Update=1000
 AccurateText=1
-;;#18 OnUpdateAction
+;;#19 OnUpdateAction
 OnUpdateAction=[]
-;;#19 OnRefreshAction
+;;#20 OnRefreshAction
 OnRefreshAction=[]
 OnCloseAction=[]
 
+;;#1 Defines variables
 [Variables]
 @Include1=#CURRENTPATH#Alpha.inc
 
 [MeasureCounter]
 Measure=Calc
 Formula=Counter
-;;#4 OnUpdateAction
+;;#5 OnUpdateAction
 OnUpdateAction=[]
 OnChangeAction=[]
 
 [MeasureString]
 Measure=String
-;;#5 IfCondition
+;;#6 IfCondition
 IfCondition=1=1
 IfTrueAction=[]
 IfFalseAction=[]
-;;#6 IfMatch
+;;#7 IfMatch
 IfMatch=.
 IfMatchAction=[]
 IfNotMatchAction=[]
-;;#7 OnUpdateAction
+;;#8 OnUpdateAction
 OnUpdateAction=[]
 
 [MeasureScript]
 Measure=Script
 ScriptFile=#CURRENTPATH#Script.lua
-;;#9 OnUpdateAction
+;;#10 OnUpdateAction
 OnUpdateAction=[]
 
 [MeasureCalc]
 Measure=Calc
 Formula=0
-;;#10 IfActions(Equal, Above, Below)
+;;#11 IfActions(Above, Below, Equal)
 IfAboveValue=0
 IfAboveAction=[]
 IfBelowValue=1
 IfBelowAction=[]
-;;#11 IfCondition
+;;#12 IfCondition
 IfCondition=1=1
 IfTrueAction=[]
 IfFalseAction=[]
-;;#12 OnUpdateAction
+;;#13 OnUpdateAction
 OnUpdateAction=[]
 
 [MeterString]
@@ -84,7 +86,7 @@ FontColor=000000DE
 FontFace=Segoe UI
 FontSize=20
 SolidColor=00000001
-;;#16 OnUpdateAction
+;;#17 OnUpdateAction
 OnUpdateAction=[]
 
 [SectionName]
@@ -98,18 +100,24 @@ OnUpdateAction=[]
 ```ini
 [MeasureString2]
 Measure=String
-;;#2 OnUpdateAction
+;;#3 OnUpdateAction
 OnUpdateAction=[]
 
 [MeasureCalc2]
 Measure=Calc
 Formula=0
-;;#3 OnUpdateAction
+;;#4 OnUpdateAction
 OnUpdateAction=[]
 
 [MeterString2]
 Meter=String
-;;#15 OnUpdateAction
+Text=TEMPLATE
+AntiAlias=1
+FontColor=000000DE
+FontFace=Segoe UI
+FontSize=20
+SolidColor=00000001
+;;#16 OnUpdateAction
 OnUpdateAction=[]
 ```
 
@@ -120,18 +128,24 @@ OnUpdateAction=[]
 ```ini
 [MeasureString3]
 Measure=String
-;;#13 OnUpdateAction
+;;#14 OnUpdateAction
 OnUpdateAction=[]
 
 [MeasureCalc3]
 Measure=Calc
 Formula=0
-;;#14 OnUpdateAction
+;;#15 OnUpdateAction
 OnUpdateAction=[]
 
 [MeterString3]
 Meter=String
-;;#17 OnUpdateAction
+Text=TEMPLATE
+AntiAlias=1
+FontColor=000000DE
+FontFace=Segoe UI
+FontSize=20
+SolidColor=00000001
+;;#18 OnUpdateAction
 OnUpdateAction=[]
 ```
 
@@ -140,12 +154,12 @@ OnUpdateAction=[]
 <details><summary>Script.lua</summary>
 
 ```lua
---#1 Initialize()
+--#2 Initialize()
 function Initialize()
 
 end
 
---#8 Update()
+--#9 Update()
 function Update()
 
 end
