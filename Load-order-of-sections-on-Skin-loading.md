@@ -64,7 +64,7 @@ OnUpdateAction=[]
 [MeasureCalc]
 Measure=Calc
 Formula=0
-;;#10 IfActions(Above, Below, Equal)
+;;#10 IfActions(Equal, Above, Below)
 IfAboveValue=0
 IfAboveAction=[]
 IfBelowValue=1
