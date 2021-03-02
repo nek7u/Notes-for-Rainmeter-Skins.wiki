@@ -100,7 +100,7 @@ Measure=Time
 Format=%H:%M
 OnChangeAction=[!UpdateMeter "MeterTime"]
 UpdateDivider=1
-; Update every 1 second.
+;; Update every 1 second.
 
 [MeterTime]
 Meter=String
@@ -111,7 +111,7 @@ FontColor=000000DE
 FontFace=Segoe UI
 FontSize=24
 SolidColor=00000001
-; Update every 60 seconds.
+;; Update every 60 seconds.
 ```
 
 > [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider), [OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction), [Time measure Format Codes](https://docs.rainmeter.net/manual/measures/time/#FormatCodes) - Rainmeter Docs  
