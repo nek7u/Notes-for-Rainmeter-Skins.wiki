@@ -42,6 +42,44 @@ DefaultUpdateDivider=-1
 
 Rainmeter skins are defined a `Update=1000` `DefaultUpdateDivider=1` by default.  
 This means that all measures and meters are updating once every 1 second.  
+<details><summary>code</summary>
+
+```ini
+[Rainmeter]
+Update=1000
+
+[MeasureCalc]
+Measure=Calc
+
+[MeasureString]
+Measure=String
+
+[MeterText]
+Meter=String
+Text=Something
+```
+**is equal to**
+
+```ini
+[Rainmeter]
+Update=1000
+
+[MeasureCalc]
+Measure=Calc
+UpdateDivider=1
+
+[MeasureString]
+Measure=String
+UpdateDivider=1
+
+[MeterText]
+Meter=String
+Text=Something
+UpdateDivider=1
+```
+
+</details>
+
 To change this behavior, defines a **`DefaultUpdateDivider=-1`** in the [Rainmeter] section, and defines a **`UpdateDivider=1`** to the core measure.  
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DefaultUpdateDivider.Clock.png)
