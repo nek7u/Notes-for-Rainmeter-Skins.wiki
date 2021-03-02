@@ -18,7 +18,7 @@ Test string `ABCDE` by <https://regex101.com/>
 > **a+**: One or more of a  
 > **U** modifier: Ungreedy. The match becomes lazy by default. Now a ? following a quantifier makes it greedy  
 
-### What is the best Regular expressions for WebaParser measure to fetch a whole contents?
+### What is the best regular expressions for WebaParser measure to fetch a whole contents?
 #### 1. Online tool for testing
 [https://regex101.com/](https://regex101.com/)  
 FLAVOR `PCRE(PHP <7.3)` FUNCTION `Match` REGEX FLAGS `none`  
