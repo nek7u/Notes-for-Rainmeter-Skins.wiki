@@ -346,6 +346,7 @@ SolidColor=00000001
 ```
 
 > [!Draggable](https://docs.rainmeter.net/manual/bangs/#Draggable) - Rainmeter Docs  
+> [force a one-time dynamic reading of options](https://forum.rainmeter.net/viewtopic.php?t=31266&start=10#p158668) - Rainmeter Forum  
 
 </details>
 
