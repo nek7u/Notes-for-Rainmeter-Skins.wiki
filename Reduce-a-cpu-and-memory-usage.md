@@ -345,6 +345,7 @@ FontSize=20
 SolidColor=00000001
 ```
 
+> [!Draggable](https://docs.rainmeter.net/manual/bangs/#Draggable) - Rainmeter Docs  
 
 </details>
 
