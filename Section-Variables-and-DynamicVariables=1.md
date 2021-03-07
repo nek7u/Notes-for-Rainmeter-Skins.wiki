@@ -82,9 +82,9 @@ DynamicVariables=1
 
 </details>
 
-### Image meter  
+### Other meters  
 
-#### `DynamicVariables=0`  
+#### `DynamicVariables=1` is not needed.  
 ![](https://github.com/nek7u/Notes-for-Rainmeter-Skins/blob/main/m/SectionVariables.DynamicVariables03.png)  
 
 <details><summary>code</summary>
@@ -113,20 +113,27 @@ DynamicVariables=0
 ```
 
 </details>
-
+<!--
 ### Does `DynamicVariables=1` be needed ?  
 
 > DynamicVariables=1 will always be needed on a measure or meter section where the variable is used in an option value. `Rainmeter Docs`  
 
 Rainmeter documents says so, but it seems there are some exceptions.  
 
-**DynamicVariables=0**
+#### Meter and Section Variables without DynamicVariables=1  
 
-|Meter type|Position (X,Y)|Size (W,H)|
+|Meter|Position (X,Y)|Size (W,H)|
 |:--|:--:|:--:|
 |String|:heavy_check_mark:||
 |Image|:heavy_check_mark:|:heavy_check_mark:|
+|Shape|:heavy_check_mark:|:heavy_check_mark:|
+|Bar|:heavy_check_mark:|:heavy_check_mark:|
+|Bitmap|:heavy_check_mark:|:heavy_check_mark:|
+|Button|:heavy_check_mark:|:heavy_check_mark:|
+|Histogram|:heavy_check_mark:|:heavy_check_mark:|
+|Line|:heavy_check_mark:|:heavy_check_mark:|
 
 ***
 
 ### Measure and Section Variables  
+-->
