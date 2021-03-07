@@ -66,8 +66,8 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 
 <details><summary>Download</summary>
 
-[RunCommand+curl_20210227.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210227/RunCommand+curl_20210227.rmskin)  (120 KB, github.com)  
-SHA256 `0ad7d6c1ee9896bb7340094216d9bbea72cc9a0103498d27175c847df4303e51`
+[RunCommand+curl_20210308.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210308/RunCommand+curl_20210308.rmskin)  (120 KB, github.com)  
+SHA256 `a78ecceb5bc5c9ed2ab06fba6793472600217a781960bddc8b9ff7990fe29fd8`
 
 </details>
 
@@ -82,7 +82,7 @@ SHA256 `0ad7d6c1ee9896bb7340094216d9bbea72cc9a0103498d27175c847df4303e51`
 
 ```ini
 
-;;20210227
+;;20210308
 ;;UTF-16LE BOM / UCS-2 LE BOM
 
 [Variables]
@@ -98,17 +98,16 @@ LOCK_SKIN=0
 SCROLLBAR_BUTTON_HEIGHT=20
 SKIN_HEIGHT=320
 SKIN_WIDTH=480
-URL=https://twitter.com/
+URL=https://checkip.amazonaws.com/
 USER_AGENT="-A "Mozilla/5.0 (iPhone; CPU iPhone OS 14_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1""
 ACT0=[!WriteKeyValue Variables CALLER_CONFIG "#CURRENTCONFIG#" "[#*FP*]"][!WriteKeyValue Variables CALLER_FILE "#CURRENTFILE#" "[#*FP*]"]
 
-;;Script measure | https://docs.rainmeter.net/manual/measures/script/
 [msScript]
 Measure=Script
 ScriptFile=#CURRENTPATH#RunCommand.curl.lua
 Disabled=1
+;;Script measure | https://docs.rainmeter.net/manual/measures/script/
 
-;;RunCommand plugin | https://docs.rainmeter.net/manual/plugins/runcommand/
 [msRunCommand]
 Measure=Plugin
 Plugin=RunCommand
@@ -116,22 +115,23 @@ Parameter=curl.exe -s -i -L --url #URL# #USER_AGENT#
 OutputType=UTF8
 Timeout=-1
 FinishAction=[!EnableMeasure msAction_Toggle_ScrollBar][!EnableMeasure msAction_UpdateContent][!EnableMeasureGroup groupResponse][!SetOptionGroup groupResponse String "[#CURRENTSECTION#]"][!UpdateMeasureGroup groupResponse]
+;;RunCommand plugin | https://docs.rainmeter.net/manual/plugins/runcommand/
 
-;;Substitute | https://docs.rainmeter.net/manual/measures/general-options/substitute/
 [msResponseHeader]
 Measure=String
 RegExpSubstitute=1
-;;Newline | https://en.wikipedia.org/wiki/Newline | Unix \n, Windows \r\n, Mac \r
-;;The following regular expression is NOT strict. This code might cause Rainmeter.exe to crash.
-Substitute="^(?(?!HTTP\/\d)[\s\S]+)":"","^([\s\S]+?)[\n]{2,}(?(?!(?:HTTP\/\d))[\s\S]+)$":"\1"
+Substitute="^(?(?!HTTP\/\d)[\s\S]+)":"","^(HTTP\/\d[\s\S]+?)\n{2,}(?!HTTP\/\d)[\s\S]+$":"\1"
 Disabled=1
 Group=groupResponse
+;;Substitute | https://docs.rainmeter.net/manual/measures/general-options/substitute/
+;;Newline | https://en.wikipedia.org/wiki/Newline | Unix \n, Windows \r\n, Mac \r
+;;The following regular expression is NOT strict. This code might cause Rainmeter.exe to crash.
 
 [msResponseBody]
 Measure=String
 RegExpSubstitute=1
 ;;The following regular expression is NOT strict. This code might cause Rainmeter.exe to crash.
-Substitute="^(?(?!HTTP\/\d)[\s\S]+)":"","^[\s\S]+?[\n]{2,}(?(?!(?:HTTP\/\d))([\s\S]+))$":"\1"
+Substitute="^(?(?!HTTP\/\d)[\s\S]+)":"","^HTTP\/\d[\s\S]+?\n{2,}(?!HTTP\/\d)([\s\S]+)$":"\1"
 Disabled=1
 Group=groupResponse
 OnUpdateAction=[!UpdateMeasure msAction_UpdateContent]
@@ -141,12 +141,12 @@ Measure=String
 OnUpdateAction=[!SetVariable CRNT_Y "#INIT_Y#"][!CommandMeasure msScript "setHEIGHT('mtFontHeight','FONT_HEIGHT')"][!SetOption mtContent Y #INIT_Y#][!UpdateMeter mtContent][!CommandMeasure msScript "setHEIGHT('mtContent','CONTENT_HEIGHT')"][!SetOption msMouse DynamicVariables 0][!UpdateMeasure msMouse][!SetOption mtVrtScrollBarButton Y "[mtHeader:YH]"][!SetOptionGroup grDynamicMeters DynamicVariables 0][!UpdateMeterGroup grDynamicMeters][!SetOption msAction_Toggle_ScrollBar DynamicVariables 0][!UpdateMeasure msAction_Toggle_ScrollBar][!Redraw]
 Disabled=1
 
-;;IfConditions | https://docs.rainmeter.net/manual/measures/general-options/ifconditions/
 [msAction_LOCK_SKIN]
 Measure=String
 IfCondition=1=#LOCK_SKIN#
 IfTrueAction=[!Draggable 0][!SetVariable MENU1 "Lock the skin [\x2714]"]
 IfFalseAction=[!Draggable 1][!SetVariable MENU1 "Lock the skin"]
+;;IfConditions | https://docs.rainmeter.net/manual/measures/general-options/ifconditions/
 
 [msAction_Toggle_ScrollBar]
 Measure=String
@@ -154,8 +154,8 @@ IfCondition=#CONTENT_HEIGHT#>[mtContentContainer:H]
 IfTrueAction=[!EnableMouseAction mtContentContainer "MouseScrollDownAction|MouseScrollUpAction"][!ShowMeterGroup grScrollBar]
 IfFalseAction=[!DisableMouseAction mtContentContainer "MouseScrollDownAction|MouseScrollUpAction"][!HideMeterGroup grScrollBar]
 Disabled=1
+;;EnableMouseAction | https://docs.rainmeter.net/manual/bangs/#EnableMouseAction
 
-;;Mouse plugin | https://github.com/NighthawkSLO/Mouse.dll/wiki/Documentation
 [msMouse]
 Measure=Plugin
 Plugin=Mouse
@@ -165,6 +165,7 @@ RequireDragging=1
 LeftMouseDragAction=[!SetOption mtVrtScrollBarButton Y "(Clamp($MouseY$-#SCROLLBAR_BUTTON_HEIGHT#/2,60,#SKIN_HEIGHT#-#SCROLLBAR_BUTTON_HEIGHT#))"][!UpdateMeter mtVrtScrollBarButton][!Redraw]
 LeftMouseUpAction=[!CommandMeasure #CURRENTSECTION# "Stop"][!SetVariable CRNT_Y "(Clamp(-((#CONTENT_HEIGHT#-[mtContentContainer:H])*(([mtVrtScrollBarButton:Y]-60)/([mtVrtScrollBarArea:H]-#SCROLLBAR_BUTTON_HEIGHT#))),(-(#CONTENT_HEIGHT#-[mtContentContainer:H])),#INIT_Y#))"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!Redraw][!Delay 100][!EnableMouseAction mtVrtScrollBarArea "LeftMouseUpAction"]
 ;DynamicVariables=1
+;;Mouse plugin | https://github.com/NighthawkSLO/Mouse.dll/wiki/Documentation
 
 [stContent]
 FontColor=000000DE
@@ -179,7 +180,6 @@ Text=.
 FontColor=00000000
 Hidden=0
 
-;;Image Meter | https://docs.rainmeter.net/manual/meters/image/
 [mtBackground]
 Meter=Image
 W=#SKIN_WIDTH#
@@ -192,7 +192,6 @@ W=[mtBackground:W]
 H=20
 Solidcolor=1C313AFF
 
-;;Mouse Actions | https://docs.rainmeter.net/manual/mouse-actions/
 [stButton]
 AntiAlias=1
 FontColor=FFFFFF99
@@ -202,8 +201,8 @@ FontWeight=700
 MouseActionCursor=1
 MouseLeaveAction=[!SetOption #CURRENTSECTION# FontColor "FFFFFF99"][!UpdateMeter #CURRENTSECTION#][!Redraw]
 MouseOverAction=[!SetOption #CURRENTSECTION# FontColor "FFFFFFDE"][!UpdateMeter #CURRENTSECTION#][!Redraw]
+;;Mouse Actions | https://docs.rainmeter.net/manual/mouse-actions/
 
-;;Tooltips | https://docs.rainmeter.net/manual/meters/general-options/tooltips/
 [mtURL]
 Meter=String
 MeterStyle=stButton
@@ -213,8 +212,8 @@ W=([mtBackground:W]-140)
 LeftMouseUpAction=["#URL#"]
 ToolTipText=#URL#
 ClipString=1
+;;Tooltips | https://docs.rainmeter.net/manual/meters/general-options/tooltips/
 
-;;StringAlign | https://docs.rainmeter.net/manual/meters/string/#StringAlign
 [mtButtonHeader]
 Meter=String
 MeterStyle=stButton
@@ -223,6 +222,7 @@ X=([mtBackground:W]-95)
 W=50
 StringAlign=Center
 LeftMouseUpAction=[!SetVariable CURRENT_CONTENT "msResponseHeader"][!UpdateMeter mtContent][!UpdateMeasure msAction_UpdateContent]
+;;StringAlign | https://docs.rainmeter.net/manual/meters/string/#StringAlign
 
 [mtButtonBody]
 Meter=String
@@ -253,7 +253,6 @@ FontFace=Segoe UI
 FontSize=20
 Padding=10,0,10,0
 
-;;Container | https://docs.rainmeter.net/manual/meters/general-options/container/
 [mtContentContainer]
 Meter=Image
 X=10
@@ -264,6 +263,7 @@ Group=grDynamicMeters
 SolidColor=FFFFFFFF
 MouseScrollDownAction=[!SetVariable CRNT_Y "(#CONTENT_HEIGHT#>[#CURRENTSECTION#:H]?(Clamp(([#CRNT_Y]-(#FONT_HEIGHT#*3)),(-(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])),#INIT_Y#)):#INIT_Y#)"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y (#CONTENT_HEIGHT#<=[#CURRENTSECTION#:H]?[mtHeader:YH]:(60+([mtBackground:H]-[mtHeader:YH]-#SCROLLBAR_BUTTON_HEIGHT#)*(ABS([#CRNT_Y])/(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H]))))][!UpdateMeter mtVrtScrollBarButton][!Redraw]
 MouseScrollUpAction=[!SetVariable CRNT_Y "(#CONTENT_HEIGHT#>[#CURRENTSECTION#:H]?(Clamp(([#CRNT_Y]+(#FONT_HEIGHT#*3)),(-(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H])),#INIT_Y#)):#INIT_Y#)"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!SetOption mtVrtScrollBarButton Y (#CONTENT_HEIGHT#<=[#CURRENTSECTION#:H]?[mtHeader:YH]:(60+([mtBackground:H]-[mtHeader:YH]-#SCROLLBAR_BUTTON_HEIGHT#)*(ABS([#CRNT_Y])/(#CONTENT_HEIGHT#-[#CURRENTSECTION#:H]))))][!UpdateMeter mtVrtScrollBarButton][!Redraw]
+;;Container | https://docs.rainmeter.net/manual/meters/general-options/container/
 
 [mtContent]
 Meter=String
@@ -275,11 +275,10 @@ AntiAlias=1
 Container=mtContentContainer
 Group=grDynamicMeters
 ;;If ClipString=1 or 2, It can not get proper CONTENT_HEIGHT with huge strings. `function setHEIGHT(MeterName, VariableName)` always set variable 9985 or 9986.
+ClipString=0
 ;;ClipString | https://docs.rainmeter.net/manual/meters/string/#ClipString
 ;;Wrapping Text | https://docs.rainmeter.net/tips/wrapping-text/
-ClipString=0
 
-;;Vertical ScrollBar
 [mtVrtScrollBarArea]
 Meter=Image
 X=(#SKIN_WIDTH#-15)
@@ -292,7 +291,6 @@ SolidColor=FFFFFF33
 LeftMouseDownAction=[]
 LeftMouseUpAction=[!SetOption mtVrtScrollBarButton Y "(Clamp(60+$MouseY$-#SCROLLBAR_BUTTON_HEIGHT#/2,60,#SKIN_HEIGHT#-#SCROLLBAR_BUTTON_HEIGHT#))"][!UpdateMeter mtVrtScrollBarButton][!SetVariable CRNT_Y "(Clamp(-((#CONTENT_HEIGHT#-[mtContentContainer:H])*(([mtVrtScrollBarButton:Y]-60)/([mtVrtScrollBarArea:H]-#SCROLLBAR_BUTTON_HEIGHT#))),(-(#CONTENT_HEIGHT#-[mtContentContainer:H])),#INIT_Y#))"][!SetOption mtContent Y [#CRNT_Y]][!UpdateMeter mtContent][!Redraw]
 
-;;Button Height is fixed.
 [mtVrtScrollBarButton]
 Meter=Image
 X=(#SKIN_WIDTH#-14)
@@ -303,9 +301,8 @@ Group=grScrollBar|grDynamicMeters
 Hidden=1
 SolidColor=CDCDCDFF
 LeftMouseDownAction=[!DisableMouseAction mtVrtScrollBarArea "LeftMouseUpAction"][!CommandMeasure msMouse "Start"]
+;;Button Height is fixed.
 
-;;Context options | https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context
-;;OnRefreshAction | https://docs.rainmeter.net/manual/skins/rainmeter-section/#OnRefreshAction
 [Rainmeter]
 Update=-1
 ;DefaultUpdateDivider=-1
@@ -353,11 +350,13 @@ ContextAction20=[!DeactivateConfig]
 RightMouseUpAction=[!SkinCustomMenu]
 MouseActionCursor=0
 OnRefreshAction=[!CommandMeasure msRunCommand "Run"]
+;;Context options | https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context
+;;OnRefreshAction | https://docs.rainmeter.net/manual/skins/rainmeter-section/#OnRefreshAction
 
 [Metadata]
 Name=RunCommand+curl
 Author=https://github.com/nek7u
-Version=20210227
+Version=20210308
 License=Feel free to copy and use these codes.
 Information=Displays HTTP response headers and response body.|Testing a possibility of RunCommand Plugin + curl.exe.|Requires Windows 10 1803 or later, Rainmeter4.3 or later.
 ;;Scrolling Text in a Container by jsmorley | https://forum.rainmeter.net/viewtopic.php?t=31531
