@@ -47,7 +47,7 @@ DynamicVariables=0
 </details>
 
 #### `DynamicVariables=1`  
-![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/SectionVariables.DynamicVariables02.png)  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/SectionVariables.DynamicVariables02.png?)  
 <details><summary>code</summary>
 
 ```ini
