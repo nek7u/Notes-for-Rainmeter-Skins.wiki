@@ -55,3 +55,10 @@ LeftMouseUpAction=[!SetOption MeterImage DynamicVariables 0][!UpdateMeter MeterI
 ```
 
 </details>
+
+Log: there is not `MeterImage Update`  
+```
+MeterString Update
+MeterShape Update
+Refreshing skin
+```
