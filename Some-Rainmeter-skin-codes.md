@@ -76,7 +76,7 @@ SHA256 `a78ecceb5bc5c9ed2ab06fba6793472600217a781960bddc8b9ff7990fe29fd8`
 * `Update=-1` in the [Rainmeter] section.
 * There are not sections having a `DynamicVariables=1`
 * Using a Mouse.dll plugin to grab the scrollbar button.
-* Advanced context menus with tree structures.
+* Advanced context menus with sub-menus.
 
 `RunCommand.curl.ini`
 
