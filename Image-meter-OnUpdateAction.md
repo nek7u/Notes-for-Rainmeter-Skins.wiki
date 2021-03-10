@@ -1,3 +1,5 @@
+### Image meter OnUpdateAction does not be executed on skin load or refresh
+
 <details><summary>code</summary>
 
 ```ini
