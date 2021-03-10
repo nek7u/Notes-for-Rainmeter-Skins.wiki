@@ -1,5 +1,9 @@
 ### Image meter OnUpdateAction does not be executed on skin load or refresh
 
+* If Image meter have a `DynamicVariables=1` (include temporary) `OnUpdateAction` will be executed.  
+
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/ImageMeter.OnUpdateAction.png)  
+
 <details><summary>code</summary>
 
 ```ini
