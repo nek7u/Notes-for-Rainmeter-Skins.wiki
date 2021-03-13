@@ -17,6 +17,8 @@ Meter=Shape
 Shape=Rectangle 0,0,20,20 | StrokeWidth 0 | Fill Color 00FFFF80
 OnUpdateAction=[!Log "#CURRENTSECTION# Update"]
 
+> [[MeterImage] OnUpdateAction doesn't be executed on skin load.](https://forum.rainmeter.net/viewtopic.php?f=5&t=37129) - Rainmeter Forum  
+
 [MeterString]
 Meter=String
 Text=One
