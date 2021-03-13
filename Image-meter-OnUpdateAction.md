@@ -1,4 +1,5 @@
 ### Image meter OnUpdateAction does not be executed on skin load or refresh
+> [[MeterImage] OnUpdateAction doesn't be executed on skin load.](https://forum.rainmeter.net/viewtopic.php?f=5&t=37129) - Rainmeter Forum  
 
 * If Image meter have a `DynamicVariables=1` (include temporary) `OnUpdateAction` will be executed.  
 
@@ -17,7 +18,7 @@ Meter=Shape
 Shape=Rectangle 0,0,20,20 | StrokeWidth 0 | Fill Color 00FFFF80
 OnUpdateAction=[!Log "#CURRENTSECTION# Update"]
 
-> [[MeterImage] OnUpdateAction doesn't be executed on skin load.](https://forum.rainmeter.net/viewtopic.php?f=5&t=37129) - Rainmeter Forum  
+
 
 [MeterString]
 Meter=String
