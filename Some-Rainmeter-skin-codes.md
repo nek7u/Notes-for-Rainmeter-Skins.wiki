@@ -55,7 +55,7 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 </details>
 
 ***
-### Skin: Displays HTTP response headers and response body. Testing a possibility of RunCommand Plugin + curl.exe.  
+### Skin: Displays HTTP response headers and response body. Testing a capability of RunCommand Plugin + curl.exe.  
 <img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/RunCommand.curl.png" width="240" height="160" /> 
 
 <details><summary>Animated Preview</summary>
@@ -358,7 +358,7 @@ Name=RunCommand+curl
 Author=https://github.com/nek7u
 Version=20210308
 License=Feel free to copy and use these codes.
-Information=Displays HTTP response headers and response body.|Testing a possibility of RunCommand Plugin + curl.exe.|Requires Windows 10 1803 or later, Rainmeter4.3 or later.
+Information=Displays HTTP response headers and response body.|Testing a capability of RunCommand Plugin + curl.exe.|Requires Windows 10 1803 or later, Rainmeter4.3 or later.
 ;;Scrolling Text in a Container by jsmorley | https://forum.rainmeter.net/viewtopic.php?t=31531
 ;;Advanced context menus by jsmorley | https://forum.rainmeter.net/viewtopic.php?t=20050
 ;;Mouse.dll plugin by NighthawkSLO | https://github.com/NighthawkSLO/Mouse.dll
