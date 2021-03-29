@@ -9,6 +9,8 @@ VAR=0
 
 ***
 
+> We highly recommend that when nesting any variables, to use the nesting syntax instead of the regular syntax. - Developper [>> Forum](https://forum.rainmeter.net/viewtopic.php?t=31966#p161392)  
+
 ### Nesting Variables in a [Rainmeter] section  
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png)
