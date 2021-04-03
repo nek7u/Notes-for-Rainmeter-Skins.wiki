@@ -225,6 +225,7 @@ FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Substitution`** REGEX FLAGS **`g`**
 [Unicode一覧](https://ja.wikipedia.org/wiki/Unicode一覧_0000-0FFF) - ja.Wikipedia  
 [Unicode Character reference](https://en.wikibooks.org/wiki/Unicode/Character_reference) - Wikibooks  
 [Rainmeter and DPI in Windows 10](https://forum.rainmeter.net/viewtopic.php?t=22272) - Rainmeter Forum  
+[DPI-related APIs and registry settings - Windows 8.1](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/dpi-related-apis-and-registry-settings) - Microsoft Docs  
 [(cc) creative commons](https://creativecommons.org/licenses/)  
 
 ### Resources
