@@ -1,0 +1,75 @@
+#### Rainmeter skin and Windows 10
+DPI unaware applications (Rainmeter skin, designed for 96 DPI / scale factor 100%) will be appearing blurry by Windows 10 automatic DPI scaling.  
+To change this behavior...
+1. Rainmeter.exe Properties > Compatibility > Change High DPI settings
+  - [x] Override high DPI scaling behavior Scaling perfomed by: Application
+<details><summary>Registry entry</summary>
+
+```reg
+[HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers]
+or
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers]
+
+; Application
+"{Path}\\Rainmeter.exe"="~ HIGHDPIAWARE"
+; System
+"{Path}\\Rainmeter.exe"="~ DPIUNAWARE"
+; System (Enhanced)
+"{Path}\\Rainmeter.exe"="~ GDIDPISCALING DPIUNAWARE"
+```
+
+
+</details>
+
+2. Plugin [Scale.dll](https://github.com/Borck/Rainmeter-Simple-HiDPI-Aware) by [Borck](https://github.com/Borck)  
+
+<details><summary>Scale.dll</summary>
+
+```ini
+[MeasurePluginScale]
+Measure=Plugin
+Plugin=Scale
+Type=scale
+```
+</details>
+
+3. Plugin [ReScale.dll](https://github.com/nicegamer7/PluginReScale-Rainmeter) by [nicegamer7](https://github.com/nicegamer7)
+
+<details><summary>ReScale.dll</summary>
+* MeasureName does not be supported.
+
+```ini
+;;* this does not work.
+[MeasurePluginReScale]
+Measure=Plugin
+Plugin=ReScale
+
+[MeterText]
+Meter=Text
+Text=%1
+MeasureName=MeasurePluginReScale
+
+;;* this will work.
+[MeasurePluginReScale]
+Measure=Plugin
+Plugin=ReScale
+
+[MeasureScaleFactor]
+Measure=Calc
+Formula=Round(MeasurePluginReScale,2)
+
+[MeterText]
+Meter=Text
+Text=%1
+MeasureName=MeasureScaleFactor
+```
+</details>
+
+
+
+
+
+
+#### References
+> [High DPI Desktop Application Development on Windows](https://docs.microsoft.com/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows) - Microsoft Docs  
+> [DPI-related APIs and registry settings](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/dpi-related-apis-and-registry-settings) (Windows 8.1) - Microsoft Docs  
