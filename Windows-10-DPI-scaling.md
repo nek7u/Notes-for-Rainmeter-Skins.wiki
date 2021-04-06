@@ -76,6 +76,14 @@ Windows Registry Editor Version 5.00
 
 ```
 
+||DpiValue||examples|
+|:--:|:--:|:--|:--|
+|-2|0xFFFFFFFE|{Default Scale Factor}-50/100|100%|
+|-1|0xFFFFFFFF|{Default Scale Factor}-25/100|125%|
+|0|0x00000000|{Default Scale Factor}|150%|
+|1|0x00000001|{Default Scale Factor}+25/100|175%|
+|2|0x00000002|{Default Scale Factor}+50/100|200%|
+
 #### Misc
 
 ```cmd
@@ -89,3 +97,4 @@ wmic.exe DESKTOPMONITOR get ScreenWidth,ScreenHeight
 #### References
 > [High DPI Desktop Application Development on Windows](https://docs.microsoft.com/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows) - Microsoft Docs  
 > [DPI-related APIs and registry settings](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/dpi-related-apis-and-registry-settings) (Windows 8.1) - Microsoft Docs  
+> [Improving the high-DPI experience in GDI based Desktop Apps](https://blogs.windows.com/windowsdeveloper/2017/05/19/improving-high-dpi-experience-gdi-based-desktop-apps/)  
