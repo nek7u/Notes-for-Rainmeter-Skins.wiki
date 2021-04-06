@@ -98,5 +98,5 @@ wmic.exe DESKTOPMONITOR get ScreenWidth,ScreenHeight
 #### References
 > [Win10 AppliedDPI Registry Value for Scaling (Single Monitor)](https://forum.rainmeter.net/viewtopic.php?t=31395) - Rainmeter Forum  
 > [High DPI Desktop Application Development on Windows](https://docs.microsoft.com/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows) - Microsoft Docs  
-> [DPI-related APIs and registry settings](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/dpi-related-apis-and-registry-settings) (Windows 8.1) - Microsoft Docs  
+> [DPI-related APIs and registry settings](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/dpi-related-apis-and-registry-settings) (Windows 8) - Microsoft Docs  
 > [Improving the high-DPI experience in GDI based Desktop Apps](https://blogs.windows.com/windowsdeveloper/2017/05/19/improving-high-dpi-experience-gdi-based-desktop-apps/)  
