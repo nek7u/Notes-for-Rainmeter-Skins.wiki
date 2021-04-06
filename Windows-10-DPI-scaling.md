@@ -76,13 +76,13 @@ Windows Registry Editor Version 5.00
 
 ```
 
-||DpiValue||examples|
-|:--:|:--:|:--|:--|
-|-2|0xFFFFFFFE|{Default Scale Factor}-50/100|100%|
-|-1|0xFFFFFFFF|{Default Scale Factor}-25/100|125%|
-|0|0x00000000|{Default Scale Factor}|150%|
-|1|0x00000001|{Default Scale Factor}+25/100|175%|
-|2|0x00000002|{Default Scale Factor}+50/100|200%|
+||DpiValue||examples|examples|
+|:--:|:--:|:--|:--:|:--:|
+|-2|0xFFFFFFFE|{Default Scale Factor}-50/100|100%|150%|
+|-1|0xFFFFFFFF|{Default Scale Factor}-25/100|125%|175%|
+|0|0x00000000|{Default Scale Factor}|150%|200%|
+|1|0x00000001|{Default Scale Factor}+25/100|175%|225%|
+|2|0x00000002|{Default Scale Factor}+50/100|200%|250%|
 
 #### Misc
 
