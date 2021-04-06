@@ -66,9 +66,25 @@ MeasureName=MeasureScaleFactor
 </details>
 
 
+#### Registry related
 
+```reg
+Windows Registry Editor Version 5.00
 
+[HKEY_CURRENT_USER\Control Panel\Desktop\PerMonitorSettings\{MonitorID}]
+"DpiValue"=dword:00000000
 
+```
+
+#### Misc
+
+```cmd
+wmic.exe DESKTOPMONITOR LIST FULL
+
+wmic.exe DESKTOPMONITOR get ScreenWidth,ScreenHeight
+```
+
+[Force 100 DPI Scale.ps1](https://gist.github.com/itsho/cc4f0c66d3283a6b54582fde31b70a26)  
 
 #### References
 > [High DPI Desktop Application Development on Windows](https://docs.microsoft.com/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows) - Microsoft Docs  
