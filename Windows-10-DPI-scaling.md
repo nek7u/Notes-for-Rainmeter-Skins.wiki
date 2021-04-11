@@ -19,7 +19,7 @@ or
 ```
 </details>
 
-#### 2. Policy
+#### 2. Windows Policy
 
 <details><summary>Registry entry</summary>
 
