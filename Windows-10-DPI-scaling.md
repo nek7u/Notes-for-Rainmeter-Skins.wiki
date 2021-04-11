@@ -1,7 +1,7 @@
 #### Rainmeter skin and Windows 10
 DPI unaware applications (Rainmeter skin, designed for 96 DPI / scale factor 100%) will be appearing blurry by Windows 10 automatic DPI scaling.  
 To change this behavior...
-1. Rainmeter.exe Properties > Compatibility > Change High DPI settings
+#### 1. Rainmeter.exe Properties > Compatibility > Change High DPI settings
   - [x] Override high DPI scaling behavior Scaling perfomed by: Application
 <details><summary>Registry entry</summary>
 
@@ -17,11 +17,36 @@ or
 ; System (Enhanced)
 "{Path}\\Rainmeter.exe"="~ GDIDPISCALING DPIUNAWARE"
 ```
-
-
 </details>
 
-2. Plugin [Scale.dll](https://github.com/Borck/Rainmeter-Simple-HiDPI-Aware) by [Borck](https://github.com/Borck)  
+#### 2. Policy
+
+<details><summary>Registry entry</summary>
+
+```reg
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\Display]
+"DisableGdiDPIScaling"="example1.exe;example2.exe"
+;"EnableGdiDPIScaling"="example1.exe"
+```
+
+```reg
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Windows\Control Panel\Desktop]
+or
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\Control Panel\Desktop]
+"EnablePerProcessSystemDPI"=dword:00000001
+;"EnablePerProcessSystemDPI"=dword:00000000
+
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Windows\Display]
+or
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\Display]
+"DisablePerProcessSystemDPIForProcesses"="example1.exe;example2.exe"
+;"EnablePerProcessSystemDPIForProcesses"="example1.exe;example2.exe"
+```
+</details>
+
+
+
+#### 3. Plugin [Scale.dll](https://github.com/Borck/Rainmeter-Simple-HiDPI-Aware) by [Borck](https://github.com/Borck)  
 
 <details><summary>Scale.dll</summary>
 
@@ -33,7 +58,7 @@ Type=scale
 ```
 </details>
 
-3. Plugin [ReScale.dll](https://github.com/nicegamer7/PluginReScale-Rainmeter) by [nicegamer7](https://github.com/nicegamer7)
+#### 4. Plugin [ReScale.dll](https://github.com/nicegamer7/PluginReScale-Rainmeter) by [nicegamer7](https://github.com/nicegamer7)
 
 <details><summary>ReScale.dll</summary>
 * MeasureName does not be supported.
