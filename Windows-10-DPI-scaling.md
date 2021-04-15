@@ -93,7 +93,7 @@ MeasureName=MeasureScaleFactor
 </details>
 
 
-### How to get Windows 10 current scale factor
+### How to get a Windows 10 current scale factor
 
 #### 1. Registry
 
