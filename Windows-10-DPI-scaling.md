@@ -1,6 +1,8 @@
-#### Rainmeter skin and Windows 10
+### Rainmeter skin and Windows 10
 DPI unaware applications (Rainmeter skin, designed for 96 DPI / scale factor 100%) will be appearing blurry by Windows 10 automatic DPI scaling.  
 To change this behavior...
+
+### Disable Windows 10 automatic application scaling for Rainmeter.exe
 #### 1. Rainmeter.exe Properties > Compatibility > Change High DPI settings
   - [x] Override high DPI scaling behavior Scaling perfomed by: Application
 <details><summary>Registry entry</summary>
@@ -91,7 +93,9 @@ MeasureName=MeasureScaleFactor
 </details>
 
 
-#### Registry related
+### How to get Windows 10 current scale factor
+
+#### 1. Registry
 
 ```reg
 Windows Registry Editor Version 5.00
@@ -110,14 +114,30 @@ Windows Registry Editor Version 5.00
 |2|0x00000002|{Default Scale Factor}+50/100|200%|250%|
 |3|0x00000003|{Default Scale Factor}+75/100|225%|275%|
 
-#### Misc
+> I have no idea how to get {MonitorID}
+
+#### 2. Use a Plugin for Rainmeter
+* [Scale.dll](https://github.com/Borck/Rainmeter-Simple-HiDPI-Aware) by [Borck](https://github.com/Borck)  
+* [ReScale.dll](https://github.com/nicegamer7/PluginReScale-Rainmeter) by [nicegamer7](https://github.com/nicegamer7)
+
+#### 3. Plugin RunCommand (wmic.exe), Rainmeter variable #SCREENAREAWIDTH#, #SCREENAREAHEIGHT#
 
 ```cmd
-wmic.exe DESKTOPMONITOR LIST FULL
-
-wmic.exe DESKTOPMONITOR get ScreenWidth,ScreenHeight
+C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /value | find "="
+ScreenHeight=1080
+ScreenWidth=1920
 ```
+or
+```cmd
+C:\>wmic.exe path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution /format:value | find "="
+CurrentHorizontalResolution=1920
+CurrentVerticalResolution=1080
+```
+then  
+##### Scale factor = 1920/#SCREENAREAWIDTH#
 
+
+#### Misc
 [Force 100 DPI Scale.ps1](https://gist.github.com/itsho/cc4f0c66d3283a6b54582fde31b70a26)  
 
 #### References
