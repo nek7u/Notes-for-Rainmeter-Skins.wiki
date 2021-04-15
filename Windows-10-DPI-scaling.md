@@ -2,6 +2,8 @@
 DPI unaware applications (Rainmeter skin, designed for 96 DPI / scale factor 100%) will be appearing blurry by Windows 10 automatic DPI scaling.  
 To change this behavior...
 
+***
+
 ### Disable Windows 10 automatic application scaling for Rainmeter.exe
 #### 1. Rainmeter.exe Properties > Compatibility > Change High DPI settings
   - [x] Override high DPI scaling behavior Scaling perfomed by: Application
@@ -92,6 +94,7 @@ MeasureName=MeasureScaleFactor
 ```
 </details>
 
+***
 
 ### How to get a Windows 10 current scale factor
 
