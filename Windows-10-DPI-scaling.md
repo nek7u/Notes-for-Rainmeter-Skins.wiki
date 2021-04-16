@@ -96,7 +96,7 @@ MeasureName=MeasureScaleFactor
 
 ***
 
-### How to get a Windows 10 current scale factor
+### How to get a Windows 10 current scale factor (single monitor)
 
 #### 1. Registry
 
