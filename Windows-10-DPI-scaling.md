@@ -123,6 +123,8 @@ Windows Registry Editor Version 5.00
 * [Scale.dll](https://github.com/Borck/Rainmeter-Simple-HiDPI-Aware) by [Borck](https://github.com/Borck)  
 * [ReScale.dll](https://github.com/nicegamer7/PluginReScale-Rainmeter) by [nicegamer7](https://github.com/nicegamer7)
 
+> These plugins force exclude Rainmeter.exe from Windows automatic scaling.
+
 #### 3. Plugin RunCommand (wmic.exe), Rainmeter variable #SCREENAREAWIDTH#, #SCREENAREAHEIGHT#
 
 ```cmd
