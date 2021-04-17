@@ -1,5 +1,14 @@
 ### How to get an acutual monitor size? - Display resolution
 
+||Actual size|Scaled size|
+|:----|:--:|:--:|
+|Rainmeter Built-In Variables #SCREENAREAWIDTH#  #SCREENAREAHEIGHT#||:heavy_check_mark:|
+||||
+||||
+||||
+
+
+
 
 ### Rainmeter skin and Windows 10
 DPI unaware applications (Rainmeter skin, designed for 96 DPI / scale factor 100%) will be appearing blurry by Windows 10 automatic DPI scaling.  
