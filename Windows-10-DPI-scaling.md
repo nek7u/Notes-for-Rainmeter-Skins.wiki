@@ -44,6 +44,8 @@ CurrentVerticalResolution=1080
 
 ```ps1
 PS C:\> Get-WmiObject -Class Win32_DesktopMonitor | Select-Object ScreenWidth,ScreenHeight
+ScreenHeight  ScreenWidth
+1080          1920
 ```
 
 ***
