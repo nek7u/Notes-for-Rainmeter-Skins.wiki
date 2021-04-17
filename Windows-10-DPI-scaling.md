@@ -228,7 +228,7 @@ Disabled=1
 RegExpSubstitute=1
 ;Substitute="\s[\s\S]*":"","ScreenHeight=":"","^(?(?!\d+$)[\s\S]+)":"#SCREENAREAHEIGHT#"
 Substitute="(?si).*?ScreenHeight=(\d+).*":"\1","^(?(?!\d+$)[\s\S]+)":"#SCREENAREAHEIGHT#"
-FinishAction=[!SetVariable ScaleFactor_SkinApplied "([#CURRENTSECTION#]/#SCREENAREAHEIGHT#)"][!SetOption mtString1 DynamicVariables 0][!UpdateMeter mtString1][!Redraw]
+FinishAction=[!SetVariable ScaleFactor_SkinApplied ([#CURRENTSECTION#]/#SCREENAREAHEIGHT#)][!SetOption mtString1 DynamicVariables 0][!UpdateMeter mtString1][!Redraw]
 
 [mtString1]
 Meter=String
