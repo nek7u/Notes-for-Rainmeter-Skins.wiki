@@ -1,13 +1,13 @@
-### How to get an acutual monitor size? - Display resolution
+### How to get a display resolution?
 
-||Actual size|Scaled size|
+||Actual resolution|Scaled resolution|
 |:----|:--:|:--:|
 |Rainmeter Built-In Variables #SCREENAREAWIDTH#  #SCREENAREAHEIGHT#||:heavy_check_mark:|
 |Rainmeter Plugin SysInfo SCREEN_WIDTH SCREEN_HEIGHT||:heavy_check_mark:|
 |wmic desktopmonitor get ScreenWidth,ScreenHeight|:heavy_check_mark:||
 |wmic path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution|:heavy_check_mark:||
 
-**Skin scaled factor by Windows auto scaling = Acutual size / Scaled size**  
+**Skin scaled factor by Windows auto scaling = Acutual resolution / Scaled resolution**  
 
 #### Rainmeter skin
 [Monitor variables](https://docs.rainmeter.net/manual/variables/built-in-variables/#MonitorVariables), [SysInfo plugin](https://docs.rainmeter.net/manual/plugins/sysinfo/) - Rainmeter Docs  
