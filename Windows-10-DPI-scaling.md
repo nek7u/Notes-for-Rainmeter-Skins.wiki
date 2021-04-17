@@ -212,7 +212,7 @@ AccurateText=1
 OnRefreshAction=[!EnableMeasure msRunCommand_ScreenHeight][!CommandMeasure msRunCommand_ScreenHeight "Run"]
 
 [Variables]
-ScaleFactor_SkinApplied=1.00
+ScaleFactor_SkinApplied=1
 
 [msRunCommand_ScreenHeight]
 Measure=Plugin
