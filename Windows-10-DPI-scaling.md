@@ -180,6 +180,9 @@ MeasureName=MeasureScaleFactor
 ```reg
 Windows Registry Editor Version 5.00
 
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+; 96 DPI
+"AppliedDPI"=dword:00000060
 [HKEY_CURRENT_USER\Control Panel\Desktop\PerMonitorSettings\{MonitorID}]
 "DpiValue"=dword:00000000
 
