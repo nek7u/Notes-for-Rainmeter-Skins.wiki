@@ -204,6 +204,39 @@ Windows Registry Editor Version 5.00
 
 #### 3. Actual Monitor size / Scaled size
 
+```ini
+[Rainmeter]
+Update=-1
+DefaultUpdateDivider=-1
+AccurateText=1
+OnRefreshAction=[!EnableMeasure msRunCommand_ScreenHeight][!CommandMeasure msRunCommand_ScreenHeight "Run"]
+
+[Variables]
+ScaleFactor_SkinApplied=1.00
+
+[msRunCommand_ScreenHeight]
+Measure=Plugin
+Plugin=RunCommand
+Parameter=wmic.exe DESKTOPMONITOR get ScreenHeight /value | find "="
+OutputType=ANSI
+Timeout=-1
+Disabled=1
+RegExpSubstitute=1
+Substitute="\s[\s\S]*":"","ScreenHeight=":"","^(?(?!\d+$)[\s\S]+)":"#SCREENAREAHEIGHT#"
+FinishAction=[!SetVariable ScaleFactor_SkinApplied "([#CURRENTSECTION#]/#SCREENAREAHEIGHT#)"][!SetOption mtString1 DynamicVariables 0][!UpdateMeter mtString1][!Redraw]
+
+[mtString1]
+Meter=String
+Text=Skin applied scale factor is #ScaleFactor_SkinApplied# by Windows automatic scaling.
+AntiAlias=1
+FontColor=FFFFFF99
+FontFace=Consolas
+FontSize=12
+FontWeight=700
+Padding=4,0,4,0
+SolidColor=000000DE
+```
+
 
 
 #### Misc
