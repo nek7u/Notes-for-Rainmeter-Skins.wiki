@@ -7,7 +7,7 @@
 |wmic desktopmonitor get ScreenWidth,ScreenHeight|:heavy_check_mark:||
 |wmic path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution|:heavy_check_mark:||
 
-**{Skin scaled factor} by Windows auto scaling = {Acutual resolution} divided by {Scaled resolution}**  
+**{Skin scaled factor} by Windows automatic scaling = {Acutual resolution} divided by {Scaled resolution}**  
 
 #### Rainmeter skin
 [Monitor variables](https://docs.rainmeter.net/manual/variables/built-in-variables/#MonitorVariables), [SysInfo plugin](https://docs.rainmeter.net/manual/plugins/sysinfo/) - Rainmeter Docs  
