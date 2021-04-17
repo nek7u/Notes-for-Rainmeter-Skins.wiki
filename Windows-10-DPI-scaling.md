@@ -7,7 +7,7 @@
 |wmic desktopmonitor get ScreenWidth,ScreenHeight|:heavy_check_mark:||
 |wmic path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution|:heavy_check_mark:||
 
-**Skin scaled factor by Windows auto scaling = Acutual resolution / Scaled resolution**  
+**{Skin scaled factor} by Windows auto scaling = {Acutual resolution} divided by {Scaled resolution}**  
 
 #### Rainmeter skin
 [Monitor variables](https://docs.rainmeter.net/manual/variables/built-in-variables/#MonitorVariables), [SysInfo plugin](https://docs.rainmeter.net/manual/plugins/sysinfo/) - Rainmeter Docs  
@@ -206,7 +206,7 @@ Windows Registry Editor Version 5.00
 
 > These plugins force exclude Rainmeter.exe from Windows automatic scaling. This means all skins those are designed as 96 DPI / 100% scale, does not support DPI aware, will be displayed much smaller.
 
-#### 3. Acutual resolution / Scaled resolution
+#### 3. {Acutual resolution} divided by {Scaled resolution}
 
 ```ini
 [Rainmeter]
