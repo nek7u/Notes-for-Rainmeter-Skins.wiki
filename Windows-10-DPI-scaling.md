@@ -7,6 +7,31 @@
 |wmic desktopmonitor get ScreenWidth,ScreenHeight|:heavy_check_mark:||
 |wmic path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution|:heavy_check_mark:||
 
+```ini
+[msSysInfo_NumMonitors]
+Measure=Plugin
+Plugin=SysInfo
+SysInfoType=NUM_MONITORS
+
+[msSysInfo_ScreenSize]
+Measure=Plugin
+Plugin=SysInfo
+SysInfoType=SCREEN_SIZE
+;SysInfoData=1
+
+[msSysInfo_ScreenWidth]
+Measure=Plugin
+Plugin=SysInfo
+SysInfoType=SCREEN_WIDTH
+;SysInfoData=1
+
+[msSysInfo_ScreenHeight]
+Measure=Plugin
+Plugin=SysInfo
+SysInfoType=SCREEN_HEIGHT
+;SysInfoData=1
+```
+
 ```cmd
 C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /value | find "="
 ScreenHeight=1080
