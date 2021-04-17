@@ -81,7 +81,7 @@ To change this behavior...
 
 ***
 
-### Disabling Windows 10 automatic application scaling to Rainmeter.exe
+### Disabling Windows 10 automatic application scaling of Rainmeter.exe
 #### 1. Rainmeter.exe Properties > Compatibility > Change High DPI settings
   - [x] Override high DPI scaling behavior Scaling perfomed by: Application
 <details><summary>Registry entry</summary>
