@@ -7,6 +7,7 @@
 |wmic desktopmonitor get ScreenWidth,ScreenHeight|:heavy_check_mark:||
 |wmic path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution|:heavy_check_mark:||
 
+#### Rainmeter skin
 ```ini
 [msSysInfo_NumMonitors]
 Measure=Plugin
@@ -31,6 +32,7 @@ Plugin=SysInfo
 SysInfoType=SCREEN_HEIGHT
 ;SysInfoData=1
 ```
+#### Command prompt (cmd.exe)
 
 ```cmd
 C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /value | find "="
@@ -41,6 +43,8 @@ C:\>wmic.exe path Win32_VideoController get CurrentHorizontalResolution,CurrentV
 CurrentHorizontalResolution=1920
 CurrentVerticalResolution=1080
 ```
+
+#### PowerShell
 
 ```ps1
 PS C:\> Get-WmiObject -list | Select-String Display
