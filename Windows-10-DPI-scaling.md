@@ -226,7 +226,8 @@ OutputType=ANSI
 Timeout=-1
 Disabled=1
 RegExpSubstitute=1
-Substitute="\s[\s\S]*":"","ScreenHeight=":"","^(?(?!\d+$)[\s\S]+)":"#SCREENAREAHEIGHT#"
+;Substitute="\s[\s\S]*":"","ScreenHeight=":"","^(?(?!\d+$)[\s\S]+)":"#SCREENAREAHEIGHT#"
+Substitute="(?si).*?ScreenHeight=(\d+).*":"\1"
 FinishAction=[!SetVariable ScaleFactor_SkinApplied "([#CURRENTSECTION#]/#SCREENAREAHEIGHT#)"][!SetOption mtString1 DynamicVariables 0][!UpdateMeter mtString1][!Redraw]
 
 [mtString1]
