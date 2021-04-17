@@ -7,6 +7,8 @@
 |wmic desktopmonitor get ScreenWidth,ScreenHeight|:heavy_check_mark:||
 |wmic path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution|:heavy_check_mark:||
 
+**Skin scaled factor by Windows auto scaling = Acutual size / Scaled size**  
+
 #### Rainmeter skin
 [SysInfo plugin](https://docs.rainmeter.net/manual/plugins/sysinfo/) - Rainmeter Docs  
 ```ini
@@ -199,20 +201,6 @@ Windows Registry Editor Version 5.00
 * [ReScale.dll](https://github.com/nicegamer7/PluginReScale-Rainmeter) by [nicegamer7](https://github.com/nicegamer7)
 
 > These plugins force exclude Rainmeter.exe from Windows automatic scaling.
-
-#### 3. Plugin RunCommand (wmic.exe), Rainmeter variable #SCREENAREAWIDTH#, #SCREENAREAHEIGHT#
-
-```cmd
-C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /value | find "="
-ScreenHeight=1080
-ScreenWidth=1920
-
-C:\>wmic.exe path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution /format:value | find "="
-CurrentHorizontalResolution=1920
-CurrentVerticalResolution=1080
-```
-then  
-##### Scale factor = 1920/#SCREENAREAWIDTH#
 
 
 #### Misc
