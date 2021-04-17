@@ -3,13 +3,22 @@
 ||Actual size|Scaled size|
 |:----|:--:|:--:|
 |Rainmeter Built-In Variables #SCREENAREAWIDTH#  #SCREENAREAHEIGHT#||:heavy_check_mark:|
-|Rainmeter Plugin SysInfo |||
-||||
-||||
+|Rainmeter Plugin SysInfo SCREEN_WIDTH SCREEN_HEIGHT||:heavy_check_mark:|
+|wmic desktopmonitor get ScreenWidth,ScreenHeight|:heavy_check_mark:||
+|wmic path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution|:heavy_check_mark:||
+
+```cmd
+C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /value | find "="
+ScreenHeight=1080
+ScreenWidth=1920
+
+C:\>wmic.exe path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution /format:value | find "="
+CurrentHorizontalResolution=1920
+CurrentVerticalResolution=1080
+```
 
 
-
-
+***
 ### Rainmeter skin and Windows 10
 DPI unaware applications (Rainmeter skin, designed for 96 DPI / scale factor 100%) will be appearing blurry by Windows 10 automatic DPI scaling.  
 To change this behavior...
@@ -143,9 +152,7 @@ Windows Registry Editor Version 5.00
 C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /value | find "="
 ScreenHeight=1080
 ScreenWidth=1920
-```
 
-```cmd
 C:\>wmic.exe path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution /format:value | find "="
 CurrentHorizontalResolution=1920
 CurrentVerticalResolution=1080
