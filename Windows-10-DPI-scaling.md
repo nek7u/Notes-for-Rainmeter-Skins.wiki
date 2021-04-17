@@ -3,7 +3,7 @@
 ||Actual size|Scaled size|
 |:----|:--:|:--:|
 |Rainmeter Built-In Variables #SCREENAREAWIDTH#  #SCREENAREAHEIGHT#||:heavy_check_mark:|
-||||
+|Rainmeter Plugin SysInfo |||
 ||||
 ||||
 
