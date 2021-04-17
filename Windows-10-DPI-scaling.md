@@ -8,6 +8,7 @@
 |wmic path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution|:heavy_check_mark:||
 
 #### Rainmeter skin
+[SysInfo plugin](https://docs.rainmeter.net/manual/plugins/sysinfo/) - Rainmeter Docs  
 ```ini
 [msSysInfo_NumMonitors]
 Measure=Plugin
