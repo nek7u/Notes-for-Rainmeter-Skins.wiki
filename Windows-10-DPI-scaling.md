@@ -10,7 +10,7 @@
 **Skin scaled factor by Windows auto scaling = Acutual size / Scaled size**  
 
 #### Rainmeter skin
-[SysInfo plugin](https://docs.rainmeter.net/manual/plugins/sysinfo/) - Rainmeter Docs  
+[Monitor variables](https://docs.rainmeter.net/manual/variables/built-in-variables/#MonitorVariables), [SysInfo plugin](https://docs.rainmeter.net/manual/plugins/sysinfo/) - Rainmeter Docs  
 ```ini
 [msSysInfo_NumMonitors]
 Measure=Plugin
