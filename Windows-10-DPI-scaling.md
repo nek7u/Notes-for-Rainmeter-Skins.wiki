@@ -202,6 +202,9 @@ Windows Registry Editor Version 5.00
 
 > These plugins force exclude Rainmeter.exe from Windows automatic scaling. This means all skins those are designed as 96 DPI / 100% scale, does not support DPI aware, will be displayed much smaller.
 
+#### 3. Actual Monitor size / Scaled size
+
+
 
 #### Misc
 
