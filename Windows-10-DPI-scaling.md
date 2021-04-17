@@ -42,6 +42,9 @@ CurrentHorizontalResolution=1920
 CurrentVerticalResolution=1080
 ```
 
+```ps1
+PS C:\> Get-WmiObject -Class Win32_DesktopMonitor | Select-Object ScreenWidth,ScreenHeight
+```
 
 ***
 ### Rainmeter skin and Windows 10
