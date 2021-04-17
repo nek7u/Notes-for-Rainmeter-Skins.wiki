@@ -43,9 +43,28 @@ CurrentVerticalResolution=1080
 ```
 
 ```ps1
+PS C:\> Get-WmiObject -list | Select-String Display
+
+\\COMPUTER_NAME\ROOT\cimv2:CIM_Display
+\\COMPUTER_NAME\ROOT\cimv2:Win32_DisplayConfiguration
+\\COMPUTER_NAME\ROOT\cimv2:Win32_DisplayControllerConfiguration
+
+
+PS C:\> Get-WmiObject -list | Select-String Monitor
+
+\\COMPUTER_NAME\ROOT\cimv2:CIM_DesktopMonitor
+\\COMPUTER_NAME\ROOT\cimv2:Win32_DesktopMonitor
+\\COMPUTER_NAME\ROOT\cimv2:CIM_MonitorResolution
+\\COMPUTER_NAME\ROOT\cimv2:CIM_MonitorSetting
+
 PS C:\> Get-WmiObject -Class Win32_DesktopMonitor | Select-Object ScreenWidth,ScreenHeight
 ScreenHeight  ScreenWidth
 1080          1920
+
+PS C:\> Get-WmiObject -Class Win32_DisplayConfiguration | Select-Object LogPixels
+LogPixels
+---------
+       96
 ```
 
 ***
