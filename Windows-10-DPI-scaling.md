@@ -45,6 +45,9 @@ ScreenWidth=1920
 C:\>wmic.exe path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution /format:value | find "="
 CurrentHorizontalResolution=1920
 CurrentVerticalResolution=1080
+
+wmic path Win32_PnPEntity where "Service="monitor" and Status="OK""
+wmic path Win32_PnPEntity where "Service="monitor" and Status="OK"" get DeviceID /VALUE
 ```
 
 #### PowerShell
