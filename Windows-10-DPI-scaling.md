@@ -1,6 +1,6 @@
 ### How to get a display resolution?
 
-||Actual resolution|Scaled resolution|
+||Actual size|Scaled size|
 |:----|:--:|:--:|
 |Rainmeter Built-In Variables #SCREENAREAWIDTH#  #SCREENAREAHEIGHT#||:heavy_check_mark:|
 |Rainmeter Plugin SysInfo SCREEN_WIDTH SCREEN_HEIGHT||:heavy_check_mark:|
