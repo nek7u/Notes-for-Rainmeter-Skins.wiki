@@ -32,7 +32,8 @@ AccurateText=1
 [Color Tool](https://material.io/resources/color/) - Material Design  
 [contrast ratio](https://contrast-ratio.com/)  
 [8 Tips for Dark Theme Design](https://uxplanet.org/8-tips-for-dark-theme-design-8dfc2f8f7ab6)  
-<details><summary>Alpha channel table</summary>  
+
+<table><tr><td><details><summary>Alpha channel table</summary>  
 
 ```
 ```
@@ -62,6 +63,7 @@ AccurateText=1
 
 Material Design recommendation
 </details>  
+</td></tr></table>
 
 ### Fonts
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
