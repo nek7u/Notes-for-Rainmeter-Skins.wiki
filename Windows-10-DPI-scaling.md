@@ -224,7 +224,7 @@ Windows Registry Editor Version 5.00
 * [ReScale.dll](https://github.com/nicegamer7/PluginReScale-Rainmeter) by [nicegamer7](https://github.com/nicegamer7)
 
 > These plugins force exclude Rainmeter.exe from Windows automatic scaling. This means all skins those are designed as 96 DPI / 100% scale, does not support DPI aware, will be displayed much smaller.  
-> Rainmeter.exe keeps scaled #SCREENAREAWIDTH# #SCREENAREAHEIGHT#, even if windows automatic scaling is disabled to Rainmeter.exe by plugins.  
+> Rainmeter.exe keeps scaled #SCREENAREAWIDTH# #SCREENAREAHEIGHT#, even if windows automatic scaling is disabled of Rainmeter.exe by plugins.  
 
 #### 3. {Acutual resolution} divided by {Scaled resolution} - Rainmeter skin be applied
 
