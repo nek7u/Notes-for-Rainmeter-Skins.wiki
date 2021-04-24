@@ -194,7 +194,7 @@ MeasureName=MeasureScaleFactor
 
 ### How to get a Windows 10 current scale factor (single monitor)
 
-#### 1. Registry
+#### 1. Registry (failed)
 
 ```reg
 Windows Registry Editor Version 5.00
@@ -217,13 +217,14 @@ Windows Registry Editor Version 5.00
 |2|0x00000002|{Default Scale Factor}+50/100|200%|250%|
 |3|0x00000003|{Default Scale Factor}+75/100|225%|275%|
 
-> I have no idea how to get {MonitorID}
+> I have no idea how to get {MonitorID}  
 
-#### 2. Use a Plugin for Rainmeter
+#### 2. Use a Plugin for Rainmeter (failed)
 * [Scale.dll](https://github.com/Borck/Rainmeter-Simple-HiDPI-Aware) by [Borck](https://github.com/Borck)  
 * [ReScale.dll](https://github.com/nicegamer7/PluginReScale-Rainmeter) by [nicegamer7](https://github.com/nicegamer7)
 
-> These plugins force exclude Rainmeter.exe from Windows automatic scaling. This means all skins those are designed as 96 DPI / 100% scale, does not support DPI aware, will be displayed much smaller.
+> These plugins force exclude Rainmeter.exe from Windows automatic scaling. This means all skins those are designed as 96 DPI / 100% scale, does not support DPI aware, will be displayed much smaller.  
+> Rainmeter.exe keeps scaled #SCREENAREAWIDTH# #SCREENAREAHEIGHT#, even if windows automatic scaling is disabled to Rainmeter.exe by plugins.  
 
 #### 3. {Acutual resolution} divided by {Scaled resolution} - Rainmeter skin be applied
 
