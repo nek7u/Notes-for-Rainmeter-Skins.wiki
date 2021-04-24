@@ -1,3 +1,16 @@
+### DPI Awareness status definitions
+> 
+> #### DPI Unaware
+> These are apps that are always rendered assuming **100% Scaling (96 DPI)**. There is no effort made to compensate for the scale by the app itself.
+> #### System DPI Aware
+> These are apps that know the DPI of the main display at the time the **user logged in** to their computer (called the “System DPI”). These apps scale well on the main display but look blurry on a secondary display at a different DPI.
+> #### Per Monitor DPI Aware
+> These are apps that are rendering content at different DPIs and can change the DPI scaling on the fly as the applications are moved between monitors with different DPIs. If well made, these apps look good regardless of the monitor DPI.
+> #### Mixed Mode DPI Aware
+> These are apps where there may be multiple top level windows, each with its own DPI awareness, that can be shown on different displays. This is just a mix of the 3 DPI awareness listed above, each window will be impacted by GDI scaling as a single window app of the same DPI Awareness.
+> 
+> [Improving the high-DPI experience...](https://blogs.windows.com/windowsdeveloper/2017/05/19/improving-high-dpi-experience-gdi-based-desktop-apps/) - Microsoft Blogs  
+
 ### How to get a display resolution?
 
 ||Actual size|Scaled size|
