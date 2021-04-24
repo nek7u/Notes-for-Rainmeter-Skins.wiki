@@ -219,7 +219,7 @@ Windows Registry Editor Version 5.00
 
 > I have no idea how to get {MonitorID}  
 
-#### 2. Use a Plugin for Rainmeter (failed)
+#### 2. Use a Plugin for Rainmeter
 * [Scale.dll](https://github.com/Borck/Rainmeter-Simple-HiDPI-Aware) by [Borck](https://github.com/Borck)  
 * [ReScale.dll](https://github.com/nicegamer7/PluginReScale-Rainmeter) by [nicegamer7](https://github.com/nicegamer7)
 
