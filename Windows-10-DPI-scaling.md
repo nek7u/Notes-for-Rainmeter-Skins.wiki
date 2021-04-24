@@ -12,7 +12,7 @@ These are apps where there may be multiple top level windows, each with its own 
 
 * [Process Explorer](https://docs.microsoft.com/sysinternals/downloads/process-explorer) displays (Unaware/System Aware/Per-Monitor Aware) each apps - Microsoft [Sysinternals](https://docs.microsoft.com/sysinternals/)  
 View > Select Columns... > "DPI Awareness"  
-* Rainmeter.exe is a **DPI Unaware** application. DPI Unaware applications UI are automatically scaled by Windows 10 by default. This is why Rainmeter skins are blurred on High Resolution Monitors.
+* Rainmeter.exe is a **DPI Unaware** application. DPI Unaware applications UI are automatically scaled by Windows 10. This is why Rainmeter skins are blurred on High Resolution Monitors.
 
 ### How to get a display resolution?
 
