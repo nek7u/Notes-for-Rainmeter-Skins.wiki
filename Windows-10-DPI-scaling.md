@@ -11,6 +11,9 @@
 > 
 > [Improving the high-DPI experience...](https://blogs.windows.com/windowsdeveloper/2017/05/19/improving-high-dpi-experience-gdi-based-desktop-apps/) - Microsoft Blogs  
 
+* [Process Explorer](https://docs.microsoft.com/sysinternals/downloads/process-explorer) displays (Unaware/System Aware/Per-Monitor Aware) each apps - Microsoft [Sysinternals](https://docs.microsoft.com/sysinternals/)  
+View > Select Columns... > "DPI Awareness"  
+
 ### How to get a display resolution?
 
 ||Actual size|Scaled size|
