@@ -231,7 +231,8 @@ FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Substitution`** REGEX FLAGS **`g`**
 [(cc) creative commons](https://creativecommons.org/licenses/)  
 
 ### Resources
-[Material Icons](https://material.io/resources/icons/) - Google  
+<!--[Material Icons](https://material.io/resources/icons/) - Google  -->
+[Material Icons](https://fonts.google.com/icons) - Google  
 [Shields.io](https://shields.io/) (badges)  
 [Simple Icons](https://simpleicons.org/) (SVG)
 
