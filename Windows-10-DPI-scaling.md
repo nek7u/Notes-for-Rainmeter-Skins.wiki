@@ -66,6 +66,18 @@ C:\>wmic path Win32_PnPEntity where "Service="monitor" and Status="OK""
 C:\>wmic path Win32_PnPEntity where "Service="monitor" and Status="OK"" get DeviceID /VALUE
 ```
 
+##### VMware
+```cmd
+C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /value | find "="
+ScreenHeight=
+ScreenWidth=
+
+C:\>wmic.exe path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution /format:value | find "="
+CurrentHorizontalResolution=3840
+CurrentVerticalResolution=2160
+```
+
+
 #### PowerShell
 
 ```ps1
