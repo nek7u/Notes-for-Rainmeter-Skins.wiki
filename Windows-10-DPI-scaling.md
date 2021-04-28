@@ -112,7 +112,7 @@ PS C:\> Get-WmiObject -Class Win32_VideoController | Select-Object CurrentHorizo
 
 CurrentHorizontalResolution CurrentVerticalResolution
 --------------------------- -------------------------
-                       1680                      1050
+                       1920                      1080
 
 PS C:\> Get-WmiObject -Class Win32_DesktopMonitor | Select-Object ScreenWidth,ScreenHeight
 ScreenHeight  ScreenWidth
