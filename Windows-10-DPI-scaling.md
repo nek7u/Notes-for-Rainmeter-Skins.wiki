@@ -272,13 +272,13 @@ ScaleFactor_SkinApplied=1
 [msRunCommand_ScreenHeight]
 Measure=Plugin
 Plugin=RunCommand
-Parameter=wmic.exe DESKTOPMONITOR get ScreenHeight /value | find "="
+Parameter=wmic.exe path Win32_VideoController get CurrentVerticalResolution /format:value | find "="
 OutputType=ANSI
 Timeout=-1
 Disabled=1
 RegExpSubstitute=1
-;Substitute="\s[\s\S]*":"","ScreenHeight=":"","^(?(?!\d+$)[\s\S]+)":"#SCREENAREAHEIGHT#"
-Substitute="(?si).*?ScreenHeight=(\d+).*":"\1","^(?(?!\d+$)[\s\S]+)":"#SCREENAREAHEIGHT#"
+;Substitute="\s[\s\S]*":"","CurrentVerticalResolution=":"","^(?(?!\d+$)[\s\S]+)":"#SCREENAREAHEIGHT#"
+Substitute="(?si).*?CurrentVerticalResolution=(\d+).*":"\1","^(?(?!\d+$)[\s\S]+)":"#SCREENAREAHEIGHT#"
 FinishAction=[!SetVariable ScaleFactor_SkinApplied ([#CURRENTSECTION#]/#SCREENAREAHEIGHT#)][!SetOption mtString1 DynamicVariables 0][!UpdateMeter mtString1][!Redraw]
 
 [mtString1]
