@@ -95,6 +95,25 @@ PS C:\> Get-WmiObject -list | Select-String Monitor
 \\COMPUTER_NAME\ROOT\cimv2:CIM_MonitorResolution
 \\COMPUTER_NAME\ROOT\cimv2:CIM_MonitorSetting
 
+PS C:\> Get-WmiObject -list | Select-String Video
+
+\\COMPUTER_NAME\ROOT\cimv2:CIM_VideoControllerResolution
+\\COMPUTER_NAME\ROOT\cimv2:Win32_VideoConfiguration
+\\COMPUTER_NAME\ROOT\cimv2:CIM_VideoSetting
+\\COMPUTER_NAME\ROOT\cimv2:Win32_VideoSettings
+\\COMPUTER_NAME\ROOT\cimv2:CIM_VideoBIOSFeature
+\\COMPUTER_NAME\ROOT\cimv2:CIM_VideoController
+\\COMPUTER_NAME\ROOT\cimv2:CIM_PCVideoController
+\\COMPUTER_NAME\ROOT\cimv2:Win32_VideoController
+\\COMPUTER_NAME\ROOT\cimv2:CIM_VideoBIOSElement
+\\COMPUTER_NAME\ROOT\cimv2:CIM_VideoBIOSFeatureVideoBIOSElements
+
+PS C:\> Get-WmiObject -Class Win32_VideoController | Select-Object CurrentHorizontalResolution,CurrentVerticalResolution
+
+CurrentHorizontalResolution CurrentVerticalResolution
+--------------------------- -------------------------
+                       1680                      1050
+
 PS C:\> Get-WmiObject -Class Win32_DesktopMonitor | Select-Object ScreenWidth,ScreenHeight
 ScreenHeight  ScreenWidth
 1080          1920
