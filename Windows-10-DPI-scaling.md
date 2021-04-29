@@ -62,6 +62,9 @@ C:\>wmic.exe path Win32_VideoController get CurrentHorizontalResolution,CurrentV
 CurrentHorizontalResolution=1920
 CurrentVerticalResolution=1080
 
+C:\>wmic.exe path Win32_DisplayConfiguration get LogPixels /value | find "="
+LogPixels=96
+
 C:\>wmic path Win32_PnPEntity where "Service="monitor" and Status="OK""
 C:\>wmic path Win32_PnPEntity where "Service="monitor" and Status="OK"" get DeviceID /VALUE
 ```
