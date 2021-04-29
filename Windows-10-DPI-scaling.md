@@ -58,6 +58,10 @@ C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /format:value | find "=
 ScreenHeight=1080
 ScreenWidth=1920
 
+C:\>wmic.exe wmic.exe path Win32_DesktopMonitor get ScreenWidth,ScreenHeight /format:value | find "="
+ScreenHeight=1080
+ScreenWidth=1920
+
 C:\>wmic.exe path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution /format:value | find "="
 CurrentHorizontalResolution=1920
 CurrentVerticalResolution=1080
