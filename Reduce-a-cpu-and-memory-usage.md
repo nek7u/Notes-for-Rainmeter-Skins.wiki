@@ -25,7 +25,7 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 |1000|2|cpu usage, gpu usage|
 |1000|5|memory usage, network stats|
 |1000|10|disk usage|
-|60000|1|weather, rss feed (`UpdateRate=10` to WebParser measure)|
+|60000|10|weather, rss feed (`UpdateRate=10` to WebParser measure)|
 
 > [Update](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Update) - Rainmeter Docs  
 > **[How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774)** - Rainmeter Forum, [void Skin::Update(bool refresh)](https://github.com/rainmeter/rainmeter/blob/master/Library/Skin.cpp#L3124) - Github Rainmeter Skin.cpp  
