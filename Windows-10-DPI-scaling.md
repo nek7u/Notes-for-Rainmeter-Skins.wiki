@@ -71,7 +71,7 @@ C:\>wmic path Win32_PnPEntity where "Service="monitor" and Status="OK"" get Devi
 
 ##### VMware
 ```cmd
-C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /value | find "="
+C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /format:value | find "="
 ScreenHeight=
 ScreenWidth=
 
