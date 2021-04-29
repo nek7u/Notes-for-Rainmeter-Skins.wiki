@@ -54,7 +54,7 @@ SysInfoType=SCREEN_HEIGHT
 #### Command prompt (cmd.exe)
 
 ```cmd
-C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /value | find "="
+C:\>wmic.exe desktopmonitor get ScreenWidth,ScreenHeight /format:value | find "="
 ScreenHeight=1080
 ScreenWidth=1920
 
@@ -62,11 +62,11 @@ C:\>wmic.exe path Win32_VideoController get CurrentHorizontalResolution,CurrentV
 CurrentHorizontalResolution=1920
 CurrentVerticalResolution=1080
 
-C:\>wmic.exe path Win32_DisplayConfiguration get LogPixels /value | find "="
+C:\>wmic.exe path Win32_DisplayConfiguration get LogPixels /format:value | find "="
 LogPixels=96
 
 C:\>wmic path Win32_PnPEntity where "Service="monitor" and Status="OK""
-C:\>wmic path Win32_PnPEntity where "Service="monitor" and Status="OK"" get DeviceID /VALUE
+C:\>wmic path Win32_PnPEntity where "Service="monitor" and Status="OK"" get DeviceID /format:value
 ```
 
 ##### VMware
