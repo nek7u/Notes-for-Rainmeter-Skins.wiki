@@ -22,6 +22,7 @@ View > Select Columns... > "DPI Awareness"
 |Rainmeter Plugin SysInfo SCREEN_WIDTH SCREEN_HEIGHT||:heavy_check_mark:|
 |wmic desktopmonitor get ScreenWidth,ScreenHeight|:heavy_check_mark:||
 |wmic path Win32_VideoController get CurrentHorizontalResolution,CurrentVerticalResolution|:heavy_check_mark:||
+> [WMI Explorer](https://github.com/vinaypamnani/wmie2)  
 
 **{Skin scaled factor} by Windows automatic scaling = {Acutual resolution} divided by {Scaled resolution}**  
 
