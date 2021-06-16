@@ -75,7 +75,7 @@ Material Design recommendation
 |[Cascadia Code](https://github.com/microsoft/cascadia-code)|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|
 |[Cascadia Mono](https://github.com/microsoft/cascadia-code)|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|
 |[Segoe Fluent Icons](https://github.com/microsoft/fluentui-system-icons)|1.00||Symbols|
-|[Segoe UI Variable](https://github.com/microsoft/cascadia-code)|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|
+|Segoe UI Variable|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|
 
 [List of monospaced typefaces](https://en.wikipedia.org/wiki/List_of_monospaced_typefaces) Wikipedia  
 
