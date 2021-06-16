@@ -69,7 +69,17 @@ Material Design recommendation
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 [Windows 10 font list](https://docs.microsoft.com/en-us/typography/fonts/windows_10_font_list) - Microsoft Docs  
 [Windows 10 system font by language](https://docs.microsoft.com/en-us/windows/uwp/design/globalizing/loc-international-fonts) - Microsoft Docs  
+<details><summary>Windows 11</summary>
+
+|Font Family|Version|Thin|Extra Light|Light|Regular|Medium|Semi Bold|Bold|Extra Bold|Black|Extra Black|
+|:-|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|[Cascadia Code](https://github.com/microsoft/cascadia-code)|2102.025||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:||||
+</details>
+|[Cascadia Mono](https://github.com/microsoft/cascadia-code)|2102.025||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:||||
+
+
 [List of monospaced typefaces](https://en.wikipedia.org/wiki/List_of_monospaced_typefaces) Wikipedia  
+
 <details><summary>Typography</summary>
 
 ```
