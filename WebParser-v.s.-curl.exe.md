@@ -16,7 +16,7 @@
 
 [^1]: curl.exe need to be allowed to access network by Windows Defender Firewall.  
 [^2]: curl.exe --compressed option  
-gzip not avairable | curl 7.55.1 (Windows) libcurl/7.55.1 | Windows 10 1909  
+gzip not avairable | curl 7.55.1 (Windows) libcurl/7.55.1 | Windows 10 1909, Windows 11 Pro Dev  
 gzip avairable | curl 7.70.0 (x86_64-pc-win32) libcurl/7.70.0  
 
 > [WebParser Measure](https://docs.rainmeter.net/manual/measures/webparser/), [RunCommand plugin](https://docs.rainmeter.net/manual/plugins/runcommand/) - Rainmeter Docs  
