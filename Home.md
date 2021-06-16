@@ -69,14 +69,13 @@ Material Design recommendation
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 [Windows 10 font list](https://docs.microsoft.com/en-us/typography/fonts/windows_10_font_list) - Microsoft Docs  
 [Windows 10 system font by language](https://docs.microsoft.com/en-us/windows/uwp/design/globalizing/loc-international-fonts) - Microsoft Docs  
-<details><summary>Windows 11</summary>
-
-|Font Family|Version|Thin|Extra Light|Light|Regular|Medium|Semi Bold|Bold|Extra Bold|Black|Extra Black|
-|:-|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|[Cascadia Code](https://github.com/microsoft/cascadia-code)|2102.025||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:||||
-</details>
-|[Cascadia Mono](https://github.com/microsoft/cascadia-code)|2102.025||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:||||
-
+#### Windows 11 Pro (Version Dev, Build 21996.1)
+|Font Family|Version|Weight|Designed Languages|
+|:-|:-|:-|:-|
+|[Cascadia Code](https://github.com/microsoft/cascadia-code)|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|
+|[Cascadia Mono](https://github.com/microsoft/cascadia-code)|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|
+|[Segoe Fluent Icons](https://github.com/microsoft/fluentui-system-icons)|1.00||Symbols|
+|[Segoe UI Variable](https://github.com/microsoft/cascadia-code)|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|
 
 [List of monospaced typefaces](https://en.wikipedia.org/wiki/List_of_monospaced_typefaces) Wikipedia  
 
