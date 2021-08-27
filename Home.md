@@ -1,4 +1,4 @@
-[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/Rainmeter/Rainmeter?color=%23028D68&include_prereleases&label=Rainmeter%20beta&logo=Rainmeter)](https://www.rainmeter.net/) 
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/Rainmeter/Rainmeter?color=%23028D68&include_prereleases&label=Rainmeter&logo=Rainmeter)](https://www.rainmeter.net/) 
 <!--[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/Rainmeter/Rainmeter?color=123A6F&label=Rainmeter&logo=Rainmeter)](https://www.rainmeter.net/)  -->
 ---
 ```ini
