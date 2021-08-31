@@ -117,6 +117,7 @@ InlineSetting=Typography | code | index
 [Units of Measurement by LCID](https://source.chromium.org/chromium/chromium/src/+/master:third_party/icu/source/data/unit/en.txt)  
 [Date format by country](https://en.wikipedia.org/wiki/Date_format_by_country) - Wikipedia  
 [Terminology Serarch](https://www.microsoft.com/en-us/language/Search) - Microsoft  
+[DeepL](https://www.deepl.com/) - translator  
 [Abbreviations.com](https://www.abbreviations.com/)  
 
 ### Network protocol & tools
