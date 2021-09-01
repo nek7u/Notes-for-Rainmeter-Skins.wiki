@@ -74,12 +74,12 @@ Material Design recommendation
 
 <details><summary>Windows 11 Pro Version 21H2 (OS Build 22000.160)</summary>
 
-|Font Family|Version|Weight|Designed Languages|
-|:-|:-|:-|:-|
-|[Cascadia Code](https://github.com/microsoft/cascadia-code)|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|
-|[Cascadia Mono](https://github.com/microsoft/cascadia-code)|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|
-|Segoe Fluent Icons|1.00|[Icon List](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/Fonts/SegoeFluentIcons_1.00.png) - 1000 x 6400, png, 514 KB, [Segoe-Fluent-Icons.zip](https://aka.ms/SegoeFluentIcons)<!-- (https://github.com/microsoft/fluentui-system-icons) -->|Symbols|
-|Segoe UI Variable|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|
+|Font Family|Version|Weight|Designed Languages|Link|
+|:-|:-|:-|:-|:-:|
+|Cascadia Code|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|[Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [GitHub](https://github.com/microsoft/cascadia-code#readme)|
+|Cascadia Mono|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|[Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [GitHub](https://github.com/microsoft/cascadia-code#readme)|
+|Segoe Fluent Icons|1.00||Symbols|[Document](https://docs.microsoft.com/windows/apps/design/style/segoe-fluent-icons-font), [Download](https://aka.ms/SegoeFluentIcons), [Icon Preview](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/Fonts/SegoeFluentIcons_1.00.png)|
+|Segoe UI Variable|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|[Document](https://docs.microsoft.com/windows/apps/design/signature-experiences/typography), [Download](https://aka.ms/SegoeUIVariable)|
 </details>
 
 <!--
@@ -270,4 +270,5 @@ FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Substitution`** REGEX FLAGS **`g`**
 
 #### Plugins
 [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by NighthawkSLO  
+
 
