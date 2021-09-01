@@ -78,7 +78,7 @@ Material Design recommendation
 |:-|:-|:-|:-|
 |[Cascadia Code](https://github.com/microsoft/cascadia-code)|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|
 |[Cascadia Mono](https://github.com/microsoft/cascadia-code)|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|
-|[Segoe Fluent Icons](https://github.com/microsoft/fluentui-system-icons)|1.00|[Icon List](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/Fonts/SegoeFluentIcons_1.00.png) - 1000 x 6400, png, 514 KB|Symbols|
+|Segoe Fluent Icons|1.00|[Icon List](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/Fonts/SegoeFluentIcons_1.00.png) - 1000 x 6400, png, 514 KB, [Segoe-Fluent-Icons.zip](https://aka.ms/SegoeFluentIcons)<!-- (https://github.com/microsoft/fluentui-system-icons) -->|Symbols|
 |Segoe UI Variable|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|
 </details>
 
