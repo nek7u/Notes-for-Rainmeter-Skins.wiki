@@ -94,7 +94,8 @@ Material Design recommendation
 </details>
 -->
 
-[List of monospaced typefaces](https://en.wikipedia.org/wiki/List_of_monospaced_typefaces) Wikipedia  
+[List of monospaced typefaces](https://en.wikipedia.org/wiki/List_of_monospaced_typefaces) - Wikipedia  
+[Displays all glyphs in the font on the web](https://torinak.com/font/lsfont.html) - List glyphs in font 
 
 <details><summary>Typography</summary>
 
