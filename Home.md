@@ -65,7 +65,8 @@ Material Design recommendation
 |Segoe Fluent Icons|1.00||Symbols|[Document](https://docs.microsoft.com/windows/apps/design/style/segoe-fluent-icons-font), [Download](https://aka.ms/SegoeFluentIcons), [Icon Preview](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/Fonts/SegoeFluentIcons_1.00.png)|
 |Segoe UI Variable|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|[Document](https://docs.microsoft.com/windows/apps/design/signature-experiences/typography), [Download](https://aka.ms/SegoeUIVariable)|
 
-**Cascadia Code, Cascadia Mono** fonts are included in the Windows Terminal.
+**Cascadia Code, Cascadia Mono** fonts are bundled with Windows Terminal.
+
 ```reg
 Windows Registry Editor Version 5.00
 
