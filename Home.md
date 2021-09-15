@@ -58,9 +58,6 @@ Material Design recommendation
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 [Windows 10 font list](https://docs.microsoft.com/en-us/typography/fonts/windows_10_font_list) - Microsoft Docs  
 [Windows 10 system font by language](https://docs.microsoft.com/en-us/windows/uwp/design/globalizing/loc-international-fonts) - Microsoft Docs  
-#### Windows 11
-
-
 <details><summary>Windows 11 Pro Version 21H2 (OS Build 22000.160)</summary>
 
 |Font Family|Version|Weight|Designed Languages|Link|
@@ -87,9 +84,6 @@ Material Design recommendation
 [Displays all glyphs in the font on the web](https://torinak.com/font/lsfont.html) - List glyphs in font 
 
 <details><summary>Typography</summary>
-
-```
-```
     
 [Font Typography Features](https://docs.rainmeter.net/tips/font-features/) - Rainmeter Docs  
 ```ini
@@ -116,27 +110,28 @@ InlineSetting=Typography | code | index
 [Latest user agents](https://www.whatismybrowser.com/guides/the-latest-user-agent/) - WhatIsMyBrowser.com  
 
 <details><summary>Default HTTP Request headers and User-Agent by application.</summary>
+　  
 
-#### WebParser measure | Rainmeter 4.4.0.3410 beta
+**WebParser measure** | Rainmeter 4.4.0.3410 beta
 ```  
 GET / HTTP/1.1
 Host: github.com
 User-Agent: Rainmeter WebParser plugin
 ```  
-#### FeedReader.dll plugin | FeedReader 2.3.0.0
+**FeedReader.dll plugin** | FeedReader 2.3.0.0
 ```  
 GET / HTTP/1.1
 Host: github.com
 Connection: Keep-Alive
 ```  
-#### curl.exe | curl 7.55.1 (Windows) libcurl/7.55.1 WinSSL | Windows 10 1909  
+**curl.exe** | curl 7.55.1 (Windows) libcurl/7.55.1 WinSSL | Windows 10 1909  
 ```  
 GET / HTTP/1.1
 Host: github.com
 User-Agent: curl/7.55.1
 Accept: */*
 ```  
-#### powershell.exe | 5.1.18362.1171 (Invoke-WebRequest / Invoke-RestMethod) | Windows 10 1909  
+**powershell.exe** | 5.1.18362.1171 (Invoke-WebRequest / Invoke-RestMethod) | Windows 10 1909  
 ```
 GET / HTTP/1.1
 Host: github.com
@@ -150,8 +145,8 @@ Connection: Keep-Alive
 
 <details><summary>curl.exe command line options</summary>
 
+　
 ```
-
 Usage: curl [options...] <url>
      --compressed    Request compressed response | not supported ver.7.55.1
  -b, --cookie <data> Send cookies from string/file
@@ -170,7 +165,6 @@ Usage: curl [options...] <url>
  -A, --user-agent <name> Send User-Agent <name> to server
  -w, --write-out <format> Use output FORMAT after completion
  -v, --verbose       Make the operation more talkative
-
 ```
 
 ```
@@ -202,7 +196,8 @@ Usage: curl [options...] <url>
 
 <details><summary>Regex101 settings for Rainmeter suitable</summary>
 
-#### 1. WebParser measure `RegExp=`
+　
+**1. WebParser measure** `RegExp=`
 ```ini
 [MeasureWebParser]
 Measure=Webparser
@@ -213,7 +208,7 @@ RegExp=^[\s\S]*$
 ![](https://github.com/nek7u/Notes-for-Rainmeter-Skins/blob/main/m/regex101.WebParser.RegExp.png)  
 FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Match`** REGEX FLAGS **`none`**  
 
-#### 2. Measures `Substitute=`
+**2. Measures** `Substitute=`
 ```ini
 [MeasureString]
 Measure=String
@@ -249,16 +244,16 @@ FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Substitution`** REGEX FLAGS **`g`**
 
 ### Resources
 <!--[Material Icons](https://material.io/resources/icons/) - Google  -->
-[Material Icons](https://fonts.google.com/icons), [Resources](https://material.io/resources) - Google  
-[Shields.io](https://shields.io/) (badges)  
-[Simple Icons](https://simpleicons.org/) (SVG)
+* [Material Icons](https://fonts.google.com/icons), [Resources](https://material.io/resources) - Google  
+* [Shields.io](https://shields.io/) (badges)  
+* [Simple Icons](https://simpleicons.org/) (SVG)
 
-### Rainmeter
-#### General
-[Rainmeter Logo and Icons](https://forum.rainmeter.net/viewtopic.php?t=28819) - Rainmeter Forum  
-[VectorConverter](https://forum.rainmeter.net/viewtopic.php?t=25334) (svg to shape meter) - Rainmeter Forum  
+**Rainmeter**  
+**General**  
+* [Rainmeter Logo and Icons](https://forum.rainmeter.net/viewtopic.php?t=28819) - Rainmeter Forum  
+* [VectorConverter](https://forum.rainmeter.net/viewtopic.php?t=25334) (svg to shape meter) - Rainmeter Forum  
 
-#### Plugins
-[Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by NighthawkSLO  
+**Plugins**  
+* [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by NighthawkSLO  
 
 
