@@ -64,7 +64,6 @@ Material Design recommendation
 |Cascadia Mono|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|[Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [GitHub](https://github.com/microsoft/cascadia-code#readme)|
 |Segoe Fluent Icons|1.00||Symbols|[Document](https://docs.microsoft.com/windows/apps/design/style/segoe-fluent-icons-font), [Download](https://aka.ms/SegoeFluentIcons), [Icon Preview](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/Fonts/SegoeFluentIcons_1.00.png)|
 |Segoe UI Variable|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|[Document](https://docs.microsoft.com/windows/apps/design/signature-experiences/typography), [Download](https://aka.ms/SegoeUIVariable)|
-</details>
 
 **Cascadia Code, Cascadia Mono** fonts are included in the Windows Terminal.
 ```reg
@@ -74,6 +73,7 @@ Windows Registry Editor Version 5.00
 "Cascadia.ttf"="C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe\\Cascadia.ttf"
 "CascadiaMono.ttf"="C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe\\CascadiaMono.ttf"
 ```
+</details>
 
 [List of monospaced typefaces](https://en.wikipedia.org/wiki/List_of_monospaced_typefaces) - Wikipedia  
 [Displays all glyphs in the font on the web](https://torinak.com/font/lsfont.html) - List glyphs in font 
