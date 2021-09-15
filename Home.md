@@ -8,8 +8,6 @@ Update=1000
 DefaultUpdateDivider=-1
 AccurateText=1
 ```
-## References
-
 ### [Rainmeter]
 [Rainmeter Documentation](https://docs.rainmeter.net/)  
 [How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774) - Rainmeter Forum  
