@@ -66,17 +66,14 @@ Material Design recommendation
 |Segoe UI Variable|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|[Document](https://docs.microsoft.com/windows/apps/design/signature-experiences/typography), [Download](https://aka.ms/SegoeUIVariable)|
 </details>
 
-<!--
-<details><summary>Windows 11 Pro (Version Dev, Build 21996.1)</summary>
+**Cascadia Code, Cascadia Mono** fonts are included in the Windows Terminal.
+```reg
+Windows Registry Editor Version 5.00
 
-|Font Family|Version|Weight|Designed Languages|
-|:-|:-|:-|:-|
-|[Cascadia Code](https://github.com/microsoft/cascadia-code)|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|
-|[Cascadia Mono](https://github.com/microsoft/cascadia-code)|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|
-|[Segoe Fluent Icons](https://github.com/microsoft/fluentui-system-icons)|1.00||Symbols|
-|Segoe UI Variable|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|
-</details>
--->
+[HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\Fonts\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe]
+"Cascadia.ttf"="C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe\\Cascadia.ttf"
+"CascadiaMono.ttf"="C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe\\CascadiaMono.ttf"
+```
 
 [List of monospaced typefaces](https://en.wikipedia.org/wiki/List_of_monospaced_typefaces) - Wikipedia  
 [Displays all glyphs in the font on the web](https://torinak.com/font/lsfont.html) - List glyphs in font 
