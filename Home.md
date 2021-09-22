@@ -236,7 +236,8 @@ FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Substitution`** REGEX FLAGS **`g`**
 [Unicode Character reference](https://en.wikibooks.org/wiki/Unicode/Character_reference) - Wikibooks  
 [Rainmeter and DPI in Windows 10](https://forum.rainmeter.net/viewtopic.php?t=22272) - Rainmeter Forum  
 [DPI-related APIs and registry settings - Windows 8.1](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/dpi-related-apis-and-registry-settings) - Microsoft Docs  
-[(cc) Creative Commons](https://creativecommons.org/licenses/), [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), [LegalCode](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode), [LegalCode.txt](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt)
+[(cc) Creative Commons](https://creativecommons.org/licenses/), [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), [LegalCode](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode), [LegalCode.txt](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt)  
+[Public APIs](https://github.com/public-apis/public-apis) - A collective list of free APIs  
 
 ### Resources
 <!--[Material Icons](https://material.io/resources/icons/) - Google  -->
