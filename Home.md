@@ -228,6 +228,7 @@ FLAVOR **`PCRE(PHP <7.3)`** FUNCTION **`Substitution`** REGEX FLAGS **`g`**
 [Online Lua](https://www.tutorialspoint.com/execute_lua_online.php)  
 [Lua Scripting](https://docs.rainmeter.net/manual/lua-scripting/) - Rainmeter Docs  
 [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
+[LuaDirectory](http://lua-users.org/wiki/LuaDirectory)  
 [Date and Time Format](https://www.lua.org/pil/22.1.html)  
 [Pattern Match Functions](https://fhug.org.uk/kb/kb-article/understanding-lua-patterns/#ftoc-heading-2)  
 [lua](https://stackoverflow.com/questions/tagged/lua) [lua-table](https://stackoverflow.com/questions/tagged/lua-table) [lua-patterns](https://stackoverflow.com/questions/tagged/lua-patterns) - Stack Overflow Tags  
