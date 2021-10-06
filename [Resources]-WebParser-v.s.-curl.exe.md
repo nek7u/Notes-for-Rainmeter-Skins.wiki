@@ -22,5 +22,5 @@ gzip avairable | curl 7.70.0 (x86_64-pc-win32) libcurl/7.70.0
 > [WebParser Measure](https://docs.rainmeter.net/manual/measures/webparser/), [RunCommand plugin](https://docs.rainmeter.net/manual/plugins/runcommand/) - Rainmeter Docs  
 > [curl.exe for windows](https://curl.haxx.se/windows/)  
 
-2020-05-28 Windows 10 1909
-
+2020-05-28 Windows 10 1909  
+2021-10-04 Windows 11 20H2 11.0.22000.194  
