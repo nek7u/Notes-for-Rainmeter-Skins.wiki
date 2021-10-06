@@ -56,17 +56,26 @@ Material Design recommendation
 [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 [Windows 10 font list](https://docs.microsoft.com/en-us/typography/fonts/windows_10_font_list) - Microsoft Docs  
 [Windows 10 system font by language](https://docs.microsoft.com/en-us/windows/uwp/design/globalizing/loc-international-fonts) - Microsoft Docs  
-<details><summary>Windows 11 Pro Version 21H2 (OS Build 22000.194)</summary>
+<details><summary>Windows 11 Pro Version 21H2 (OS Build 22000.194) - release date: 2021-10-04</summary>
 
 |Font Family|Version|Weight|Designed Languages|Link|
 |:-|:-|:-|:-|:-:|
-|Cascadia Code|2108.026|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|[Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [GitHub](https://github.com/microsoft/cascadia-code#readme)|
-|Cascadia Mono|2108.026|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|[Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [GitHub](https://github.com/microsoft/cascadia-code#readme)|
+|Cascadia Code|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|[Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [GitHub](https://github.com/microsoft/cascadia-code#readme)|
+|Cascadia Mono|2102.025|ExtraLight, Light, SemiLight, Regular, SemiBold, Bold|Latin|[Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [GitHub](https://github.com/microsoft/cascadia-code#readme)|
 |Segoe Fluent Icons|1.00||Symbols|[Document](https://docs.microsoft.com/windows/apps/design/style/segoe-fluent-icons-font), [Download](https://aka.ms/SegoeFluentIcons), [Icon Preview](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/Fonts/SegoeFluentIcons_1.00.png)|
 |Segoe UI Variable|2.00|Small Light, Small Semilight, Small, Small Semibold, Small Bold, Text Light, Text Semilight, Text, Text Semibold, Text Bold, Display Light, Display Semilight, Display, Display Semibold, Display Bold|Latin, Cyrillic, Greek|[Document](https://docs.microsoft.com/windows/apps/design/signature-experiences/typography), [Download](https://aka.ms/SegoeUIVariable)|
 
 **Cascadia Code, Cascadia Mono** fonts are bundled with Windows Terminal.
 
+```reg
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\Fonts\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe]
+"Cascadia.ttf"="C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe\\Cascadia.ttf"
+"CascadiaMono.ttf"="C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe\\CascadiaMono.ttf"
+```
+
+<!-- 11.0.2000194 beta release
 ```reg
 Windows Registry Editor Version 5.00
 
@@ -76,6 +85,7 @@ Windows Registry Editor Version 5.00
 "CascadiaMono.ttf"="C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.10.2383.0_x64__8wekyb3d8bbwe\\CascadiaMono.ttf"
 "CascadiaMonoItalic.ttf"="C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.10.2383.0_x64__8wekyb3d8bbwe\\CascadiaMonoItalic.ttf"
 ```
+-->
 </details>
 
 [List of monospaced typefaces](https://en.wikipedia.org/wiki/List_of_monospaced_typefaces) - Wikipedia  
