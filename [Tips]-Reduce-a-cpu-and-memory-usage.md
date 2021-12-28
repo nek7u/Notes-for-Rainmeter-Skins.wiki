@@ -2,6 +2,7 @@
 
 * [Defines a skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#defines-a-skin-update-interval)  
 * [Defines a `DefaultUpdateDivider=-1`](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#defines-a-defaultupdatedivider-1)  
+* [Avoid using `DynamicVariables=1` on Image Meters](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/%5BTips%5D-Reduce-a-cpu-and-memory-usage/_edit#avoid-using-dynamicvariables1-on-image-meters)
 * [Use a `DynamicVariables=1` only when necessary](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#use-a-dynamicvariables1-only-when-necessary)  
 * [Disable the Script measure if possible](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#disable-the-script-measure-if-possible)  
 * Remove the unnecessary `measures` and `meters`  
@@ -115,6 +116,24 @@ SolidColor=00000001
 ```
 
 > [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider), [OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction), [Time measure Format Codes](https://docs.rainmeter.net/manual/measures/time/#FormatCodes) - Rainmeter Docs  
+
+***
+### Avoid using `DynamicVariables=1` on Image Meters
+```ini
+[Rainmeter]
+Update=1000
+;DefaultUpdateDivider=-1
+AccurateText=1
+
+[MeterImage]
+Meter=Image
+MeterStyle=stImage
+W=48
+ImageName=off.png
+DynamicVariables=1
+```
+This code cause Rainmeter.exe to access same image file every 1 second. It is wasting computer resources.  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/ImageMeterDynamicVariables.png)  
 
 ***
 ### Use a `DynamicVariables=1` only when necessary
