@@ -3,7 +3,7 @@
 * [Defines a skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/%5BTips%5D-Reduce-a-cpu-and-memory-usage#defines-a-skin-update-interval)  
 * [Defines a `DefaultUpdateDivider=-1`](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/%5BTips%5D-Reduce-a-cpu-and-memory-usage#defines-a-defaultupdatedivider-1)  
 * [Avoid using `DynamicVariables=1` on Image Meters](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/%5BTips%5D-Reduce-a-cpu-and-memory-usage#avoid-using-dynamicvariables1-on-image-meters)
-* [Use a `DynamicVariables=1` only when necessary](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#use-a-dynamicvariables1-only-when-necessary)  
+* [Use a `DynamicVariables=1` only when necessary](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/%5BTips%5D-Reduce-a-cpu-and-memory-usage#use-a-dynamicvariables1-only-when-necessary)  
 * [Disable the Script measure if possible](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/Reduce-a-cpu-and-memory-usage#disable-the-script-measure-if-possible)  
 * Remove the unnecessary `measures` and `meters`  
 * Don't load a lot of high resolution images.  
