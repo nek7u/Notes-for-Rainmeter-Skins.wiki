@@ -133,7 +133,7 @@ W=48
 ImageName=off.png
 DynamicVariables=1
 ```
-This code cause Rainmeter.exe to access same image file every 1 second. It is wasting computer resources.  
+This code cause Rainmeter.exe to access the same image file every 1 second. It is wasting computer resources.  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/ImageMeterDynamicVariables.png)  
 
 ***
