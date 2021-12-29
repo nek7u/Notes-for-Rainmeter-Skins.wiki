@@ -18,7 +18,7 @@ Update=1000
 ```
 Default value `1000` (milliseconds, 1000ms = 1sec)  
 
-|Update (ms)　　|UpadateDivider (core measure)|Skin Type|
+|Update (ms)　　|UpadateDivider<br />(core measure)|Skin Type|
 |:---:|:-:|------|
 |-1|-|lanuncher, static panel, static wallpaper, image viewer, search box, volume controller|
 |16~100|1|audio visualizer, accurate clock with (milli)seconds|
