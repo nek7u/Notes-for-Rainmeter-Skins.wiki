@@ -1,3 +1,5 @@
+### Something about Rainmeter skins for creators, who knows how to write a basic skin codes.
+
 ## How to reduce a cpu and memory usage of Rainmeter skins. - Staying calm -
 
 * [Defines a skin update interval](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki/%5BTips%5D-Reduce-a-cpu-and-memory-usage#defines-a-skin-update-interval)  
