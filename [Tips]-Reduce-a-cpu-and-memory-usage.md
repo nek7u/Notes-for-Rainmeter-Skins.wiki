@@ -135,6 +135,7 @@ DynamicVariables=1
 ```
 This code cause Rainmeter.exe to access the same image file every 1 second. It is wasting computer resources.  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/ImageMeterDynamicVariables.png)  
+> [Process Monitor](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon) by Sysinternals(Microsoft)  
 
 ***
 ### Use a `DynamicVariables=1` only when necessary
