@@ -144,9 +144,7 @@ This code cause Rainmeter.exe to access the same image file every 1 second. It i
 
 <details><summary>1. Using a !SetOption bang</summary>
 
-```
-```
-
+　  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.0.png)
 Skin: Changing the font size by scrolling the mouse wheel button.  
 
@@ -209,9 +207,7 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Set
 
 <details><summary>2. Defines a MeasureName option to the meter</summary>
 
-```
-```
-
+　  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.MeasureName.1.png)
 Skin: Displays a counter value of the skin.  
 
@@ -275,9 +271,7 @@ SolidColor=00000001
 
 <details><summary>3. Force dynamically resolve the variables at the next measure or meter update.</summary>
 
-```
-```
-
+　  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.1time.png)
 Skin: Lock/Unlock the skin (Draggable or not) by context menu.  
 
