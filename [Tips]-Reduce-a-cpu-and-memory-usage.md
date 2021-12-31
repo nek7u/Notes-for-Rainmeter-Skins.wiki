@@ -128,8 +128,6 @@ AccurateText=1
 
 [MeterImage]
 Meter=Image
-MeterStyle=stImage
-W=48
 ImageName=off.png
 DynamicVariables=1
 ```
