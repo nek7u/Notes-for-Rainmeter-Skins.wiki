@@ -119,7 +119,7 @@ SolidColor=00000001
 > [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider), [OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction), [Time measure Format Codes](https://docs.rainmeter.net/manual/measures/time/#FormatCodes) - Rainmeter Docs  
 
 ***
-### Avoid using `DynamicVariables=1` or `MeasureName=` on Image Meters
+### Avoid using `DynamicVariables=1` and `MeasureName` option on Image Meters
 ```ini
 [Rainmeter]
 Update=1000
