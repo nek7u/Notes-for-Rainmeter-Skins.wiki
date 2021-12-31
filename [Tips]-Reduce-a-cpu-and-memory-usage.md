@@ -202,7 +202,7 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Set
 
 > A measure has `Initialize()` `Reload()` `Update()` `Finalize()` in the source code. `DynamicVariables=1` causes both `Reload()` and `Update()` to be run on each update, instead of just Update().  
 > What !SetOption does is in effect set DynamicVariables=1 on the measure or meter for the next update, then it is turned back off again. [Rainmeter - Forum](https://forum.rainmeter.net/viewtopic.php?t=31266&hilit=DynamicVariables#p158648)  
-> Tips: Force a measure or meter to resolve and re-read the option values at the next update, `[!SetOption SomeSection DynamicVariables "0"]` [Rainmeter - Forum](https://forum.rainmeter.net/viewtopic.php?t=31266&start=10&hilit=!SetOption#p158668)  
+> Tips: Force a measure or meter to resolve and re-read the option values at the next update, `[!SetOption SomeSection DynamicVariables 0]` [Rainmeter - Forum](https://forum.rainmeter.net/viewtopic.php?t=31266&start=10&hilit=!SetOption#p158668)  
 
 </details>
 
