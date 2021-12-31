@@ -377,8 +377,8 @@ Disabled=1
 ;UpdateDivider=-1
 ```
 
-Q. In what cases can it be disabled or paused?  
-A. If there is not a `function Update()` in the Script.lua, it can be disabled the Script measures.  
+**Q. In what cases can it be disabled or paused?**  
+**A.** If there is not a `function Update()` in the Script.lua, it can be disabled the Script measures.  
 `function Initialize()` will be executed once when the skin is loaded or refreshed,  
 and other functions are executabled when called, even if the Script measure is disabled.
 
