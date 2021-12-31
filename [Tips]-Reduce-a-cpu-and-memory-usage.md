@@ -135,6 +135,25 @@ This code cause Rainmeter.exe to access the same image file every 1 second. It i
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/ImageMeterDynamicVariables.png)  
 > [Process Monitor](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon) by Sysinternals(Microsoft)  
 
+The result is the same as in the code above.  
+```ini
+[Rainmeter]
+Update=1000
+;DefaultUpdateDivider=-1
+AccurateText=1
+
+[MeasureString]
+Measure=String
+String=off.png
+
+[MeterImage]
+Meter=Image
+MeasureName=MeasureString
+;ImageName=off.png
+;DynamicVariables=1
+```  
+> If you are "binding" a measure to a meter with the MeasureName option, you don't need either [] or DynamicVariables. `Rainmeter Docs`  
+
 ***
 ### Use a `DynamicVariables=1` only when necessary
 
