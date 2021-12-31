@@ -135,7 +135,7 @@ This code cause Rainmeter.exe to access the same image file every 1 second. It i
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/ImageMeterDynamicVariables.png)  
 > [Process Monitor](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon) by Sysinternals(Microsoft)  
 
-The result is the same as in the code above.  
+The result is the same as the code above.  
 ```ini
 [Rainmeter]
 Update=1000
