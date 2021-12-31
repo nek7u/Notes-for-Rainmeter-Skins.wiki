@@ -388,9 +388,11 @@ and other functions are executabled when called, even if the Script measure is d
 function Initialize()
   SKIN:Bang('!Log', 'Hello World', 'Debug')
 end
+-- `SKIN INITIALIZE`. Initialize() will be executed after Variables are defined while the skin are loading.
 
 -- function Update()
 -- end
+-- `SCRIPT MEASURE UPDATE`. Update() will be executed while the script measure is updating.
 ```
 
 Setting a measure `UpdateDivider=-1`, it will be updated once when the skin is loaded or refreshed.  
