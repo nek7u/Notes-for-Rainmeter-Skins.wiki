@@ -223,7 +223,7 @@ MouseScrollUpAction=[!SetVariable FONT_SIZE "(Clamp(#FONT_SIZE#+1,10,48))"][!Set
 
 </details>
 
-
+<!--
 <details><summary>2. Defines a MeasureName option to the meter</summary>
 
 　  
@@ -287,8 +287,9 @@ SolidColor=00000001
 
 > [MeasureName](https://docs.rainmeter.net/manual/meters/general-options/#MeasureName) - Rainmeter Docs 
 </details>
+-->
 
-<details><summary>3. Force dynamically resolve the variables at the next measure or meter update.</summary>
+<details><summary>2. Force dynamically resolve the variables at the next measure or meter update.</summary>
 
 　  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/DynamicVariables.1time.png)
