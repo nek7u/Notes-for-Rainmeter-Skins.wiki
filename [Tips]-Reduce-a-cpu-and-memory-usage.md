@@ -408,7 +408,7 @@ and other functions are executabled when called, even if the Script measure is d
 function Initialize()
   SKIN:Bang('!Log', 'Hello World', 'Debug')
 end
--- `SKIN INITIALIZE`. Initialize() will be executed after Variables are defined while the skin are loading.
+-- `SKIN INITIALIZE`. Initialize() will be executed after Variables are defined while the skin is loading.
 
 -- function Update()
 -- end
