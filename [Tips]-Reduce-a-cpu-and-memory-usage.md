@@ -33,6 +33,13 @@ Default value `1000` (milliseconds, 1000ms = 1sec)
 > **[How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774)** - Rainmeter Forum, [void Skin::Update(bool refresh)](https://github.com/rainmeter/rainmeter/blob/master/Library/Skin.cpp#L3124) - Github Rainmeter Skin.cpp  
 > [About a `Update=1000`](https://forum.rainmeter.net/viewtopic.php?t=28548#p148890) - Rainmeter Forum  
 
+
+<details><summary>Advanced - External actions</summary>
+
+　  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/external_actions.png)
+</details>
+
 ***
 
 ### Defines a `DefaultUpdateDivider=-1`
