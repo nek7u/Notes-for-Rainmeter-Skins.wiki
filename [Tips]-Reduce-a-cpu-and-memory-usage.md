@@ -152,12 +152,14 @@ MeasureName=MeasureString
 ;ImageName=off.png
 ;DynamicVariables=1
 ```  
-> If you are "binding" a measure to a meter with the MeasureName option, you don't need either [] or DynamicVariables. `Rainmeter Docs`  
+> If you are "binding" a measure to a meter with the MeasureName option, you don't need either [] or DynamicVariables. - Rainmeter Docs  
+
+> Note: When ImageName is hard-coded with an image file name, the image will be loaded and "cached", to avoid reloading the image from disk on every meter update. If there is an external process that is changing the image file, while leaving the name the same, use DynamicVariables=1 on the meter to force the image to be reloaded from disk on every meter update. [Image Meter ImageName](https://docs.rainmeter.net/manual/meters/image/#ImageName) - Rainmeter Docs  
 
 ***
 ### Use a `DynamicVariables=1` only when necessary
 
-> When a meter or measure has dynamic variables enabled, Rainmeter uses marginally more processor power. --snip-- , it is recommended to use dynamic variables only when necessary, and use alternatives such as !SetOption in other cases. `Rainmeter Docs`
+> When a meter or measure has dynamic variables enabled, Rainmeter uses marginally more processor power. --snip-- , it is recommended to use dynamic variables only when necessary, and use alternatives such as !SetOption in other cases. - Rainmeter Docs
 
 > [Dynamic Variables](https://docs.rainmeter.net/manual/variables/#DynamicVariables), [Dynamic Cheat Sheet](https://docs.rainmeter.net/tips/dynamiccheatsheet/) - Rainmeter Docs  
 
