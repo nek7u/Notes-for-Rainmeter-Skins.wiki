@@ -57,6 +57,125 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 
 <p><br></p>
 
+## Context menus
+Skin: Custom context menus for skin and meters. It can have sub-menus.  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/menudemo.gif)  
+
+Download: [MenusDemo.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-03-18/MenusDemo.zip) (2 KB, GitHub)
+<details><summary>Code</summary>
+
+```cmd
+MenusDemo
+│  Skin.ini
+└─@ContextMenus
+        Icon1.inc
+        Icon2.inc
+        Menu.ini
+```
+**Skin.ini**
+```ini
+[Rainmeter]
+Update=-1
+;DefaultUpdateDivider=-1
+AccurateText=1
+
+[Variables]
+ACT0=[!WriteKeyValue Variables SRC_CONFIG "#CURRENTCONFIG#" "[#*INC*]"][!WriteKeyValue Variables SRC_FILE "#CURRENTFILE#" "[#*INC*]"]
+ACT1=[!DeactivateConfigGroup "#ROOTCONFIG#\@ContextMenus"][!WriteKeyValue Rainmeter @Include "[#*INC*]" "#ROOTCONFIGPATH#@ContextMenus\Menu.ini"][!ActivateConfig "#ROOTCONFIG#\@ContextMenus" "Menu.ini"]
+ACT2=[!SetVariable INC "#ROOTCONFIGPATH#@ContextMenus\[#*CURRENTSECTION*].inc"]
+
+[Background]
+Meter=Image
+W=140
+H=80
+SolidColor=333333CC
+
+[Icon1]
+Meter=Image
+X=20
+Y=20
+W=40
+H=40
+SolidColor=FF00FFCC
+RightMouseUpAction=#ACT2##ACT0##ACT1#
+
+[Icon2]
+Meter=Image
+X=80
+Y=20
+W=40
+H=40
+SolidColor=00FFFFCC
+RightMouseUpAction=#ACT2##ACT0##ACT1#
+```
+
+**Menu.ini**
+```ini
+[Rainmeter]
+Update=-1
+Group=#CURRENTCONFIG#
+OnRefreshAction=[!SkinCustomMenu]
+OnUnfocusAction=[!DeactivateConfig]
+@Include=
+
+[MeterDummy]
+Meter=String
+
+[Metadata]
+Information=This is NOT a skin.
+```
+
+**Icon1.inc**
+```ini
+[Rainmeter]
+ContextTitle=Icon1
+ContextAction=[]
+ContextTitle2=-
+ContextAction2=[]
+ContextTitle3=Settings[\x0009][\x23F5]
+ContextAction3=[]
+ContextTitle4=-
+ContextAction4=[]
+ContextTitle5=Selected  [\x2714]
+ContextAction5=[]
+
+[Variables]
+SRC_CONFIG=
+SRC_FILE=
+```
+
+**Icon2.inc**
+```ini
+[Rainmeter]
+ContextTitle=Icon2
+ContextAction=[]
+ContextTitle2=-
+ContextAction2=[]
+ContextTitle3=Light mode
+ContextAction3=[]
+ContextTitle4=Dark mode  [\xE1F5]
+ContextAction4=[]
+ContextTitle5=-
+ContextAction5=[]
+ContextTitle6=&Help
+ContextAction6=[]
+
+[Variables]
+SRC_CONFIG=
+SRC_FILE=
+```
+</details>
+
+<details><summary>Example</summary>
+
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/menudemo.2022-03-18.gif)  
+Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-03-18-example/MenusDemo.2022-03-18.zip) (5KB, GitHub)  
+
+</details>
+
+
+<p><br></p>
+
 ## Vertical scroll bar
 Skin: Displays HTTP response headers and response body. Testing a capability of RunCommand Plugin + curl.exe.  
 <img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/RunCommand.curl.png" width="240" height="160" /> 
