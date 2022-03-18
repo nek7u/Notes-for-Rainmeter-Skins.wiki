@@ -55,8 +55,6 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 
 </details>
 
-***
-
 <p><br></p>
 
 ## Vertical scroll bar
