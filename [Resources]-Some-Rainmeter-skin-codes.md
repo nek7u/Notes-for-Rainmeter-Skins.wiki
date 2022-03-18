@@ -3,6 +3,8 @@ Skin: Toggle numbers by scrolling the mouse wheel.
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/ToggleN.png) 
 <details><summary>Code</summary>
 
+<p><br></p>
+
 ```ini
 [Rainmeter]
 Update=-1
@@ -63,6 +65,8 @@ Skin: Custom context menus for skin and meters. It can have sub-menus.
 
 Download: [MenusDemo.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-03-18/MenusDemo.zip) (2 KB, GitHub)
 <details><summary>Code</summary>
+
+<p><br></p>
 
 ```cmd
 MenusDemo
@@ -168,6 +172,8 @@ SRC_FILE=
 
 <details><summary>Example</summary>
 
+<p><br></p>
+
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/menudemo.2022-03-18.gif)  
 Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-03-18-example/MenusDemo.2022-03-18.zip) (5KB, GitHub)  
 
@@ -182,11 +188,15 @@ Skin: Displays HTTP response headers and response body. Testing a capability of 
 
 <details><summary>Animated Preview</summary>
 
+<p><br></p>
+
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/RunCommand.curl.gif)  
 
 </details>
 
 <details><summary>Download</summary>
+
+<p><br></p>
 
 [RunCommand+curl_20210308.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210308/RunCommand+curl_20210308.rmskin)  (120 KB, github.com)  
 SHA256 `a78ecceb5bc5c9ed2ab06fba6793472600217a781960bddc8b9ff7990fe29fd8`
@@ -194,6 +204,8 @@ SHA256 `a78ecceb5bc5c9ed2ab06fba6793472600217a781960bddc8b9ff7990fe29fd8`
 </details>
 
 <details><summary>A part of codes</summary>
+
+<p><br></p>
 
 * `Update=-1` in the [Rainmeter] section.
 * There are not sections having a `DynamicVariables=1`
