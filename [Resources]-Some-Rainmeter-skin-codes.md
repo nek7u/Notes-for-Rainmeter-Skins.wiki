@@ -179,6 +179,10 @@ Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmete
 
 </details>
 
+<p><br></p>
+
+> [ContextTitle](https://docs.rainmeter.net/manual/skins/rainmeter-section/#ContextTitle), [!SkinCustomMenu](https://docs.rainmeter.net/manual/bangs/#SkinCustomMenu), [!SetVariable](https://docs.rainmeter.net/manual/bangs/#SetVariable), [!WriteKeyValue](https://docs.rainmeter.net/manual/bangs/#WriteKeyValue), [RightMouseUpAction](https://docs.rainmeter.net/manual/mouse-actions/#RightMouseUpAction), [@Include option](https://docs.rainmeter.net/manual/skins/include-option/), [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/)  
+> [#CURRENTCONFIG#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTCONFIG), [#CURRENTFILE#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTFILE), [#CURRENTSECTION#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTSECTION), [#ROOTCONFIG#](https://docs.rainmeter.net/manual/variables/built-in-variables/#ROOTCONFIG), [#ROOTCONFIGPATH#](https://docs.rainmeter.net/manual/variables/built-in-variables/#ROOTCONFIGPATH), [#SKINSPATH#](https://docs.rainmeter.net/manual/variables/built-in-variables/#SKINSPATH) - [Built-In Variables](https://docs.rainmeter.net/manual/variables/built-in-variables/)  
 
 <p><br></p>
 
