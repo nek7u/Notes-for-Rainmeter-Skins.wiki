@@ -112,7 +112,7 @@ H=40
 SolidColor=00FFFFCC
 RightMouseUpAction=#ACT2##ACT0##ACT1#
 ```
-> 💡 `[#VariableName]` is a [Nested Variable](https://docs.rainmeter.net/manual/variables/nesting-variables/) and `[#*VariableName*]` is a Escaping Nested Variable.  
+> 💡 `[#VariableName]` is a [Nested Variable](https://docs.rainmeter.net/manual/variables/nesting-variables/) and `[#*VariableName*]` is a Escaped notation.  
 
 <p><br></p>
 
