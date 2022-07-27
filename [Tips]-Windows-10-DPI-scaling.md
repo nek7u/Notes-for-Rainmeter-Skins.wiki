@@ -56,7 +56,7 @@ SysInfoType=SCREEN_HEIGHT
 #### Command prompt (cmd.exe)
 
 ```cmd
-C:\>wmic.exe wmic.exe path Win32_DesktopMonitor get ScreenWidth,ScreenHeight /format:value | find "="
+C:\>wmic.exe path Win32_DesktopMonitor get ScreenWidth,ScreenHeight /format:value | find "="
 ScreenHeight=1080
 ScreenWidth=1920
 
@@ -73,7 +73,7 @@ C:\>wmic path Win32_PnPEntity where "Service="monitor" and Status="OK"" get Devi
 
 ##### VMware
 ```cmd
-C:\>wmic.exe wmic.exe path Win32_DesktopMonitor get ScreenWidth,ScreenHeight /format:value | find "="
+C:\>wmic.exe path Win32_DesktopMonitor get ScreenWidth,ScreenHeight /format:value | find "="
 ScreenHeight=
 ScreenWidth=
 
