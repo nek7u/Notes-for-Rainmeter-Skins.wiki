@@ -24,10 +24,9 @@ Measure=Registry
 RegHKey=HKEY_CURRENT_USER
 RegKey=SOFTWARE\Microsoft\Windows\DWM
 RegValue=ColorPrevalence
-IfCondition=0<[#CURRENTSECTION#:]
-IfTrueAction=[!EnableMeasure sRegistry_AccentColor][!EnableMeasure aApplyAccentColor]
+IfAboveValue=0
+IfAboveAction=[!EnableMeasure sRegistry_AccentColor][!EnableMeasure aApplyAccentColor]
 OnUpdateAction=[!DisableMeasure #CURRENTSECTION#]
-DynamicVariables=1
 
 [sRegistry_AccentColor]
 Measure=Registry
@@ -92,10 +91,9 @@ Measure=Registry
 RegHKey=HKEY_CURRENT_USER
 RegKey=SOFTWARE\Microsoft\Windows\DWM
 RegValue=ColorPrevalence
-IfCondition=0<[#CURRENTSECTION#:]
-IfTrueAction=[!EnableMeasure sRegistry_AccentColor][!EnableMeasure aApplyAccentColor]
+IfAboveValue=0
+IfAboveAction=[!EnableMeasure sRegistry_AccentColor][!EnableMeasure aApplyAccentColor]
 OnUpdateAction=[!DisableMeasure #CURRENTSECTION#]
-DynamicVariables=1
 
 [sRegistry_AccentColor]
 Measure=Registry
@@ -131,6 +129,10 @@ FontWeight=600
 Padding=8,0,8,0
 SolidColor=239,239,239
 ```
+
+<p><br></p>
+
+> 📗 [Measure Registry](https://docs.rainmeter.net/manual/measures/registry/), [IfActions](https://docs.rainmeter.net/manual/measures/general-options/ifactions/), [\[MeasureName:\]](https://docs.rainmeter.net/manual/variables/section-variables/#Colon)  
 
 </details>
 
