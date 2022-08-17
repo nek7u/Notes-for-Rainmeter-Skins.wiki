@@ -165,6 +165,9 @@ inline bool IsColorLight(Windows::UI::Color& clr)
 > [Support Dark and Light themes in Win32 apps](https://docs.microsoft.com/windows/apps/desktop/modernize/apply-windows-themes) - Microsoft Docs  
 > **Note** This is not a model for real analysis of color brightness. It is good for quick calculations that require you to determine if a color can be classified as light or dark. Theme colors can often be light but not pure white, or dark but not pure black.
 
+As Micosoft said, in some cases text color does not match with accent color brightness.  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/caption_text_light_ef6915.png) ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/caption_text_dark_ef6916.png)  
+
 <p><br></p>
 
 #### For your information
