@@ -190,6 +190,8 @@ L2 = Luminance of the Darker of the colors
 
 Contrast ratio(1-21) = (L1 + 0.05) / (L2 + 0.05)
 ```
+<!-- draft and old
 > [relative luminance](https://www.w3.org/TR/WCAG20/#relativeluminancedef), [contrast ratio](https://www.w3.org/TR/WCAG20/#contrast-ratiodef) - W3C  
+-->
 
 > [Understanding Colors and Luminance](https://developer.mozilla.org/docs/Web/Accessibility/Understanding_Colors_and_Luminance) - MDN Web Docs    
