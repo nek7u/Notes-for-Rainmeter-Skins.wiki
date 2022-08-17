@@ -8,35 +8,52 @@
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/caption_txt_light.png) ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/caption_txt_dark.png)  
 
 
-<details><summary>Rainmeter Skin Code</summary>
+<details><summary>Skin.ini</summary>
 
 #### #1 - basic version
 ```ini
-;; 2022-08-17 | UTF-16 LE BOM
-
+;; 2022-08-18 | UTF-16 LE BOM
 [Rainmeter]
 Update=-1
 ;DefaultUpdateDivider=-1
 AccurateText=1
 
-[sAccentColor]
+; Show accent color on title bars and windows borders - off(0) on(1)
+[sRegistry_ColorPrevalence]
+Measure=Registry
+RegHKey=HKEY_CURRENT_USER
+RegKey=SOFTWARE\Microsoft\Windows\DWM
+RegValue=ColorPrevalence
+IfCondition=0<[#CURRENTSECTION#:]
+IfTrueAction=[!EnableMeasure sRegistry_AccentColor][!EnableMeasure aApplyAccentColor]
+OnUpdateAction=[!DisableMeasure #CURRENTSECTION#]
+DynamicVariables=1
+
+[sRegistry_AccentColor]
 Measure=Registry
 RegHKey=HKEY_CURRENT_USER
 RegKey=SOFTWARE\Microsoft\Windows\DWM
 RegValue=AccentColor
 OnUpdateAction=[!DisableMeasure #CURRENTSECTION#]
+Disabled=1
+
+;; [HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\DWM]
+;; "AccentColor"=dword:ffd77800
+;; ; ff(255) alpha?, d7(215) blue, 78(120) green, 00(0) red
+;; ; `0xffd77800` is 4292311040 in decimal number.
+;; ; `0xffd77800` is 1111 1111 1101 0111 0111 1000 0000 0000 in binary number.
 
 [sRed]
 Measure=Calc
-Formula=sAccentColor&255
+Formula=sRegistry_AccentColor&255
 
 [sGreen]
 Measure=Calc
-Formula=(sAccentColor>>8)&255
+Formula=(sRegistry_AccentColor>>8)&255
 
 [sBlue]
 Measure=Calc
-Formula=(sAccentColor>>16)&255
+Formula=(sRegistry_AccentColor>>16)&255
 
 [aApplyAccentColor]
 Measure=Calc
@@ -45,51 +62,74 @@ Ifcondition=1024 < aApplyAccentColor
 IfTrueAction=[!SetOption CaptionText FontColor 0,0,0]
 IfFalseAction=[!SetOption CaptionText FontColor 255,255,255]
 OnUpdateAction=[!SetOption CaptionText SolidColor "[sRed],[sGreen],[sBlue]"]
+Disabled=1
 ;DynamicVariables=1
 
 [CaptionText]
 Meter=String
 Text=Windows Accent Color
 AntiAlias=1
+FontColor=23,23,23
 FontFace=Segoe UI
 FontSize=18
 FontWeight=600
 Padding=8,0,8,0
+SolidColor=239,239,239
 ```
 
 #### #2 - advanced version
 ```ini
-;; 2022-08-17 | UTF-16 LE BOM
+;; 2022-08-18 | UTF-16 LE BOM
 
 [Rainmeter]
 Update=-1
 ;DefaultUpdateDivider=-1
 AccurateText=1
 
-[sAccentColor]
+; Show accent color on title bars and windows borders - off(0) on(1)
+[sRegistry_ColorPrevalence]
+Measure=Registry
+RegHKey=HKEY_CURRENT_USER
+RegKey=SOFTWARE\Microsoft\Windows\DWM
+RegValue=ColorPrevalence
+IfCondition=0<[#CURRENTSECTION#:]
+IfTrueAction=[!EnableMeasure sRegistry_AccentColor][!EnableMeasure aApplyAccentColor]
+OnUpdateAction=[!DisableMeasure #CURRENTSECTION#]
+DynamicVariables=1
+
+[sRegistry_AccentColor]
 Measure=Registry
 RegHKey=HKEY_CURRENT_USER
 RegKey=SOFTWARE\Microsoft\Windows\DWM
 RegValue=AccentColor
 OnUpdateAction=[!DisableMeasure #CURRENTSECTION#]
+Disabled=1
+
+;; [HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\DWM]
+;; "AccentColor"=dword:ffd77800
+;; ; ff(255) alpha?, d7(215) blue, 78(120) green, 00(0) red
+;; ; `0xffd77800` is 4292311040 in decimal number.
+;; ; `0xffd77800` is 1111 1111 1101 0111 0111 1000 0000 0000 in binary number.
 
 [aApplyAccentColor]
 Measure=String
-IfCondition=1024 < 2*([sAccentColor:]&255) + 5*([sAccentColor:]>>8&255) + ([sAccentColor:]>>16&255)
+IfCondition=1024 < 2*([sRegistry_AccentColor:]&255) + 5*([sRegistry_AccentColor:]>>8&255) + ([sRegistry_AccentColor:]>>16&255)
 IfTrueAction=[!SetOption CaptionText FontColor "0,0,0"]
 IfFalseAction=[!SetOption CaptionText FontColor "255,255,255"]
-OnUpdateAction=[!SetOption CaptionText SolidColor "([sAccentColor:]&255),([sAccentColor:]>>8&255),([sAccentColor:]>>16&255)"]
+OnUpdateAction=[!SetOption CaptionText SolidColor "([sRegistry_AccentColor:]&255),([sRegistry_AccentColor:]>>8&255),([sRegistry_AccentColor:]>>16&255)"]
 DynamicVariables=1
+Disabled=1
 
 [CaptionText]
 Meter=String
 Text=Windows Accent Color
 AntiAlias=1
+FontColor=23,23,23
 FontFace=Segoe UI
 FontSize=18
 FontWeight=600
 Padding=8,0,8,0
-SolidColor=FFFFFF
+SolidColor=239,239,239
 ```
 
 </details>
