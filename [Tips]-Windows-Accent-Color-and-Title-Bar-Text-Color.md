@@ -168,6 +168,29 @@ inline bool IsColorLight(Windows::UI::Color& clr)
 As Micosoft said, in some cases text color does not match with accent color brightness.  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/caption_text_light_ef6915.png) ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/caption_text_dark_ef6916.png)  
 
+<details><summary>Failed contrast for text</summary>
+
+|HEX|RGB|Text Color|
+|:-:|:-:|:-|
+|FF6600|255,102,0|Light|
+|FF6700|255,103,0|Dark|
+|FF6604|255,102,4|Light|
+|FF6605|255,102,5|Dark|
+|EF6915|239,105,21|Light|
+|EF6916|239,105,22|Dark|
+|FE4D83|254,77,131|Light|
+|FE4D84|254,77,132|Dark|
+|FF33FF|255,51,255|Light|
+|FF34FF|255,52,255|Dark|
+|50A232|80,162,50|Light|
+|50A332|80,163,50|Dark|
+|52A232|82,162,50|Light|
+|53A232|83,162,50|Dark|
+|ED3BFF|237,59,255|Light|
+|ED3CFF|237,60,255|Dark|
+</details>
+
+
 <p><br></p>
 
 #### For your information
