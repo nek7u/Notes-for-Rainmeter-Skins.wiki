@@ -135,14 +135,15 @@ if RsRGB <= 0.03928 then R = RsRGB/12.92 else R = ((RsRGB+0.055)/1.055) ^ 2.4
 if GsRGB <= 0.03928 then G = GsRGB/12.92 else G = ((GsRGB+0.055)/1.055) ^ 2.4
 if BsRGB <= 0.03928 then B = BsRGB/12.92 else B = ((BsRGB+0.055)/1.055) ^ 2.4
 
-Luminance = 0.2126 * R + 0.7152 * G + 0.0722 * B
+Luminance(0-1) = 0.2126 * R + 0.7152 * G + 0.0722 * B
+
 ```
 
 ```
 L1 = Luminance of the lighter of the colors
 L2 = Luminance of the Darker of the colors
 
-Contrast ratio = (L1 + 0.05) / (L2 + 0.05)
+Contrast ratio(1-21) = (L1 + 0.05) / (L2 + 0.05)
 ```
 > [relative luminance](https://www.w3.org/TR/WCAG20/#relativeluminancedef), [contrast ratio](https://www.w3.org/TR/WCAG20/#contrast-ratiodef) - W3C  
 
