@@ -194,6 +194,173 @@ As it is mentioned in the Microsoft Docs, in some cases text color does not matc
 
 <p><br></p>
 
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/accent_color_improved.png)  
+<details><summary>Improved Code</summary>
+
+**Skin.ini**
+```ini
+;; 2022-08-18 | UTF-16 LE BOM
+
+[Rainmeter]
+Update=-1
+;DefaultUpdateDivider=-1
+AccurateText=1
+
+[Variables]
+COLOR_TEXT_DARK=23,23,23
+COLOR_TEXT_LIGHT=255,255,255
+
+[sScript]
+Measure=Script
+ScriptFile=Script.lua
+Disabled=1
+
+; Show accent color on title bars and windows borders - off(0) on(1)
+[sRegistry_ColorPrevalence]
+Measure=Registry
+RegHKey=HKEY_CURRENT_USER
+RegKey=SOFTWARE\Microsoft\Windows\DWM
+RegValue=ColorPrevalence
+IfAboveValue=0
+IfAboveAction=[!EnableMeasure sRegistry_AccentColor][!EnableMeasure aApplyAccentColor]
+OnUpdateAction=[!DisableMeasure #CURRENTSECTION#]
+
+[sRegistry_AccentColor]
+Measure=Registry
+RegHKey=HKEY_CURRENT_USER
+RegKey=SOFTWARE\Microsoft\Windows\DWM
+RegValue=AccentColor
+Disabled=1
+
+;; [HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\DWM]
+;; "AccentColor"=dword:ffd77800
+;; ; ff(255) alpha?, d7(215) blue, 78(120) green, 00(0) red
+;; ; `0xffd77800` is 4292311040 in decimal number.
+;; ; `0xffd77800` is 1111 1111 1101 0111 0111 1000 0000 0000 in binary number.
+
+[aApplyAccentColor]
+Measure=String
+IfCondition=[&sScript:is_color_light_abgr([&sRegistry_AccentColor:])]
+IfTrueAction=[!SetOption CaptionText FontColor "#COLOR_TEXT_DARK#"]
+IfFalseAction=[!SetOption CaptionText FontColor "#COLOR_TEXT_LIGHT#"]
+OnUpdateAction=[!SetOption CaptionText SolidColor "([sRegistry_AccentColor:]&255),([sRegistry_AccentColor:]>>8&255),([sRegistry_AccentColor:]>>16&255)"]
+DynamicVariables=1
+Disabled=1
+
+[CaptionText]
+Meter=String
+Text=Windows Accent Color
+AntiAlias=1
+FontColor=23,23,23
+FontFace=Segoe UI
+FontSize=18
+FontWeight=600
+Padding=8,0,8,0
+SolidColor=239,239,239
+```
+**Script.lua**
+
+```lua
+-- 2022-08-18 | UTF-16 LE BOM | Lua 5.1
+
+--[=====[
+
+ @returns {number} 0-1 - 0=dark(0,0,0), 1=light(255,255,255)
+ @see Calculating Relative Luminance | https://developer.mozilla.org/en-US/docs/Web/Accessibility/Understanding_Colors_and_Luminance#calculating_relative_luminance
+ @see relative luminance (old) | https://www.w3.org/TR/WCAG20/#relativeluminancedef
+
+--]=====]
+function luminance_wcag(r, g, b)
+
+	r = r/255; g = g/255; b = b/255
+
+	local R, G, B
+
+	-- WCAG 2.0 draft
+	--R = r<=0.03928 and r/12.92 or ((r+0.055)/1.055)^2.4
+	--G = g<=0.03928 and g/12.92 or ((g+0.055)/1.055)^2.4
+	--B = b<=0.03928 and b/12.92 or ((b+0.055)/1.055)^2.4
+
+	-- WCAG 2.1
+	R = r<=0.04045 and r/12.92 or ((r+0.055)/1.055)^2.4
+	G = g<=0.04045 and g/12.92 or ((g+0.055)/1.055)^2.4
+	B = b<=0.04045 and b/12.92 or ((b+0.055)/1.055)^2.4
+
+	return (0.2126 * R + 0.7152 * G + 0.0722 * B)
+
+end
+
+--[=====[
+
+ @param   {table} fgc - foreground color {r,g,b}
+ @param   {table} bgc - background color {r,g,b}
+ @returns {number} 1-21 (1:1 to 21:1)
+ @see contrast ratio (old) | https://www.w3.org/TR/WCAG20/#contrast-ratiodef
+ @see https://www.myndex.com/WEB/LuminanceContrast
+ @see https://github.com/Myndex/SAPC-APCA
+ @description about contrast
+    3:1   - MINIMUM contrast.
+    4.5.1 - MINIMUM contrast for text.
+    7:1   - PREFERRED or recommended contrast
+    15:1  - MAXIMUM contrast.
+
+--]=====]
+function contrast_ratio(fgc, bgc)
+
+	local fgl = luminance_wcag(unpack(fgc))
+	local bgl = luminance_wcag(unpack(bgc))
+
+	-- WCAG 2.1
+	return (math.max(fgl,bgl)+0.05) / (math.min(fgl,bgl)+0.05)
+
+	-- https://www.myndex.com/WEB/LuminanceContrast
+	--return (math.max(fgl,bgl)-math.min(fgl,bgl)) / (math.max(fgl,bgl)+0.05)
+	--return (math.max(fgl,bgl)-math.min(fgl,bgl)) / (math.max(fgl,bgl)+0.125)*8
+
+end
+
+--[=====[
+
+ @param   {number}  num - 4292311040 (0xffd77800)
+ @returns {boolean} - returns the accent color is light or not. Whether it should be applied dark color to text.
+ @description "AccentColor"=dword:ffd77800 - alpha?-blue-green-red
+
+--]=====]
+function is_color_light_abgr(num)
+
+	local r, g, b
+	r = SKIN:ParseFormula('('..num..'&255)')
+	g = SKIN:ParseFormula('('..num..'>>8&255)')
+	b = SKIN:ParseFormula('('..num..'>>16&255)')
+
+	local lum = luminance_wcag(r, g, b)
+
+	if 0.29<lum then  -- 0.29 is to get results close to Windows dark/light formula
+		local crl, crd
+		crl = contrast_ratio({r,g,b}, {255,255,255})
+		crd = contrast_ratio({r,g,b}, {0,0,0})
+		return math.abs(7-crd) < math.abs(7-crl)
+	else
+		return false
+	end
+
+end
+
+--[=====[
+
+ @see Support Dark and Light themes | https://docs.microsoft.com/windows/apps/desktop/modernize/apply-windows-themes
+ @description This formula is match with Accent color and title bar text color in win10, win11.
+
+--]=====]
+function is_color_light_ms(r, g, b)
+	return (2*r + 5*g + b) > 8*128
+end
+```
+
+</details>
+
+<p><br></p>
+
 #### For your information
 ```
 RsRGB = R8bit/255
