@@ -207,8 +207,8 @@ Update=-1
 AccurateText=1
 
 [Variables]
-COLOR_TEXT_DARK=23,23,23
-COLOR_TEXT_LIGHT=255,255,255
+COLOR_TEXT_DARK=171717
+COLOR_TEXT_LIGHT=FFFFFF
 
 [sScript]
 Measure=Script
@@ -243,7 +243,7 @@ Measure=String
 IfCondition=[&sScript:is_color_light_abgr([&sRegistry_AccentColor:])]
 IfTrueAction=[!SetOption CaptionText FontColor "#COLOR_TEXT_DARK#"]
 IfFalseAction=[!SetOption CaptionText FontColor "#COLOR_TEXT_LIGHT#"]
-OnUpdateAction=[!SetOption CaptionText SolidColor "([sRegistry_AccentColor:]&255),([sRegistry_AccentColor:]>>8&255),([sRegistry_AccentColor:]>>16&255)"]
+OnUpdateAction=[!SetOption CaptionText SolidColor "[&sScript:abgr2hex([&sRegistry_AccentColor:])]"]
 DynamicVariables=1
 Disabled=1
 
@@ -251,12 +251,12 @@ Disabled=1
 Meter=String
 Text=Windows Accent Color
 AntiAlias=1
-FontColor=23,23,23
+FontColor=171717
 FontFace=Segoe UI
 FontSize=18
 FontWeight=600
 Padding=8,0,8,0
-SolidColor=239,239,239
+SolidColor=EFEFEF
 ```
 **Script.lua**
 
@@ -354,6 +354,24 @@ end
 --]=====]
 function is_color_light_ms(r, g, b)
 	return (2*r + 5*g + b) > 8*128
+end
+
+--[=====[
+
+ @param   {number}  num - 4292311040 (0xffd77800)
+ @returns {string} - returns HEX color code 0078D7
+ @description "AccentColor"=dword:ffd77800 - alpha?-blue-green-red
+
+--]=====]
+function abgr2hex(num)
+
+	local r, g, b
+	r = SKIN:ParseFormula('('..num..'&255)')
+	g = SKIN:ParseFormula('('..num..'>>8&255)')
+	b = SKIN:ParseFormula('('..num..'>>16&255)')
+
+	return string.format('%02X%02X%02X', r, g, b)
+
 end
 ```
 
