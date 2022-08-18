@@ -389,6 +389,8 @@ end
 
 #### For your information
 ```
+// Relative Luminance
+
 RsRGB = R8bit/255
 GsRGB = G8bit/255
 BsRGB = B8bit/255
@@ -401,6 +403,8 @@ Luminance(0-1) = 0.2126 * R + 0.7152 * G + 0.0722 * B
 ```
 
 ```
+// Contrast ratio
+
 L1 = Luminance of the lighter of the colors
 L2 = Luminance of the Darker of the colors
 
