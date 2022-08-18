@@ -264,11 +264,9 @@ SolidColor=EFEFEF
 -- 2022-08-18 | UTF-16 LE BOM | Lua 5.1
 
 --[=====[
-
  @returns {number} 0-1 - 0=dark(0,0,0), 1=light(255,255,255)
  @see Calculating Relative Luminance | https://developer.mozilla.org/en-US/docs/Web/Accessibility/Understanding_Colors_and_Luminance#calculating_relative_luminance
  @see relative luminance (old) | https://www.w3.org/TR/WCAG20/#relativeluminancedef
-
 --]=====]
 function luminance_wcag(r, g, b)
 
@@ -291,7 +289,6 @@ function luminance_wcag(r, g, b)
 end
 
 --[=====[
-
  @param   {table} fgc - foreground color {r,g,b}
  @param   {table} bgc - background color {r,g,b}
  @returns {number} 1-21 (1:1 to 21:1)
@@ -303,7 +300,6 @@ end
     4.5.1 - MINIMUM contrast for text.
     7:1   - PREFERRED or recommended contrast
     15:1  - MAXIMUM contrast.
-
 --]=====]
 function contrast_ratio(fgc, bgc)
 
@@ -320,11 +316,9 @@ function contrast_ratio(fgc, bgc)
 end
 
 --[=====[
-
  @param   {number}  num - 4292311040 (0xffd77800 | 0,120,215  )
  @returns {boolean} - returns the accent color is light or not. Whether it should be applied dark color to text.
  @description "AccentColor"=dword:ffd77800 - alpha?-blue-green-red
-
 --]=====]
 function is_color_light_abgr(num)
 
@@ -343,21 +337,17 @@ function is_color_light_abgr(num)
 end
 
 --[=====[
-
  @see Support Dark and Light themes | https://docs.microsoft.com/windows/apps/desktop/modernize/apply-windows-themes
  @description This formula is match with Accent color and title bar text color in win10, win11.
-
 --]=====]
 function is_color_light_ms(r, g, b)
 	return (2*r + 5*g + b) > 8*128
 end
 
 --[=====[
-
  @param   {number}  num - 4292311040 (0xffd77800)
  @returns {number} - 0,120,215
  @see Simulate Bitwise Shift Operators | https://ebens.me/post/simulate-bitwise-shift-operators-in-lua
-
 --]=====]
 function reg_abgr2rgb(num)
 
@@ -373,11 +363,9 @@ function reg_abgr2rgb(num)
 end
 
 --[=====[
-
  @param   {number}  num - 4292311040 (0xffd77800)
  @returns {string} - HEX color code 0078D7
  @description "AccentColor"=dword:ffd77800 - alpha?-blue-green-red
-
 --]=====]
 function abgr2hex(num)
 	return string.format('%02X%02X%02X', reg_abgr2rgb(num))
