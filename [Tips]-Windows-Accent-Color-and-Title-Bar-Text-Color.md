@@ -324,19 +324,11 @@ end
  @param   {number}  num - 4292311040 (0xffd77800 | 0,120,215  )
  @returns {boolean} - returns the accent color is light or not. Whether it should be applied dark color to text.
  @description "AccentColor"=dword:ffd77800 - alpha?-blue-green-red
- @see Simulate Bitwise Shift Operators | https://ebens.me/post/simulate-bitwise-shift-operators-in-lua
 
 --]=====]
 function is_color_light_abgr(num)
 
-	local r, g, b
-	--r = SKIN:ParseFormula('('..num..'&255)')
-	--g = SKIN:ParseFormula('('..num..'>>8&255)')
-	--b = SKIN:ParseFormula('('..num..'>>16&255)')
-	r = num % 2^8
-	g = math.floor(num / 2^8) % 2^8
-	b = math.floor(num / 2^16) % 2^8
-
+	local r, g, b = reg_abgr2rgb(num)
 	local lum = luminance_wcag(r, g, b)
 
 	if 0.29<lum then  -- 0.29 is to get results close to Windows dark/light formula
@@ -363,12 +355,11 @@ end
 --[=====[
 
  @param   {number}  num - 4292311040 (0xffd77800)
- @returns {string} - returns HEX color code 0078D7
+ @returns {number} - 0,120,215
  @see Simulate Bitwise Shift Operators | https://ebens.me/post/simulate-bitwise-shift-operators-in-lua
- @description "AccentColor"=dword:ffd77800 - alpha?-blue-green-red
 
 --]=====]
-function abgr2hex(num)
+function reg_abgr2rgb(num)
 
 	local r, g, b
 	--r = SKIN:ParseFormula('('..num..'&255)')
@@ -377,9 +368,19 @@ function abgr2hex(num)
 	r = num % 2^8
 	g = math.floor(num / 2^8) % 2^8
 	b = math.floor(num / 2^16) % 2^8
+	return r, g, b
 
-	return string.format('%02X%02X%02X', r, g, b)
+end
 
+--[=====[
+
+ @param   {number}  num - 4292311040 (0xffd77800)
+ @returns {string} - HEX color code 0078D7
+ @description "AccentColor"=dword:ffd77800 - alpha?-blue-green-red
+
+--]=====]
+function abgr2hex(num)
+	return string.format('%02X%02X%02X', reg_abgr2rgb(num))
 end
 ```
 
