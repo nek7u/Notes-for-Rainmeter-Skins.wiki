@@ -346,7 +346,7 @@ end
 
 --[=====[
  @param   {number}  num - 4292311040 (0xffd77800)
- @returns {number} - 0,120,215
+ @returns {number},{number},{number} - 0,120,215
  @see Simulate Bitwise Shift Operators | https://ebens.me/post/simulate-bitwise-shift-operators-in-lua
 --]=====]
 function reg_abgr2rgb(num)
