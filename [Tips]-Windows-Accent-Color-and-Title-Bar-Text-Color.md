@@ -161,6 +161,7 @@ inline bool IsColorLight(Windows::UI::Color& clr)
 {
     return (((5 * clr.G) + (2 * clr.R) + clr.B) > (8 * 128));
 }
+// the order is GRB not RGB!
 ```
 > [Support Dark and Light themes in Win32 apps](https://docs.microsoft.com/windows/apps/desktop/modernize/apply-windows-themes) - Microsoft Docs  
 > **Note** This is not a model for real analysis of color brightness. It is good for quick calculations that require you to determine if a color can be classified as light or dark. Theme colors can often be light but not pure white, or dark but not pure black.
@@ -204,7 +205,6 @@ if GsRGB <= 0.04045 then G = GsRGB/12.92 else G = ((GsRGB+0.055)/1.055) ^ 2.4
 if BsRGB <= 0.04045 then B = BsRGB/12.92 else B = ((BsRGB+0.055)/1.055) ^ 2.4
 
 Luminance(0-1) = 0.2126 * R + 0.7152 * G + 0.0722 * B
-
 ```
 
 ```
