@@ -195,7 +195,7 @@ As it is mentioned in the Microsoft Docs, in some cases text color does not matc
 <p><br></p>
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/accent_color_improved.png)  
-<details><summary>Improved Code</summary>
+<details><summary>Improved Version</summary>
 
 **Skin.ini**
 ```ini
