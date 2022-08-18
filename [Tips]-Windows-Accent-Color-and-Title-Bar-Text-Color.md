@@ -18,7 +18,7 @@ Update=-1
 ;DefaultUpdateDivider=-1
 AccurateText=1
 
-; Show accent color on title bars and windows borders - off(0) on(1)
+;; Show accent color on title bars and windows borders - off(0) on(1)
 [sRegistry_ColorPrevalence]
 Measure=Registry
 RegHKey=HKEY_CURRENT_USER
@@ -85,7 +85,7 @@ Update=-1
 ;DefaultUpdateDivider=-1
 AccurateText=1
 
-; Show accent color on title bars and windows borders - off(0) on(1)
+;; Show accent color on title bars and windows borders - off(0) on(1)
 [sRegistry_ColorPrevalence]
 Measure=Registry
 RegHKey=HKEY_CURRENT_USER
@@ -215,7 +215,7 @@ Measure=Script
 ScriptFile=Script.lua
 Disabled=1
 
-; Show accent color on title bars and windows borders - off(0) on(1)
+;; Show accent color on title bars and windows borders - off(0) on(1)
 [sRegistry_ColorPrevalence]
 Measure=Registry
 RegHKey=HKEY_CURRENT_USER
