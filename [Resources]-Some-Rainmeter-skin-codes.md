@@ -57,13 +57,13 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 
 </details>
 
-<p><br></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/4c62a414c18a3857308a6c296030a688aa4847f5/m/arrow_up.svg" /></a></p>
 
 ## Context menus
 Skin: Custom context menus for skin and meters. It can have sub-menus.  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/menudemo.gif)  
 
-Download: [MenusDemo.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-03-18/MenusDemo.zip) (2 KB, GitHub)
+Download: [MenusDemo.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-03-18/MenusDemo.zip) (2 KB, GitHub.com)
 <details><summary>Code</summary>
 
 <p><br></p>
@@ -178,7 +178,7 @@ SRC_FILE=
 <p><br></p>
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/menudemo.2022-03-18.gif)  
-Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-03-18-example/MenusDemo.2022-03-18.zip) (5KB, GitHub)  
+Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-03-18-example/MenusDemo.2022-03-18.zip) (5 KB, GitHub.com)  
 
 </details>
 
@@ -187,7 +187,218 @@ Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmete
 > [ContextTitle](https://docs.rainmeter.net/manual/skins/rainmeter-section/#ContextTitle), [!SkinCustomMenu](https://docs.rainmeter.net/manual/bangs/#SkinCustomMenu), [!SetVariable](https://docs.rainmeter.net/manual/bangs/#SetVariable), [!WriteKeyValue](https://docs.rainmeter.net/manual/bangs/#WriteKeyValue), [RightMouseUpAction](https://docs.rainmeter.net/manual/mouse-actions/#RightMouseUpAction), [@Include option](https://docs.rainmeter.net/manual/skins/include-option/), [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/)  
 > [#CURRENTCONFIG#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTCONFIG), [#CURRENTFILE#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTFILE), [#CURRENTSECTION#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTSECTION), [#ROOTCONFIG#](https://docs.rainmeter.net/manual/variables/built-in-variables/#ROOTCONFIG), [#ROOTCONFIGPATH#](https://docs.rainmeter.net/manual/variables/built-in-variables/#ROOTCONFIGPATH), [#SKINSPATH#](https://docs.rainmeter.net/manual/variables/built-in-variables/#SKINSPATH) - [Built-In Variables](https://docs.rainmeter.net/manual/variables/built-in-variables/)  
 
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/4c62a414c18a3857308a6c296030a688aa4847f5/m/arrow_up.svg" /></a></p>
+
+## Resize by dragging  
+Skin: Resize the picture by mouse dragging  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/imageview_resizing.gif)  
+Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/latest/download/Demo.ImageViewer.rmskin) (286 KB, GitHub.com)  
+
+<details><summary>Code</summary>
+
 <p><br></p>
+
+**Skin.ini**  
+
+```ini
+[Variables]
+
+;; Scale factor
+$=1.0
+
+PATH_TO_IMAGE_FILE=#CURRENTPATH#DownloadFile\nasa.jpg
+IMAGEVIEW_W_CURRENT=200
+IMAGEVIEW_H_CURRENT=100
+
+;;
+;; # Temporary Variables
+;;
+;; ANCHOR, HW_RATIO
+;; MOUSE_X_FROM, MOUSE_X_FROM, MOUSE_X_TO, MOUSE_Y_TO
+;; SKIN_X_PREVIOUS, SKIN_Y_PREVIOUS, IMAGEVIEW_W_PREVIOUS, IMAGEVIEW_H_PREVIOUS
+;;
+ACTM=[!SetOption ImageView DynamicVariables 0][!ShowMeterGroup gBackground][!ShowMeterGroup gGrip][!CommandMeasure sScript "background_update()"][!Redraw]
+ACTN=[!SetOption ImageView DynamicVariables 1][!HideMeterGroup gBackground][!HideMeterGroup gGrip]
+
+[Metadata]
+Name=Template Image Viewer
+Author=https://github.com/nek7u
+Version=2022-11-11
+License=https://creativecommons.org/licenses/by-nc-sa/4.0/
+Information=Demo Image Viewer - resize by dragging
+
+[Rainmeter]
+Update=-1
+;DefaultUpdateDivider=-1
+AccurateText=1
+DefaultKeepOnScreen=0
+DefaultSnapEdges=0
+MouseActionCursor=0
+OnRefreshAction=[!KeepOnScreen 0][!EnableMeasureGroup gAction]
+
+[sScript]
+Measure=Script
+ScriptFile=#@#Scripts\misc.lua
+Disabled=1
+
+;; Aspect ratio is preserved.
+;; Resizing behavior is the same as `picture in picture` window of a chrome web browser.
+[aMouseDragging]
+Measure=String
+DynamicVariables=1
+Group=gAction
+IfConditionMode=1
+;; -4=bottom left | width = height / HW_RATIO
+IfCondition=-4=#ANCHOR#
+IfTrueAction=[!SetVariable IMAGEVIEW_W_CURRENT (Round(Clamp((#IMAGEVIEW_H_PREVIOUS#+[#MOUSE_Y_FROM]-[#MOUSE_Y_TO]),(64*#$#),(2*#VSCREENAREAHEIGHT#))/#HW_RATIO#))][!UpdateMeter ImageView][!Redraw][!Move #CURRENTCONFIGX# (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
+;; -1=top left | width = height / HW_RATIO
+IfCondition2=-1=#ANCHOR#
+IfTrueAction2=[!SetVariable IMAGEVIEW_W_CURRENT (Round(Clamp(#IMAGEVIEW_H_PREVIOUS#-[#MOUSE_Y_FROM]+[#MOUSE_Y_TO],(64*#$#),(2*#VSCREENAREAHEIGHT#))/#HW_RATIO#))][!UpdateMeter ImageView][!Redraw]
+;; 1=top left | width
+IfCondition3=1=#ANCHOR#
+IfTrueAction3=[!SetVariable IMAGEVIEW_W_CURRENT (Clamp(#IMAGEVIEW_W_PREVIOUS#-[#MOUSE_X_FROM]+[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))][!UpdateMeter ImageView][!Redraw]
+;; 2=top right | width
+IfCondition4=2=#ANCHOR#
+IfTrueAction4=[!SetVariable IMAGEVIEW_W_CURRENT (Clamp(#IMAGEVIEW_W_PREVIOUS#+[#MOUSE_X_FROM]-[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))][!UpdateMeter ImageView][!Redraw][!Move (#SKIN_X_PREVIOUS#+#IMAGEVIEW_W_PREVIOUS#-[ImageView:W]) #CURRENTCONFIGY#]
+;; 3=bottom right | width
+IfCondition5=3=#ANCHOR#
+IfTrueAction5=[!SetVariable IMAGEVIEW_W_CURRENT (Clamp(#IMAGEVIEW_W_PREVIOUS#+[#MOUSE_X_FROM]-[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))][!UpdateMeter ImageView][!Redraw][!Move (#SKIN_X_PREVIOUS#+#IMAGEVIEW_W_PREVIOUS#-[ImageView:W]) (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
+;; 4=bottom left | width
+IfCondition6=4=#ANCHOR#
+IfTrueAction6=[!SetVariable IMAGEVIEW_W_CURRENT (Clamp(#IMAGEVIEW_W_PREVIOUS#-[#MOUSE_X_FROM]+[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))][!UpdateMeter ImageView][!Redraw][!Move #CURRENTCONFIGX# (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
+Disabled=1
+
+;; Mouse.dll by NighthawkSLO | https://github.com/NighthawkSLO/Mouse.dll/wiki/Documentation
+[pMouse]
+Measure=Plugin
+Plugin=Mouse
+RelativeToSkin=0
+RequireDragging=1
+LeftMouseDragAction=[!SetVariable MOUSE_X_TO $MouseX$][!SetVariable MOUSE_Y_TO $MouseY$][!UpdateMeasure aMouseDragging]
+LeftMouseUpAction=[!CommandMeasure #CURRENTSECTION# "Stop"][!WriteKeyValue Variables IMAGEVIEW_W_CURRENT [#IMAGEVIEW_W_CURRENT]][!WriteKeyValue Variables IMAGEVIEW_H_CURRENT ([&sScript:get_image_height()])]#ACTM#
+
+[Background]
+Meter=Image
+X=(10*#$#)
+Y=(10*#$#)
+W=#IMAGEVIEW_W_CURRENT#
+H=#IMAGEVIEW_H_CURRENT#
+SolidColor=111111
+Group=gBackground
+
+[ImageView]
+Meter=Image
+X=(10*#$#)
+Y=(10*#$#)
+W=#IMAGEVIEW_W_CURRENT#
+ImageName=#PATH_TO_IMAGE_FILE#
+PreserveAspectRatio=1
+
+[tGrip]
+Group=gGrip
+MouseActionCursor=1
+SolidColor=00000001
+;SolidColor=FFFF004D
+[GripLeft]
+Meter=Image
+MeterStyle=tGrip
+X=0
+Y=(10*#$#)
+W=(10*#$#)
+H=#IMAGEVIEW_H_CURRENT#
+MouseActionCursorName=aero_ew.cur
+LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 3][!SetVariable SKIN_X_PREVIOUS [#CURRENTCONFIGX]][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+[GripTop]
+Meter=Image
+MeterStyle=tGrip
+X=(10*#$#)
+Y=0
+W=#IMAGEVIEW_W_CURRENT#
+H=(10*#$#)
+MouseActionCursorName=aero_ns.cur
+LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR -4][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_Y_FROM ([#CURRENTCONFIGY]+[#CURRENTSECTION#:Y]+$MouseY$)][!CommandMeasure pMouse "Start"]
+[GripRight]
+Meter=Image
+MeterStyle=tGrip
+X=(10*#$#+#IMAGEVIEW_W_CURRENT#)
+Y=(10*#$#)
+W=(10*#$#)
+H=#IMAGEVIEW_H_CURRENT#
+MouseActionCursorName=aero_ew.cur
+LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 1][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+[GripBottom]
+Meter=Image
+MeterStyle=tGrip
+X=(10*#$#)
+Y=(10*#$#+#IMAGEVIEW_H_CURRENT#)
+W=#IMAGEVIEW_W_CURRENT#
+H=(10*#$#)
+MouseActionCursorName=aero_ns.cur
+LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR -1][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_Y_FROM ([#CURRENTCONFIGY]+[#CURRENTSECTION#:Y]+$MouseY$)][!CommandMeasure pMouse "Start"]
+[GripTopLeft]
+Meter=Image
+MeterStyle=tGrip
+X=0
+Y=0
+W=(10*#$#*2)
+H=(10*#$#*2)
+MouseActionCursorName=aero_nwse.cur
+LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 3][!SetVariable SKIN_X_PREVIOUS [#CURRENTCONFIGX]][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+[GripTopRight]
+Meter=Image
+MeterStyle=tGrip
+X=(10*#$#+#IMAGEVIEW_W_CURRENT#)
+Y=0
+W=(10*#$#)
+H=(10*#$#)
+MouseActionCursorName=aero_nesw.cur
+LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 4][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+[GripBottomLeft]
+Meter=Image
+MeterStyle=tGrip
+X=0
+Y=#IMAGEVIEW_H_CURRENT#
+W=(10*#$#*2)
+H=(10*#$#*2)
+MouseActionCursorName=aero_nesw.cur
+LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 2][!SetVariable SKIN_X_PREVIOUS [#CURRENTCONFIGX]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+[GripBottomRight]
+Meter=Image
+MeterStyle=tGrip
+X=#IMAGEVIEW_W_CURRENT#
+Y=#IMAGEVIEW_H_CURRENT#
+W=(10*#$#*2)
+H=(10*#$#*2)
+MouseActionCursorName=aero_nwse.cur
+LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 1][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+```
+
+**misc.lua**  
+
+```lua
+function Initialize()
+	-- Global Variables
+	IV = SKIN:GetMeter('ImageView')
+end
+
+function get_image_height()
+	return IV:GetH()
+end
+
+function background_update()
+	local ivh = IV:GetH()
+	if 0<ivh then
+		SKIN:Bang('!SetVariable', 'IMAGEVIEW_H_CURRENT', ivh)
+		SKIN:Bang('!SetOptionGroup', 'gBackground', 'DynamicVariables', 0)
+		SKIN:Bang('!UpdateMeterGroup', 'gBackground')
+		SKIN:Bang('!SetOptionGroup', 'gGrip', 'DynamicVariables', 0)
+		SKIN:Bang('!UpdateMeterGroup', 'gGrip')		
+	end
+end
+```
+</details>
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/4c62a414c18a3857308a6c296030a688aa4847f5/m/arrow_up.svg" /></a></p>
 
 ## Vertical scroll bar
 Skin: Displays HTTP response headers and response body. Testing a capability of RunCommand Plugin + curl.exe.  
@@ -205,7 +416,7 @@ Skin: Displays HTTP response headers and response body. Testing a capability of 
 
 <p><br></p>
 
-[RunCommand+curl_20210308.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210308/RunCommand+curl_20210308.rmskin)  (120 KB, github.com)  
+[RunCommand+curl_20210308.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/20210308/RunCommand+curl_20210308.rmskin)  (120 KB, GitHub.com)  
 SHA256 `a78ecceb5bc5c9ed2ab06fba6793472600217a781960bddc8b9ff7990fe29fd8`
 
 </details>
@@ -521,3 +732,5 @@ end
 ```
 
 </details>
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/4c62a414c18a3857308a6c296030a688aa4847f5/m/arrow_up.svg" /></a></p>
