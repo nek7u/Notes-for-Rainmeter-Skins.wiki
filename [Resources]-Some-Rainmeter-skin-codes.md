@@ -221,7 +221,7 @@ ACTM=[!SetOption ImageView DynamicVariables 0][!ShowMeterGroup gBackground][!Sho
 ACTN=[!SetOption ImageView DynamicVariables 1][!HideMeterGroup gBackground][!HideMeterGroup gGrip]
 
 [Metadata]
-Name=Template Image Viewer
+Name=Demo Image Viewer
 Author=https://github.com/nek7u
 Version=2022-11-11
 License=https://creativecommons.org/licenses/by-nc-sa/4.0/
