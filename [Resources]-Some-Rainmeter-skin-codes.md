@@ -192,7 +192,7 @@ Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmete
 ## Resize by dragging  
 Skin: Resize the picture by mouse dragging  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/imageview_resizing.gif)  
-Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/latest/download/Demo.ImageViewer.rmskin) (286 KB, GitHub.com)  
+Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-11-11/Demo.ImageViewer.rmskin) (286 KB, GitHub.com)  
 
 <details><summary>Code</summary>
 
