@@ -1,6 +1,6 @@
 Rainmeter is implementing Lua 5.1.
 
-
+* [Lua Basics Tutorial](https://www.tutorialspoint.com/lua/lua_overview.htm)
 * [Tutorial Directory](http://lua-users.org/wiki/TutorialDirectory)
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
