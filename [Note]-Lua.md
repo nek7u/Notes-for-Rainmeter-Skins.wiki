@@ -14,6 +14,7 @@ Rainmeter is implementing Lua 5.1.
 * [lua](https://stackoverflow.com/questions/tagged/lua)  - Stack Overflow
 * [lua-table](https://stackoverflow.com/questions/tagged/lua-table)  - Stack Overflow
 * [lua-patterns](https://stackoverflow.com/questions/tagged/lua-patterns)  - Stack Overflow
+* [Lua Scripting](https://forum.rainmeter.net/viewforum.php?f=99) - Rainmeter Forums
 
 **Code search**
 * [Sample Code](http://lua-users.org/wiki/SampleCode)
