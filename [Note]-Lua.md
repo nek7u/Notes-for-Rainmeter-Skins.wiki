@@ -1,5 +1,10 @@
 Rainmeter is implementing Lua 5.1.
 
+
+* [Tutorial Directory](http://lua-users.org/wiki/TutorialDirectory)
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
 String pattern matching, string.find, string.match, string.gmatch, string.gsub
 |exp|description|characters|
 |:-:|:-|:-|
@@ -17,3 +22,5 @@ String pattern matching, string.find, string.match, string.gmatch, string.gsub
 
 `%A` any non-letter.  
 To make `^$()%.[]*+-?` literal use `%` like `%^`.
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
