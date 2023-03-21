@@ -24,7 +24,7 @@ Rainmeter is implementing Lua 5.1.
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
 [Pattern Match Functions](https://fhug.org.uk/kb/kb-article/understanding-lua-patterns/#ftoc-heading-2)  
-String pattern matching, string.find, string.match, string.gmatch, string.gsub
+string.find, string.match, string.gmatch, string.gsub
 |exp|description|characters|
 |:-:|:-|:-|
 |`.`|any character||
