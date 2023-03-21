@@ -15,4 +15,5 @@ String pattern matching, string.find, string.match, string.gmatch, string.gsub
 |`%x`|any hexadecimal digit||
 |`%z`|the byte value zero||
 
+`%A` any non-letter.  
 To make `^$()%.[]*+-?` literal use `%` like `%^`.
