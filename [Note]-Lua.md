@@ -10,17 +10,16 @@ Rainmeter is implementing Lua 5.1.
 * [LuaDirectory](http://lua-users.org/wiki/LuaDirectory) 
 * [Date and Time Format](https://www.lua.org/pil/22.1.html) 
 
-**Q&A**
-* [lua](https://stackoverflow.com/questions/tagged/lua)  - Stack Overflow
-* [lua-table](https://stackoverflow.com/questions/tagged/lua-table)  - Stack Overflow
-* [lua-patterns](https://stackoverflow.com/questions/tagged/lua-patterns)  - Stack Overflow
-* [Lua Scripting](https://forum.rainmeter.net/viewforum.php?f=99) - Rainmeter Forums
-
 **Code search**
 * [Sample Code](http://lua-users.org/wiki/SampleCode)
 * [Lua](https://gist.github.com/search?q=language%3ALua) - GitHub Gist
 * [time - search](https://gist.github.com/search?l=Lua&q=time) - GitHub Gist
 
+**Q&A**
+* [lua](https://stackoverflow.com/questions/tagged/lua)  - Stack Overflow
+* [lua-table](https://stackoverflow.com/questions/tagged/lua-table)  - Stack Overflow
+* [lua-patterns](https://stackoverflow.com/questions/tagged/lua-patterns)  - Stack Overflow
+* [Lua Scripting](https://forum.rainmeter.net/viewforum.php?f=99) - Rainmeter Forums
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
