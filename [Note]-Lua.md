@@ -9,12 +9,15 @@ Rainmeter is implementing Lua 5.1.
 * [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)  
 * [LuaDirectory](http://lua-users.org/wiki/LuaDirectory) 
 * [Date and Time Format](https://www.lua.org/pil/22.1.html) 
-* [Lua Quick Reference (PDF)](https://github.com/nek7u/Notes-for-Rainmeter-Skins/raw/main/m/Lua/luarefv51.pdf)
+* [Lua 5.1 Quick Reference (PDF)](https://github.com/nek7u/Notes-for-Rainmeter-Skins/raw/main/m/Lua/luarefv51.pdf)
 
-**Code search**
+**Code Search**
 * [Sample Code](http://lua-users.org/wiki/SampleCode)
 * [Lua](https://gist.github.com/search?q=language%3ALua) - GitHub Gist
 * [time - search](https://gist.github.com/search?l=Lua&q=time) - GitHub Gist
+
+**Code Optimization**
+* [Lua Performance](https://springrts.com/wiki/Lua_Performance)
 
 **Q&A**
 * [lua](https://stackoverflow.com/questions/tagged/lua)  - Stack Overflow
