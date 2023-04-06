@@ -6,13 +6,13 @@ RegExp=^[\s\S]*$
 ```
 
 ### `.*` and `.+` are greedy by default.
-Test string `ABCDE` by <https://regex101.com/>  
+Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by <https://regex101.com/>  
 |RegExp|-|match|steps|
 |:--|:--:|:--|:--:|
-|`.*`|greedy|`ABCDE`|2|
+|`.*`|greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|2|
 |`.*?`|ungreedy||2|
 |`(?U).*`|ungreedy||3|
-|`(?U).*?`|greedy|`ABCDE`|3|
+|`(?U).*?`|greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|3|
 
 > **a\***: Zero or more of a  
 > **a+**: One or more of a  
