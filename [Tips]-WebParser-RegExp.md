@@ -14,6 +14,11 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by <https://regex101.com/>
 |`(?U).*`|ungreedy||3|
 |`(?U).*?`|greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|3|
 
+|RegExp|-|match|steps|
+|:--|:--:|:--|:--:|
+|`(?siU)^.*$`|ungreedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|31|
+|`(?si)^.*$`|greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|5|
+
 > **a\***: Zero or more of a  
 > **a+**: One or more of a  
 > **U** modifier: Ungreedy. The match becomes lazy by default. Now a ? following a quantifier makes it greedy  
