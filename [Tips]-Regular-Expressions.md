@@ -12,7 +12,7 @@
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**Testing and Debugging using [regex101](https://regex101.com)**  
+**Testing and Debugging a Regular Expression**  
 <details><summary><a target="_blank" href="https://regex101.com" rel="noopener">regex101</a> settings example</summary>
 
 <br><br>
