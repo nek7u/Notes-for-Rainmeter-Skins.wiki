@@ -12,7 +12,7 @@
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**Testing and Debugging a Regular Expression**  
+#### Testing a Regular Expression
 <details><summary><a target="_blank" href="https://regex101.com" rel="noopener">regex101</a> settings example</summary>
 
 <br><br>
@@ -20,6 +20,7 @@
 
 </details>
 
+**Settings**
 * WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/#RegExp) option<br>
 regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `none`
 * Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option<br>
@@ -29,6 +30,16 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `none`
 * String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inline/#InlinePattern) option<br>
 regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global`
 
+**Tips**  
+* Steps: Smaller numbers are fast and low cost for parsing.<br><br>
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point1.png)  
+* [regex101](https://regex101.com) - **Regex Debugger** at the bottom left of the page is useful to learn and improve a regexp.<br><br>
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point2.png)  
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
+#### Examples
 
+
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
