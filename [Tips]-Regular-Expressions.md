@@ -1,0 +1,34 @@
+**Resources**  
+* [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
+* Online testing tool [regex101](https://regex101.com)
+* [Regular-Expressions.info](https://www.regular-expressions.info)
+* Perl Compatible Regular Expressions ([PCRE](https://www.pcre.org/))
+* [はじめての正規表現とベストプラクティス](https://techracho.bpsinc.jp/hachi8833/2020_11_12/62948)
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+**Regular Expressions in Rainmeter**
+* **PCRE** [8.37](http://www.rexegg.com/pcre-doc/08.37/) (2015-04-28) - ([pcre.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/pcre.h), [config.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/config.h) **not PCRE2**)
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+**Testing and Debugging using [regex101](https://regex101.com)**  
+<details><summary>regex101 settings example</summary>
+
+<br><br>
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.webparser.regexp.png)
+
+</details>
+
+* WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/#RegExp) option<br>
+regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `none`
+* Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option<br>
+regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Substitution` REGEX FLAGS `global`
+* Measure [IfMatch](https://docs.rainmeter.net/manual/measures/general-options/ifmatchactions/#IfMatch) option<br>
+regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `none`
+* String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inline/#InlinePattern) option<br>
+regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global`
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+
