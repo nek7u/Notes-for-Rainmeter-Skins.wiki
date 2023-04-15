@@ -12,7 +12,7 @@
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-#### Testing
+### Testing
 <details><summary><a target="_blank" href="https://regex101.com" rel="noopener">regex101</a> settings example</summary>
 
 <br><br>
@@ -38,7 +38,7 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-#### Examples
+### Examples
 
 
 
