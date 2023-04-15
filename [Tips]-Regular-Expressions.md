@@ -13,7 +13,7 @@
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
 **Testing and Debugging using [regex101](https://regex101.com)**  
-<details><summary>regex101 settings example</summary>
+<details><summary><a href="https://regex101.com" target="_blank" rel="noopener">regex101</a> settings example</summary>
 
 <br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.webparser.regexp.png)
