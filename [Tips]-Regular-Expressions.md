@@ -34,7 +34,7 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global
 * Steps: Smaller numbers are fast and low cost for parsing.<br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point1.png)  
 
-* [regex101](https://regex101.com) - **Regex Debugger** at the bottom left of the page is useful to learn and improve a regexp.<br><br>
+* [regex101](https://regex101.com) - **Regex Debugger** at the bottom left of the page is useful to learn and improve a regex.<br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point2.png)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
