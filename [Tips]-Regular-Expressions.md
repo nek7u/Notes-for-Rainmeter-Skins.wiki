@@ -87,7 +87,7 @@ FinishAction=[!UpdateMeasure aWebParserFinish]
 > RegExp=^[\s\S]*$
 > ```
 
-> ❗ The following regex `(?siU)^(.*)$` is **NOT** a good expression for parsing. It cost high (need more steps) to parse.
+> ⁉️ The following regex `(?siU)^(.*)$` is **NOT** a good expression for parsing. It cost high (need more steps) to parse.
 > ```ini
 > [sWebParser]
 > Measure=WebParser
@@ -130,7 +130,7 @@ Substitute=
 > Substitute="(?s)^\s+":"", "(?s)^(.*\S)\s+$":"\1"
 > ```
 
-> ❗ **92** steps. This expression is simple and looks good, but it cost high, especially a part of `\s+$`.
+> ⁉️ **92** steps. This expression is simple and looks good, but it cost high, especially a part of `\s+$`.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="(?:^\s+|\s+$)":""
