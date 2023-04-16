@@ -86,6 +86,9 @@ FinishAction=[!UpdateMeasure aWebParserFinish]
 > ```ini
 > RegExp=^[\s\S]*$
 > ```
+> ```ini
+> RegExp=(?s)^.*$
+> ```
 
 > ⁉️ The following regex `(?siU)^(.*)$` is **NOT** a good expression for parsing. It costs high (need more steps) to parse.
 > ```ini
