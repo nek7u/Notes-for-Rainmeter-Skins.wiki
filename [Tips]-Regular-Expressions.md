@@ -30,12 +30,33 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Substitution` REGEX FLAGS 
 * String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inline/#InlinePattern) option<br>
 regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global`
 
-**Tips**  
-* Steps: Smaller numbers are fast and low cost for parsing.<br><br>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+### Tips
+
+**Steps: Smaller numbers are fast and low cost for parsing.**<br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point1.png)  
 
-* [regex101](https://regex101.com) - **Regex Debugger** at the bottom left of the page is useful to learn and improve a regex.<br><br>
+[regex101](https://regex101.com) - **Regex Debugger** at the bottom left of the page is useful to learn and improve a regex.<br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point2.png)  
+
+**`.*` and `.+` are greedy by default.**<br><br>
+Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://regex101.com/)<br>
+
+|RegExp|-|match|steps|
+|:--|:--:|:--|:--:|
+|`.*`|greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|2|
+|`.*?`|ungreedy||2|
+|`(?U).*`|ungreedy||3|
+|`(?U).*?`|greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|3|
+
+> `U` modifier: Ungreedy. The match becomes lazy by default. Now a ? following a quantifier makes it greedy
+
+<br>
+
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/greedy-ungreedy.gif)  
+> 💡 In general, regular expression engine is parsing from the beginning of the contents.  
+> As you can see if expression is **greedy**, regex engine is parsing from the end of the contents.
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
@@ -63,7 +84,7 @@ FinishAction=[!UpdateMeasure aWebParserFinish]
 > RegExp=^[\s\S]*$
 > ```
 
-> 💡 The following regex `(?siU)^(.*)$` is not a good expression for parsing. It cost high (need more steps) to parse.
+> 💡 The following regex `(?siU)^(.*)$` is **NOT** a good expression for parsing. It cost high (need more steps) to parse.
 > ```ini
 > [sWebParser]
 > Measure=WebParser
@@ -100,7 +121,7 @@ String=String=#CRLF##CRLF#    ABCDEFGHIJKLMNOPQRSTUVWXYZ    #CRLF##CRLF#
 RegExpSubstitute=1
 Substitute=
 ```
-> ✔️ **6+18** steps. Trim start of the contents then trim end of contents.
+> ✔️ **6+18** steps. Trim the beginning of the contents then trim end of the contents.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="(?s)^\s+":"", "(?s)^(.*\S)\s+$":"\1"
