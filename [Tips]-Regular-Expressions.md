@@ -160,6 +160,11 @@ Substitute=
 > Substitute="(?:^\s+|\s+$)":""
 > ```
 
+> ⁉️ **87** steps. This expression is simple and looks good, but it costs high, especially a part of `(.*?)` - Ungreedy.
+> ```ini
+> RegExpSubstitute=1
+> Substitute="^\s*(.*?)\s*$":""
+> ```
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
