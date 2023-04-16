@@ -3,7 +3,7 @@
 * Online testing tool [https://regex101.com](https://regex101.com)
 * [Regular-Expressions.info](https://www.regular-expressions.info)
 * Perl Compatible Regular Expressions ([PCRE](https://www.pcre.org/))
-* [はじめての正規表現とベストプラクティス](https://techracho.bpsinc.jp/hachi8833/2020_11_12/62948)
+* [はじめての正規表現とベストプラクティス](https://techracho.bpsinc.jp/hachi8833/2020_11_12/62948) (Japanese)
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
