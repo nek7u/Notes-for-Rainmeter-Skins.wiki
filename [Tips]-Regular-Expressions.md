@@ -56,7 +56,7 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/greedy-ungreedy.gif)  
 > 💡 In general, regular expression engine is parsing from the beginning of the contents.  
-> As you can see if expression is **greedy**, regex engine is parsing from the end of the contents.
+> As you can see if the expression is **greedy**, regex engine is parsing from the end of the contents.
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
