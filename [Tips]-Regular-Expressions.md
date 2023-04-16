@@ -98,10 +98,10 @@ FinishAction=[!UpdateMeasure aWebParserFinish]
 >
 > Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ`<br>
 >
-> |RegEx|-|match|steps|
-> |:--|:--:|:--|:--:|
-> |`^[\s\S]*$`|greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|**4**|
-> |`(?siU)^(.*)$`|ungreedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|**59** ⁉️|
+> |RegEx|match|steps|
+> |:--|:--|:--:|
+> |`^[\s\S]*$`|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|**4**|
+> |`(?siU)^(.*)$`|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|**59** ⁉️|
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
