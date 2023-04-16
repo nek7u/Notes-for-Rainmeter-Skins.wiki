@@ -100,8 +100,8 @@ FinishAction=[!UpdateMeasure aWebParserFinish]
 >
 > |Regex|Match|Steps|Description
 > |:--|:--|:--:|:--|
-> |`^[\s\S]*$`|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|**4**|The number of steps is NOT affected by character count.|
-> |`(?siU)^(.*)$`|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|**59** ⁉️|The number of steps is affected by character count.|
+> |`^[\s\S]*$`|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|**4**|The number of steps<br> is NOT affected by character count.|
+> |`(?siU)^(.*)$`|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|**59** ⁉️|The number of steps<br> is affected by character count.|
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
