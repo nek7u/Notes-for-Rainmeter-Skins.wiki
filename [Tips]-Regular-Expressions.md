@@ -148,12 +148,17 @@ Substitute=
 > Substitute="^\s+|(?s)(.*\S)\s*$":"\1"
 > ```
 
+> ⁉️ **4+30** steps. The expression `\s+$` costs high (30 steps), because regex engine parse at the beginning of the string. See also Greedy/Ungreedy animation above of this page.
+> ```ini
+> RegExpSubstitute=1
+> Substitute="^\s+":"", "\s+$":""
+> ```
+
 > ⁉️ **92** steps. This expression is simple and looks good, but it costs high, especially a part of `\s+$`.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="(?:^\s+|\s+$)":""
 > ```
-
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
