@@ -116,7 +116,7 @@ IfMatch=(?:Sat|Sun)
 IfMatchAction=[!SetOption DayofWeek FontWeight "600"][!UpdateMeter DayofWeek]
 ```
 -->
-**2. Trim - remove whitespaces and new line characters etc.**
+**2. Trim - remove whitespaces, new line characters and etc.**
 
 **From:**<br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples01.png)  
