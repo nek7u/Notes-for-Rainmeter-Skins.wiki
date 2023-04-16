@@ -1,6 +1,6 @@
 **Resources**  
 * [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
-* Online testing tool [regex101](https://regex101.com)
+* Online testing tool [https://regex101.com](https://regex101.com)
 * [Regular-Expressions.info](https://www.regular-expressions.info)
 * Perl Compatible Regular Expressions ([PCRE](https://www.pcre.org/))
 * [はじめての正規表現とベストプラクティス](https://techracho.bpsinc.jp/hachi8833/2020_11_12/62948)
