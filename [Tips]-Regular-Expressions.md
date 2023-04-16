@@ -41,6 +41,9 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global
 
 ### Examples
 
+
+**1. Getting remote contents by WebParser measure**  
+
 ```ini
 [sWebParser]
 Measure=WebParser
@@ -50,9 +53,67 @@ RegExp=^[\s\S]*$
 UserAgentDefault=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:112.0) Gecko/20100101 Firefox/112.0
 FinishAction=[!UpdateMeasure aWebParserFinish]
 ```
+> ✔️ **A part of contents**
+> ```ini
+> RegExp=(?siU)"title"[\t :]+"(.*)".*"url"[\t :]+"(.*)"
+> ```
 
-* All contents **RegExp=`^[\s\S]*$`**
-* A part of contents **RegExp=`(?siU)"title"[\t :]+"(.*)".*"url"[\t :]+"(.*)"`**
+> ✔️ **All contents**
+> ```ini
+> RegExp=^[\s\S]*$
+> ```
+
+> 💡 The following regex `(?siU)^(.*)$` is not a good expression for parsing. It cost high (need more steps) to parse.
+> ```ini
+> [sWebParser]
+> Measure=WebParser
+> URL=https://example.com
+> RegExp=(?siU)^(.*)$
+> StringIndex=1
+> ```
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+<!--
+**Measure IfMatch=`    `**
+
+```ini
+[sDayofWeek]
+Measure=Time
+Format=%a
+IfMatch=(?:Sat|Sun)
+IfMatchAction=[!SetOption DayofWeek FontWeight "600"][!UpdateMeter DayofWeek]
+```
+-->
+**2. Trim - remove whitespaces and new line characters**
+
+**From:**<br>
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples01.png)  
+**To:**<br>
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples02.png)  
+
+```ini
+[sContents]
+Measure=String
+String=String=#CRLF##CRLF#    ABCDEFGHIJKLMNOPQRSTUVWXYZ    #CRLF##CRLF#
+RegExpSubstitute=1
+Substitute=
+```
+> ✔️ **6+18** steps. Trim start of the contents then trim end of contents.
+> ```ini
+> RegExpSubstitute=1
+> Substitute="(?s)^\s+":"", "(?s)^(.*\S)\s+$":"\1"
+> ```
+
+> 💡 **92** steps. This expression is simple and looks good, but it cost high, especially a part of `\s+$`.
+> ```ini
+> RegExpSubstitute=1
+> Substitute="(?:^\s+|\s+$)":""
+> ```
+
+
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+
