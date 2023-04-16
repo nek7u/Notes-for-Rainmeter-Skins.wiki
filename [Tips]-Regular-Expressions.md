@@ -139,7 +139,7 @@ Substitute=
 > ✔️ **24** steps. Trim the beginning of the contents or trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
-> Substitute="^\s*|(?s)(.*\S)\s*$":"\1"
+> Substitute="^\s+|(?s)(.*\S)\s*$":"\1"
 > ```
 
 > ⁉️ **92** steps. This expression is simple and looks good, but it costs high, especially a part of `\s+$`.
