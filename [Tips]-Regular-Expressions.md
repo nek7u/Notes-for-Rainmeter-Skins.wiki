@@ -126,7 +126,7 @@ IfMatchAction=[!SetOption DayofWeek FontWeight "600"][!UpdateMeter DayofWeek]
 ```ini
 [sContents]
 Measure=String
-String=String=#CRLF##CRLF#    ABCDEFGHIJKLMNOPQRSTUVWXYZ    #CRLF##CRLF#
+String=#CRLF##CRLF#    ABCDEFGHIJKLMNOPQRSTUVWXYZ    #CRLF##CRLF#
 RegExpSubstitute=1
 Substitute=
 ```
