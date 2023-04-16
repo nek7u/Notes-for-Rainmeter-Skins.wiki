@@ -36,9 +36,12 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global
 
 **Steps: Smaller numbers are fast and low cost for parsing.**<br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point1.png)  
+<p><br></p>
 
 [regex101](https://regex101.com) - **Regex Debugger** at the bottom left of the page is useful to learn and improve a regex.<br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point2.png)  
+
+<p><br></p>
 
 **`.*` and `.+` are greedy by default.**<br><br>
 Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://regex101.com/)<br>
