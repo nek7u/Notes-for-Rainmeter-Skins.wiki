@@ -130,7 +130,7 @@ String=String=#CRLF##CRLF#    ABCDEFGHIJKLMNOPQRSTUVWXYZ    #CRLF##CRLF#
 RegExpSubstitute=1
 Substitute=
 ```
-> ✔️ **11+2** steps. Trim the beginning of the contents then trim the end of the contents.
+> ✔️ **11+2** steps. Trim the beginning of the contents then trim the end of the contents. by [stackoverflow](https://stackoverflow.com/a/184620)
 > ```ini
 > RegExpSubstitute=1
 > Substitute="^\s*(\S*\S)\s*$":"\1", "^\s+$":""
