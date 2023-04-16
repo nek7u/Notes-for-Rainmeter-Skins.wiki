@@ -41,6 +41,18 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global
 
 ### Examples
 
+```ini
+[sWebParser]
+Measure=WebParser
+URL=https://example.com
+Flags=Resync|NoCookies
+RegExp=^[\s\S]*$
+UserAgentDefault=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:112.0) Gecko/20100101 Firefox/112.0
+FinishAction=[!UpdateMeasure aWebParserFinish]
+```
+
+* All contents **RegExp=`^[\s\S]*$`**
+* A part of contents **RegExp=`(?siU)"title"[\t :]+"(.*)".*"url"[\t :]+"(.*)"`**
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
