@@ -130,10 +130,10 @@ String=String=#CRLF##CRLF#    ABCDEFGHIJKLMNOPQRSTUVWXYZ    #CRLF##CRLF#
 RegExpSubstitute=1
 Substitute=
 ```
-> ✔️ **6+18** steps. Trim the beginning of the contents then trim end of the contents.
+> ✔️ **4+18** steps. Trim the beginning of the contents then trim end of the contents.
 > ```ini
 > RegExpSubstitute=1
-> Substitute="(?s)^\s+":"", "(?s)^(.*\S)\s+$":"\1"
+> Substitute="^\s+":"", "(?s)^(.*\S)\s+$":"\1"
 > ```
 
 > ⁉️ **92** steps. This expression is simple and looks good, but it costs high, especially a part of `\s+$`.
