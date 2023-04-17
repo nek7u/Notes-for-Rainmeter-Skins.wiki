@@ -53,7 +53,7 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 |`(?U).+`|Ungreedy|`A`|3|
 |`(?U).+?`|Greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|3|
 
-> `U` modifier: Ungreedy. The match becomes lazy by default. Now a `?` following a quantifier makes it greedy  
+> `U` modifier: Ungreedy. The match becomes lazy by default. Now a `?` following a quantifier(`*` or `+`) makes it greedy  
 > 💡 If you don't know what `.` `*` `+` `?` means, see also [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 
 <br>
