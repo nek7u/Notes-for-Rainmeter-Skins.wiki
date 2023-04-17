@@ -53,13 +53,15 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 |`(?U).+`|Ungreedy|`A`|3|
 |`(?U).+?`|Greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|3|
 
-> `U` modifier: Ungreedy. The match becomes lazy by default. Now a ? following a quantifier makes it greedy
+> `U` modifier: Ungreedy. The match becomes lazy by default. Now a ? following a quantifier makes it greedy  
+> 💡 If you don't know what `.` `*` `+` `?` means, see also [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 
 <br>
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/greedy-ungreedy.gif)  
 > 💡 In general, regular expression engine is parsing from the beginning of the contents.  
-> As you can see if the expression is **greedy**, regex engine is parsing from the **END** of the contents.
+> As you can see if the expression is **greedy**, regex engine is parsing from the **END** of the contents.  
+> This means you can specify a direction of parsing to the regex engine. `from beginning to end` or `from end to beginning`
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
