@@ -46,7 +46,7 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global
 **`.*` and `.+` are greedy by default.**<br><br>
 Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://regex101.com/)<br>
 
-|RegEx|-|match|steps|
+|Regex|-|Match|Steps|
 |:--|:--:|:--|:--:|
 |`.+`|Greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|2|
 |`.+?`|Ungreedy|`A`|2|
