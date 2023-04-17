@@ -108,26 +108,15 @@ FinishAction=[!UpdateMeasure aWebParserFinish]
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-<!--
-**Measure IfMatch=`    `**
-
-```ini
-[sDayofWeek]
-Measure=Time
-Format=%a
-IfMatch=(?:Sat|Sun)
-IfMatchAction=[!SetOption DayofWeek FontWeight "600"][!UpdateMeter DayofWeek]
-```
--->
 **2. Trim - remove whitespaces, new line characters and etc.**
 
-![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples03.png)  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples02.png)  
 
 
 ```ini
 [sContents]
 Measure=String
-String=#CRLF#    #CRLF#  ABCDEFGHIJKLMNOPQRSTUVWXYZ  #CRLF#    #CRLF#
+String=#CRLF#    #CRLF#  ABCDEFGHIJKLM#CRLF#NOPQRSTUVWXYZ  #CRLF#    #CRLF#
 RegExpSubstitute=1
 Substitute=
 ```
