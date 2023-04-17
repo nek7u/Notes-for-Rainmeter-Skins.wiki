@@ -48,10 +48,10 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 
 |RegEx|-|match|steps|
 |:--|:--:|:--|:--:|
-|`.+`|greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|2|
-|`.+?`|ungreedy|`A`|2|
-|`(?U).+`|ungreedy|`A`|3|
-|`(?U).+?`|greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|3|
+|`.+`|Greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|2|
+|`.+?`|Ungreedy|`A`|2|
+|`(?U).+`|Ungreedy|`A`|3|
+|`(?U).+?`|Greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|3|
 
 > `U` modifier: Ungreedy. The match becomes lazy by default. Now a ? following a quantifier makes it greedy
 
