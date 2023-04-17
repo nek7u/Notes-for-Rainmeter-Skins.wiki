@@ -121,52 +121,38 @@ IfMatchAction=[!SetOption DayofWeek FontWeight "600"][!UpdateMeter DayofWeek]
 -->
 **2. Trim - remove whitespaces, new line characters and etc.**
 
-**From:**<br>
-![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples01.png)  
-**To:**<br>
-![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples02.png)  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples03.png)  
+
 
 ```ini
 [sContents]
 Measure=String
-String=#CRLF##CRLF#    ABCDEFGHIJKLMNOPQRSTUVWXYZ    #CRLF##CRLF#
+String=#CRLF#    #CRLF#  ABCDEFGHIJKLMNOPQRSTUVWXYZ  #CRLF#    #CRLF#
 RegExpSubstitute=1
 Substitute=
 ```
-> ✔️ **11+2** steps. Trim the beginning of the contents then trim the end of the contents. by [stackoverflow](https://stackoverflow.com/a/184620)
-> ```ini
-> RegExpSubstitute=1
-> Substitute="^\s*(\S*\S)\s*$":"\1", "^\s+$":""
-> ```
-
-> ✔️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents.
+> ✔️ **4+21** steps. Trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="^\s+":"", "(?s)^(.*\S)\s+$":"\1"
 > ```
 
-> ✔️ **24** steps. Trim the beginning of the contents or trim the end of the contents.
+> ✔️ **28** steps. Trim the beginning of the contents or trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="^\s+|(?s)(.*\S)\s*$":"\1"
 > ```
 
-> ⁉️ **4+30** steps. The expression `\s+$` costs high (30 steps), because regex engine parse at the beginning of the string. See also Greedy/Ungreedy animation above of this page.
+> ⁉️ **4+32** steps. The expression `\s+$` costs high (32 steps), because regex engine parse at the beginning of the string. See also Greedy/Ungreedy animation above of this page.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="^\s+":"", "\s+$":""
 > ```
 
-> ⁉️ **92** steps. This expression is simple and looks good, but it costs high, especially a part of `\s+$`.
+> ⁉️ **96** steps. This expression is simple and looks good, but it costs high, especially a part of `\s+$`.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="(?:^\s+|\s+$)":""
-> ```
-
-> ⁉️ **87** steps. This expression is simple and looks good, but it costs high, especially a part of `(.*?)` - Ungreedy.
-> ```ini
-> RegExpSubstitute=1
-> Substitute="^\s*(.*?)\s*$":""
 > ```
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
