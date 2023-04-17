@@ -59,9 +59,9 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 <br>
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/greedy-ungreedy.gif)  
-> 💡 In general, regular expression engine is parsing from the beginning of the contents.  
-> As you can see if the expression is **greedy**, regex engine is parsing from the **END** of the contents.  
-> This means you can specify a direction of parsing to the regex engine. `from beginning to end` or `from end to beginning`
+> 💡 Regular expression engine usually parse a string from left to right..  
+> As you can see if the expression is **greedy**, regex engine is parsing from **right** to left.  
+> This means you can specify a direction of parsing to the regex engine. `from left to right` (from the beginning to the end) or `from right to left` (from the end to the beginning)
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
