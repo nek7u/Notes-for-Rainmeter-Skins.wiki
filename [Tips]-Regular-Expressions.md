@@ -111,7 +111,7 @@ FinishAction=[!UpdateMeasure aWebParserFinish]
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**2. Trimming whitespace character from a string
+**2. Trimming whitespace character from a string**
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples02.png)  
 
