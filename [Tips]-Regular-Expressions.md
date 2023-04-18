@@ -82,7 +82,7 @@ FinishAction=[!UpdateMeasure aWebParserFinish]
 ```
 > ✔️ **A part of contents**
 > ```ini
-> RegExp=(?siU)"title"[\t :]+"(.*)".*"url"[\t :]+"(.*)"
+> RegExp=(?siU)"title"[\t :]+"[^"]*?".*"url"[\t :]+"[^"]*?"
 > ```
 
 > ✔️ **All contents**
@@ -111,7 +111,7 @@ FinishAction=[!UpdateMeasure aWebParserFinish]
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**2. Trimming a string - remove whitespaces, new line characters and etc.**
+**2. Trimming whitespace character from a string
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples02.png)  
 
