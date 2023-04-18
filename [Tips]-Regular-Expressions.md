@@ -2,6 +2,7 @@
 * [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 * Online testing tool [https://regex101.com](https://regex101.com)
 * [Regular-Expressions.info](https://www.regular-expressions.info)
+* [REXEGG](https://www.rexegg.com)
 * Perl Compatible Regular Expressions ([PCRE](https://www.pcre.org/))
 * [はじめての正規表現とベストプラクティス](https://techracho.bpsinc.jp/hachi8833/2020_11_12/62948) (Japanese)
 
@@ -54,7 +55,7 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 |`(?U).+?`|Greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|3|
 
 > `U` modifier: Ungreedy(Lazy). The match becomes lazy by default. Now a `?` following a quantifier makes it greedy  
-> 💡 If you don't know what `.` `*` `+` `?` means, see also [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
+> 💡 If you don't know what `.` `*` `+` `?` means, see also [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre), [Quantifier Cheat Sheet](https://www.rexegg.com/regex-quantifiers.html#cheat_sheet)  
 
 <br>
 
