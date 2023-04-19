@@ -80,6 +80,8 @@ RegExp=^[\s\S]*$
 UserAgentDefault=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:112.0) Gecko/20100101 Firefox/112.0
 FinishAction=[!UpdateMeasure aWebParserFinish]
 ```
+WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/#RegExp) option  
+
 > ✔️ **A part of contents**
 > ```ini
 > RegExp=(?siU)"title"[\t :]+"[^"]*".*"url"[\t :]+"[^"]*"
@@ -150,4 +152,39 @@ Substitute=
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
+**3. xxx**
 
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+**4. Match 1st and last line**
+
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples04.png)  
+
+```ini
+[Text]
+Meter=String
+AntiAlias=1
+FontColor=171717
+InlinePattern=\A.+
+InlineSetting=Color|DC2626
+InlinePattern2=^[^\n]+\z|^[\s\S]*\n\K.*\z
+InlineSetting2=Color|DC2626
+Text=Line1: ABCDEF#CRLF#Line2: GHIJKL#CRLF#Line3: MNOPQR#CRLF#Line4: STUVWX#CRLF#Line5: YZ
+```
+String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inline/#InlinePattern) option  
+
+> ✔️ **4** steps. Match 1st line.
+> ```ini
+> InlinePattern=\A.+
+> ```
+> `\A` Beginning of String  
+
+> ✔️ **34** steps. Match last line.
+> ```ini
+> InlinePattern=^[^\n]+\z|^[\s\S]*\n\K.*\z
+> ```
+> `\z` Very End of String `\K` Reset match  
+
+
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
