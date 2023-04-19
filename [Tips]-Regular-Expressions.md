@@ -128,8 +128,9 @@ Substitute=
 > RegExpSubstitute=1
 > Substitute="^\s+":"", "^[\s\S]*\S\K\s+$":""
 > ```
+> `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match
 
-> ✔️ **4+21** steps. Trim the beginning of the contents then trim the end of the contents.
+> ⁉️ **4+21** steps. `(.*\S)` capturing is not good for performance.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="^\s+":"", "(?s)^(.*\S)\s+$":"\1"
