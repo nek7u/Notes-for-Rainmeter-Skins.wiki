@@ -130,10 +130,10 @@ Substitute=
 > ```
 > `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match
 
-> ⁉️ **4+21** steps. `(.*\S)` capturing is not good for performance.
+> ⁉️ **4+21** steps. `([\s\S]*\S)` capturing is not good for performance.
 > ```ini
 > RegExpSubstitute=1
-> Substitute="^\s+":"", "(?s)^(.*\S)\s+$":"\1"
+> Substitute="^\s+":"", "^([\s\S]*\S)\s+$":"\1"
 > ```
 
 > ⁉️ **4+32** steps. The expression `\s+$` costs high (32 steps), because regex engine parse at the beginning of the string. See also Greedy/Ungreedy animation above of this page.
