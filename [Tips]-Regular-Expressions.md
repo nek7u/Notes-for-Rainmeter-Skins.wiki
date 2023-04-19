@@ -175,19 +175,19 @@ Text=Line1: ABCDEF#CRLF#Line2: GHIJKL#CRLF#Line3: MNOPQR#CRLF#Line4: STUVWX#CRLF
 ```
 String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inline/#InlinePattern) option  
 
-> ✔️ **4** steps. Match 1st line.
+> ✔️ **4** steps. Matching 1st line.
 > ```ini
 > InlinePattern=\A.+
 > ```
 > `\A` Beginning of String  
 
-> ✔️ **34** steps. Match last line.
+> ✔️ **34** steps. Matching last line.
 > ```ini
 > InlinePattern2=\A[^\n]+\z|\A[\s\S]*\n\K.*\z
 > ```
 > `\z` Very End of String `\K` Reset match  
 
-> ⁉️ **23** steps. Match last line. This expression is simple but regex engine parse from the beginning of the string. If there are tons of lines, it will take more time to parse.
+> ⁉️ **23** steps. Matching last line. This expression is simple but regex engine parse from the beginning of the string. If there are tons of lines, it will take more time to parse.
 > ```ini
 > InlinePattern=(?m)^.*\z
 > ```
