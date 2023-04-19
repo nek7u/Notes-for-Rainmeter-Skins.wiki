@@ -169,7 +169,7 @@ AntiAlias=1
 FontColor=171717
 InlinePattern=\A.+
 InlineSetting=Color|DC2626
-InlinePattern2=^[^\n]+\z|^[\s\S]*\n\K.*\z
+InlinePattern2=\A[^\n]+\z|\A[\s\S]*\n\K.*\z
 InlineSetting2=Color|DC2626
 Text=Line1: ABCDEF#CRLF#Line2: GHIJKL#CRLF#Line3: MNOPQR#CRLF#Line4: STUVWX#CRLF#Line5: YZ
 ```
@@ -183,7 +183,7 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 
 > ✔️ **34** steps. Match last line.
 > ```ini
-> InlinePattern=^[^\n]+\z|^[\s\S]*\n\K.*\z
+> InlinePattern2=\A[^\n]+\z|\A[\s\S]*\n\K.*\z
 > ```
 > `\z` Very End of String `\K` Reset match  
 
