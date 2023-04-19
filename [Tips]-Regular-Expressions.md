@@ -135,12 +135,6 @@ Substitute=
 > Substitute="^\s+":"", "(?s)^(.*\S)\s+$":"\1"
 > ```
 
-> ✔️ **28** steps. Trim the beginning of the contents or trim the end of the contents.
-> ```ini
-> RegExpSubstitute=1
-> Substitute="^\s+|(?s)(.*\S)\s*$":"\1"
-> ```
-
 > ⁉️ **4+32** steps. The expression `\s+$` costs high (32 steps), because regex engine parse at the beginning of the string. See also Greedy/Ungreedy animation above of this page.
 > ```ini
 > RegExpSubstitute=1
