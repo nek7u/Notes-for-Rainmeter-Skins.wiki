@@ -123,6 +123,12 @@ String=#CRLF#    #CRLF#  ABCDEFGHIJKLM#CRLF#NOPQRSTUVWXYZ  #CRLF#    #CRLF#
 RegExpSubstitute=1
 Substitute=
 ```
+> ✔️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents.
+> ```ini
+> RegExpSubstitute=1
+> Substitute="^\s+":"", "^[\s\S]*\S\K\s+$":""
+> ```
+
 > ✔️ **4+21** steps. Trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
