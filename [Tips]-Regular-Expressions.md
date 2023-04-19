@@ -125,6 +125,8 @@ String=#CRLF#    #CRLF#  ABCDEFGHIJKLM#CRLF#NOPQRSTUVWXYZ  #CRLF#    #CRLF#
 RegExpSubstitute=1
 Substitute=
 ```
+Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
+
 > ✔️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
@@ -185,6 +187,10 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 > ```
 > `\z` Very End of String `\K` Reset match  
 
-
+> ⁉️ **23** steps. Match last line. This expression is simple but regex engine parse from the beginning of the string. If there are tons of lines, it will take more time to parse.
+> ```ini
+> InlinePattern=(?m)^.*\z
+> ```
+> `(?m)` Multi line. Causes ^ and $ to match the begin/end of each line. `\z` Very End of String
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
