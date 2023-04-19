@@ -82,7 +82,7 @@ FinishAction=[!UpdateMeasure aWebParserFinish]
 ```
 > ✔️ **A part of contents**
 > ```ini
-> RegExp=(?siU)"title"[\t :]+"[^"]*?".*"url"[\t :]+"[^"]*?"
+> RegExp=(?siU)"title"[\t :]+"[^"]*".*"url"[\t :]+"[^"]*"
 > ```
 
 > ✔️ **All contents**
