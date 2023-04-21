@@ -49,10 +49,10 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 
 |Regex|-|Match|Steps|
 |:--|:--:|:--|:--:|
-|`.+`|Greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|2|
-|`.+?`|Ungreedy|`A`|2|
-|`(?U).+`|Ungreedy|`A`|3|
-|`(?U).+?`|Greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|3|
+|[`.+`](https://regex101.com/r/Ik9e03/1)|Greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|2|
+|[`.+?`](https://regex101.com/r/Cu6agd/1)|Ungreedy|`A`|2|
+|[`(?U).+`](https://regex101.com/r/yrCnZW/1)|Ungreedy|`A`|3|
+|[`(?U).+?`](https://regex101.com/r/QW726H/1)|Greedy|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|3|
 
 > `U` modifier: Ungreedy(Lazy). The match becomes lazy by default. Now a `?` following a quantifier makes it greedy  
 > 💡 If you don't know what `.` `*` `+` `?` means, see also [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre), [Quantifier Cheat Sheet](https://www.rexegg.com/regex-quantifiers.html#cheat_sheet)  
