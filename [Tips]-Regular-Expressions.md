@@ -164,14 +164,14 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 Measure=String
 String=#CRLF#  Line1: ABCDEF  #CRLF#  Line2: GHIJKL  #CRLF#  Line3: MNOPQR  #CRLF#  Line4: STUVWX  #CRLF#  Line5: YZ  #CRLF#
 RegExpSubstitute=1
-Substitute="(?m).*\S\K\s+":"[\10]", "^\s+":"", "^[\s\S]*\S\K\s+$":""
+Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "^[\s\S]*\S\K\s+\z":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
 > ✔️ **51+4+10** steps. Trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
-> Substitute="(?m).*\S\K\s+":"[\10]", "^\s+":"", "^[\s\S]*\S\K\s+$":""
+> Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "^[\s\S]*\S\K\s+\z":""
 > ```
 > `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
 > `[\10]` newline character. It is same as [`#CRLF#`](https://docs.rainmeter.net/manual/variables/built-in-variables/#CRLF). See also [Character Variables](https://docs.rainmeter.net/manual/variables/character-variables/) in Rainmeter  
