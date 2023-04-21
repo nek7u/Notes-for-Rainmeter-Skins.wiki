@@ -123,7 +123,7 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 Measure=String
 String=#CRLF#    #CRLF#  ABCDEFGHIJKLM#CRLF#NOPQRSTUVWXYZ  #CRLF#    #CRLF#
 RegExpSubstitute=1
-Substitute=
+Substitute="^\s+":"", "^[\s\S]*\S\K\s+$":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
@@ -154,7 +154,26 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**3. xxx**
+**3. Trimming whitespace character at each line**
+
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples03.png)  
+
+
+```ini
+[sContents]
+Measure=String
+String=#CRLF#  Line1: ABCDEF  #CRLF#  Line2: GHIJKL  #CRLF#  Line3: MNOPQR  #CRLF#  Line4: STUVWX  #CRLF#  Line5: YZ  #CRLF#
+RegExpSubstitute=1
+Substitute="(?m).*\S\K\s+":"\n", "^\s+":"", "^[\s\S]*\S\K\s+$":""
+```
+Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
+
+> ✔️ **51+4+10** steps. Trim the beginning of the contents then trim the end of the contents.
+> ```ini
+> RegExpSubstitute=1
+> Substitute="(?m).*\S\K\s+":"\n", "^\s+":"", "^[\s\S]*\S\K\s+$":""
+> ```
+> `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
