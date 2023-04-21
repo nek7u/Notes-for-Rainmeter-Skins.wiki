@@ -206,7 +206,7 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 > InlinePattern2=\A.+\z|\A[\s\S]*\n\K.+\z
 > ```
 > `\z` Very End of String `\K` Reset match  
-> 💡 On the Windows os, PCRE will treat `\n` as `\r\n`. If you write a `\r\n` in regex, it will be failed.  
+> 💡 On the Windows OS, PCRE will treat `\n` as `\r\n`. If you write a `\r\n` in regex, it will be failed.  
 
 > ⁉️ **23** steps. Matching last line. This expression is simple but regex engine parse from the beginning of the string. If there are tons of lines, it will take more time to parse.
 > ```ini
