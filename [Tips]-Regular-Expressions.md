@@ -183,7 +183,7 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 
 > ✔️ **22** steps. Matching last line.
 > ```ini
-> InlinePattern2=\A.+\z|\A[\s\S]*\n\K.*\z
+> InlinePattern2=\A.+\z|\A[\s\S]*\n\K.+\z
 > ```
 > `\z` Very End of String `\K` Reset match  
 
