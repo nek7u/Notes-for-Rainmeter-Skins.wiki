@@ -158,7 +158,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**4. Match 1st and last line**
+**4. Matching 1st and last line**
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples04.png)  
 
