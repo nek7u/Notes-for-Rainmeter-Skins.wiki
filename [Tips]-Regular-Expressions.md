@@ -169,7 +169,7 @@ AntiAlias=1
 FontColor=171717
 InlinePattern=\A.+
 InlineSetting=Color|DC2626
-InlinePattern2=\A[^\n]+\z|\A[\s\S]*\n\K.*\z
+InlinePattern2=\A.+\z|\A[\s\S]*\n\K.+\z
 InlineSetting2=Color|DC2626
 Text=Line1: ABCDEF#CRLF#Line2: GHIJKL#CRLF#Line3: MNOPQR#CRLF#Line4: STUVWX#CRLF#Line5: YZ
 ```
