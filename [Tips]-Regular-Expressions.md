@@ -244,7 +244,7 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 
 > ⁉️ **23** steps. Matching last line. This expression is simple but regex engine parse from the beginning of the string. If there are tons of lines, it will take more time to parse.
 > ```ini
-> InlinePattern=(?m)^.*\z
+> InlinePattern2=(?m)^.*\z
 > ```
 > `(?m)` Multi line. Causes ^ and $ to match the begin/end of each line. `\z` Very End of String
 
