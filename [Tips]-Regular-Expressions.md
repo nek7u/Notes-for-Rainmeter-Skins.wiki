@@ -302,7 +302,7 @@ Start discovering devices for 10 seconds
 
 ```
 
-> ✏️ Insert a newline character before device name which is connected.
+> ✏️ Insert a newline character before device name which is connected.  
 > Regular expression `\|Connected\|(.+)\|` Substitution `\n\1` - [https://regex101.com/r/1nG7ww/1](https://regex101.com/r/1nG7ww/1)  
 
 ```
