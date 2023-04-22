@@ -183,6 +183,19 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
 > `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/akhacM/1](https://regex101.com/r/akhacM/1)  
 
+> ✔️ **5+18+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
+> ```ini
+> RegExpSubstitute=1
+> Substitute="\s+\n":"[\10]", "\n\s+":"[\10]", "\s*\n\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
+> ```
+> `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
+> `[\10]` newline character. It is same as [`#CRLF#`](https://docs.rainmeter.net/manual/variables/built-in-variables/#CRLF). See also [Character Variables](https://docs.rainmeter.net/manual/variables/character-variables/) in Rainmeter  
+>  
+> `"\s+\n":"[\10]"` - [https://regex101.com/r/KifLmx/1](https://regex101.com/r/KifLmx/1)  
+> `"\n\s+":"[\10]"` - [https://regex101.com/r/KNfkkc/1](https://regex101.com/r/KNfkkc/1)  
+> `"\A\s+":""` - [https://regex101.com/r/U20zKc/1](https://regex101.com/r/U20zKc/1)  
+> `"[\s\S]*\K\s\z":""` - [https://regex101.com/r/31g44q/1](https://regex101.com/r/31g44q/1)  
+
 > ⁉️ **157+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
@@ -192,17 +205,6 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"\s*\n\s*":"[\10]"` - [https://regex101.com/r/4fXaqs/1](https://regex101.com/r/4fXaqs/1)
 > `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
 > `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/akhacM/1](https://regex101.com/r/akhacM/1)  
-
-> ✔️ **5+13+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
-> ```ini
-> RegExpSubstitute=1
-> Substitute="\s+\n":"[\10]", "\n\s+":"[\10]", "\s*\n\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
-> ```
-> `"\s+\n":"[\10]"` - [https://regex101.com/r/deP3Z1/1](https://regex101.com/r/deP3Z1/1)  
-> `"\n\s+":"[\10]"` - [https://regex101.com/r/vfOEBD/1](https://regex101.com/r/vfOEBD/1)  
-> `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
-> `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/akhacM/1](https://regex101.com/r/akhacM/1)  
-
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
