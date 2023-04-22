@@ -171,7 +171,7 @@ Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
-> ✔️ **51+4+10** steps. Trim the beginning of the contents then trim the end of the contents.
+> ✔️ **51+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
@@ -182,6 +182,27 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"(?m).*\S\K\s+":"[\10]"` - [https://regex101.com/r/LtDpNR/1](https://regex101.com/r/LtDpNR/1)  
 > `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
 > `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/akhacM/1](https://regex101.com/r/akhacM/1)  
+
+> ⁉️ **157+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
+> ```ini
+> RegExpSubstitute=1
+> Substitute="\s*\n\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
+> ```
+>  
+> `"\s*\n\s*":"[\10]"` - [https://regex101.com/r/4fXaqs/1](https://regex101.com/r/4fXaqs/1)
+> `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
+> `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/akhacM/1](https://regex101.com/r/akhacM/1)  
+
+> ✔️ **5+13+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
+> ```ini
+> RegExpSubstitute=1
+> Substitute="\s+\n":"[\10]", "\n\s+":"[\10]", "\s*\n\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
+> ```
+> `"\s+\n":"[\10]"` - [https://regex101.com/r/deP3Z1/1](https://regex101.com/r/deP3Z1/1)  
+> `"\n\s+":"[\10]"` - [https://regex101.com/r/vfOEBD/1](https://regex101.com/r/vfOEBD/1)  
+> `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
+> `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/akhacM/1](https://regex101.com/r/akhacM/1)  
+
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
