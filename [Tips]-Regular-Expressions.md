@@ -221,12 +221,16 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
 
-### Practice
+### Practices
 
-**1.**  
+**Example 1. Display Bluetooth connected device names**  
 
-> Display Bluetooth connected device name - Rainmeter Forum [post](https://forum.rainmeter.net/viewtopic.php?t=41370)  
-```cmd
+<details><summary>Show</summary>
+
+<p><br></p>
+
+> Rainmeter Forum [post](https://forum.rainmeter.net/viewtopic.php?t=41370)  
+```
 Start discovering devices for 10 seconds
 -------------------------------------------------------------------------
 |LE|dc:b7:2e:57:e1:c3|Paired   |<Unknown>                               |
@@ -245,6 +249,101 @@ Start discovering devices for 10 seconds
 -------------------------------------------------------------------------
 ```
 
+> ✏️ Replace lines that do not begin with `|` with `\n`  
+>> Regular expression `(?m)^[^|]+` Substitution `\n` - [https://regex101.com/r/GOIRC4/1](https://regex101.com/r/GOIRC4/1)
+```
+
+|LE|dc:b7:2e:57:e1:c3|Paired   |<Unknown>                               |
+|LE|4c:9f:6d:cd:be:d4|         |<Unknown>                               |
+|LE|5d:62:41:e0:9e:d2|         |<Unknown>                               |
+|LE|50:c3:46:b9:de:09|         |<Unknown>                               |
+|  |00:14:be:00:8e:36|Paired   |BW-FYE5 R                               |
+|  |00:14:be:19:7c:94|Paired   |BW-FYE5 R                               |
+|  |b2:76:68:66:7f:c7|Paired   |KN320                                   |
+|  |00:1f:20:92:9d:9e|Paired   |Logitech K810                           |
+|LE|c1:56:ae:74:9c:68|Paired   |MX Master                               |
+|  |98:09:cf:d3:32:93|Connected|OnePlus Bullets Wireless Z              |
+|LE|98:09:cf:d3:32:93|Connected|OP Headset                              |
+|  |dc:b7:2e:57:e1:c3|Paired   |POCO X3 NFC                             |
+|  |d0:bc:c1:e0:c0:a6|Paired   |Wireless Controller                     |
+
+
+```
+
+> ✏️ Insert a newline character before device name which is connected.
+>> Regular expression `\|Connected\|(.+)\|` Substitution `\n\1` - [https://regex101.com/r/1nG7ww/1](https://regex101.com/r/1nG7ww/1)  
+
+```
+
+|LE|dc:b7:2e:57:e1:c3|Paired   |<Unknown>                               |
+|LE|4c:9f:6d:cd:be:d4|         |<Unknown>                               |
+|LE|5d:62:41:e0:9e:d2|         |<Unknown>                               |
+|LE|50:c3:46:b9:de:09|         |<Unknown>                               |
+|  |00:14:be:00:8e:36|Paired   |BW-FYE5 R                               |
+|  |00:14:be:19:7c:94|Paired   |BW-FYE5 R                               |
+|  |b2:76:68:66:7f:c7|Paired   |KN320                                   |
+|  |00:1f:20:92:9d:9e|Paired   |Logitech K810                           |
+|LE|c1:56:ae:74:9c:68|Paired   |MX Master                               |
+|  |98:09:cf:d3:32:93
+OnePlus Bullets Wireless Z              
+|LE|98:09:cf:d3:32:93
+OP Headset                              
+|  |dc:b7:2e:57:e1:c3|Paired   |POCO X3 NFC                             |
+|  |d0:bc:c1:e0:c0:a6|Paired   |Wireless Controller                     |
+
+
+```
+
+> ✏️ Remove lines that begin with `|`  
+>> Regular expression `\n\|.+` Substitution `` - [https://regex101.com/r/QS1J9w/1](https://regex101.com/r/QS1J9w/1)
+
+```
+
+OnePlus Bullets Wireless Z              
+OP Headset                              
+
+
+```
+
+> ✏️ Remove whitespace characters at the end of each lines.  
+>> Regular expression `(?m).*\S\K\s+` Substitution `\n` - [https://regex101.com/r/gXR6QV/1](https://regex101.com/r/gXR6QV/1)
+
+```
+
+OnePlus Bullets Wireless Z
+OP Headset
+
+```
+
+> ✏️ Remove whitespace characters at the very beginning of the string.  
+>> Regular expression `\A\s+` Substitution `` - [https://regex101.com/r/9TgfB2/1](https://regex101.com/r/9TgfB2/1)
+
+```
+OnePlus Bullets Wireless Z
+OP Headset
+
+```
+
+> ✏️ Remove whitespace characters at the very end of the string.  
+>> Regular expression `\A[\s\S]*\S\K\s+\z` Substitution `` - [https://regex101.com/r/gRKFXn/1](https://regex101.com/r/gRKFXn/1)
+
+```
+OnePlus Bullets Wireless Z
+OP Headset
+```
+
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+
+> 📜 Rainmeter skin Measure substitute option is  
+```ini
+RegExpSubstitute=1
+Substitute="(?m)^[^|]+":"[\10]", "\|Connected\|(.+)\|":"[\10]\1", "\n\|.+":"", "(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
+```
+> 💡 Substitution `\n` on the regex101.com, `[\10]` or `#CRLF#` in Rainmeter skin.  
+
+</details>
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
