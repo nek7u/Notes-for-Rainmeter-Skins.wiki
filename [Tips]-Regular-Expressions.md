@@ -257,7 +257,8 @@ Start discovering devices for 10 seconds
 ```
 
 > ✏️ Replace lines that do not begin with `|` with `\n`  
->> Regular expression `(?m)^[^|]+` Substitution `\n` - [https://regex101.com/r/GOIRC4/1](https://regex101.com/r/GOIRC4/1)
+> Regular expression `(?m)^[^|]+` Substitution `\n` - [https://regex101.com/r/GOIRC4/1](https://regex101.com/r/GOIRC4/1)
+
 ```
 
 |LE|dc:b7:2e:57:e1:c3|Paired   |<Unknown>                               |
@@ -278,7 +279,7 @@ Start discovering devices for 10 seconds
 ```
 
 > ✏️ Insert a newline character before device name which is connected.
->> Regular expression `\|Connected\|(.+)\|` Substitution `\n\1` - [https://regex101.com/r/1nG7ww/1](https://regex101.com/r/1nG7ww/1)  
+> Regular expression `\|Connected\|(.+)\|` Substitution `\n\1` - [https://regex101.com/r/1nG7ww/1](https://regex101.com/r/1nG7ww/1)  
 
 ```
 
@@ -302,7 +303,7 @@ OP Headset
 ```
 
 > ✏️ Delete lines that begin with `|`  
->> Regular expression `\n\|.+` Substitution `` - [https://regex101.com/r/QS1J9w/1](https://regex101.com/r/QS1J9w/1)
+> Regular expression `\n\|.+` Substitution `` - [https://regex101.com/r/QS1J9w/1](https://regex101.com/r/QS1J9w/1)
 
 ```
 
@@ -313,7 +314,7 @@ OP Headset
 ```
 
 > ✏️ Delete whitespace characters at the end of each lines.  
->> Regular expression `(?m).*\S\K\s+` Substitution `\n` - [https://regex101.com/r/gXR6QV/1](https://regex101.com/r/gXR6QV/1)
+> Regular expression `(?m).*\S\K\s+` Substitution `\n` - [https://regex101.com/r/gXR6QV/1](https://regex101.com/r/gXR6QV/1)
 
 ```
 
@@ -323,7 +324,7 @@ OP Headset
 ```
 
 > ✏️ Delete whitespace characters at the very beginning of the string.  
->> Regular expression `\A\s+` Substitution `` - [https://regex101.com/r/9TgfB2/1](https://regex101.com/r/9TgfB2/1)
+> Regular expression `\A\s+` Substitution `` - [https://regex101.com/r/9TgfB2/1](https://regex101.com/r/9TgfB2/1)
 
 ```
 OnePlus Bullets Wireless Z
@@ -332,7 +333,7 @@ OP Headset
 ```
 
 > ✏️ Delete whitespace characters at the very end of the string.  
->> Regular expression `\A[\s\S]*\S\K\s+\z` Substitution `` - [https://regex101.com/r/gRKFXn/1](https://regex101.com/r/gRKFXn/1)
+> Regular expression `\A[\s\S]*\S\K\s+\z` Substitution `` - [https://regex101.com/r/gRKFXn/1](https://regex101.com/r/gRKFXn/1)
 
 ```
 OnePlus Bullets Wireless Z
@@ -344,6 +345,7 @@ OP Headset
 
 
 > 📜 Rainmeter skin Measure substitute option is  
+
 ```ini
 RegExpSubstitute=1
 Substitute="(?m)^[^|]+":"[\10]", "\|Connected\|(.+)\|":"[\10]\1", "\n\|.+":"", "(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
