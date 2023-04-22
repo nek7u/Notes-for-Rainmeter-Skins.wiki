@@ -294,7 +294,7 @@ OP Headset
 
 ```
 
-> ✏️ Remove lines that begin with `|`  
+> ✏️ Delete lines that begin with `|`  
 >> Regular expression `\n\|.+` Substitution `` - [https://regex101.com/r/QS1J9w/1](https://regex101.com/r/QS1J9w/1)
 
 ```
@@ -305,7 +305,7 @@ OP Headset
 
 ```
 
-> ✏️ Remove whitespace characters at the end of each lines.  
+> ✏️ Delete whitespace characters at the end of each lines.  
 >> Regular expression `(?m).*\S\K\s+` Substitution `\n` - [https://regex101.com/r/gXR6QV/1](https://regex101.com/r/gXR6QV/1)
 
 ```
@@ -315,7 +315,7 @@ OP Headset
 
 ```
 
-> ✏️ Remove whitespace characters at the very beginning of the string.  
+> ✏️ Delete whitespace characters at the very beginning of the string.  
 >> Regular expression `\A\s+` Substitution `` - [https://regex101.com/r/9TgfB2/1](https://regex101.com/r/9TgfB2/1)
 
 ```
@@ -324,7 +324,7 @@ OP Headset
 
 ```
 
-> ✏️ Remove whitespace characters at the very end of the string.  
+> ✏️ Delete whitespace characters at the very end of the string.  
 >> Regular expression `\A[\s\S]*\S\K\s+\z` Substitution `` - [https://regex101.com/r/gRKFXn/1](https://regex101.com/r/gRKFXn/1)
 
 ```
