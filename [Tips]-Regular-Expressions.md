@@ -223,7 +223,7 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 
 ### Practices
 
-**Example 1. Display Bluetooth connected device names**  
+**Practice 1. Display Bluetooth connected device names**  
 
 <details><summary>Show</summary>
 
