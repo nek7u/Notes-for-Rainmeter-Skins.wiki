@@ -132,8 +132,10 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > RegExpSubstitute=1
 > Substitute="^\s+":"", "^[\s\S]*\S\K\s+$":""
 > ```
-> `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match
->> [`"^\s+":""`](https://regex101.com/r/ZN1AKY/1), [`"^[\s\S]*\S\K\s+$":""`](https://regex101.com/r/ns6SnH/1) - regex101  
+> `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
+>  
+> `"^\s+":""` - [https://regex101.com/r/ZN1AKY/1](https://regex101.com/r/ZN1AKY/1)  
+> `"^[\s\S]*\S\K\s+$":""` - [https://regex101.com/r/ns6SnH/1](https://regex101.com/r/ns6SnH/1)  
 
 > ⁉️ **4+21** steps. `([\s\S]*\S)` capturing is not good for performance.
 > ```ini
@@ -176,7 +178,10 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > ```
 > `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
 > `[\10]` newline character. It is same as [`#CRLF#`](https://docs.rainmeter.net/manual/variables/built-in-variables/#CRLF). See also [Character Variables](https://docs.rainmeter.net/manual/variables/character-variables/) in Rainmeter  
->> [`"(?m).*\S\K\s+":"[\10]"`](https://regex101.com/r/LtDpNR/1), [`"\A\s+":""`](https://regex101.com/r/yxIVLs/1), [`"\A[\s\S]*\S\K\s+\z":""`](https://regex101.com/r/akhacM/1) - regex101  
+>  
+> `"(?m).*\S\K\s+":"[\10]"` - [https://regex101.com/r/LtDpNR/1](https://regex101.com/r/LtDpNR/1)  
+> `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
+> `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/akhacM/1](https://regex101.com/r/akhacM/1)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
@@ -202,7 +207,8 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 > InlinePattern=\A.+
 > ```
 > `\A` Beginning of String  
->> [`\A.+`](https://regex101.com/r/cFLeba/1) - regex101  
+>  
+> `\A.+` - [https://regex101.com/r/cFLeba/1](https://regex101.com/r/cFLeba/1)  
 
 > ✔️ **22** steps. Matching last line.
 > ```ini
@@ -210,7 +216,8 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 > ```
 > `\z` Very End of String `\K` Reset match  
 > 💡 On the Windows OS, PCRE will treat `\n` as `\r\n`. If you write a `\r\n` in regex, it will be failed.  
->> [`\A.+\z|\A[\s\S]*\n\K.+\z`](https://regex101.com/r/ucqPuw/1) - regex101  
+>  
+> `\A.+\z|\A[\s\S]*\n\K.+\z` - [https://regex101.com/r/ucqPuw/1](https://regex101.com/r/ucqPuw/1)  
 
 > ⁉️ **23** steps. Matching last line. This expression is simple but regex engine parse from the beginning of the string. If there are tons of lines, it will take more time to parse.
 > ```ini
