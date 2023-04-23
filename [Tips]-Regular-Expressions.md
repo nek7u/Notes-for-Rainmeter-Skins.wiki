@@ -254,7 +254,7 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 
 ### Practices
 
-**Case 1. Display Bluetooth connected device names from the command line output**  
+**Case 1. Display Bluetooth connected device names from a command line output**  
 
 <details><summary>Show</summary>
 
