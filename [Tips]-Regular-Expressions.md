@@ -166,6 +166,16 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > ```
 > `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
 >  
+> `"\A\s+":""` - [https://regex101.com/r/k67YDk/1](https://regex101.com/r/k67YDk/1)  
+> `"\A[\s\S]*\S\K(?(?=\s)\s+)\z":""` - [https://regex101.com/r/yk6az1/1](https://regex101.com/r/yk6az1/1)  
+
+> ⁉️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents.
+> ```ini
+> RegExpSubstitute=1
+> Substitute="^\s+":"", "^[\s\S]*\S\K\s+$":""
+> ```
+> `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
+>  
 > `"^\s+":""` - [https://regex101.com/r/ZN1AKY/1](https://regex101.com/r/ZN1AKY/1)  
 > `"^[\s\S]*\S\K\s+$":""` - [https://regex101.com/r/ns6SnH/1](https://regex101.com/r/ns6SnH/1)  
 
