@@ -159,17 +159,17 @@ Substitute="^\s+":"", "^[\s\S]*\S\K\s+$":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
-> ✔️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents.
+> ✔️ **4+23** steps. Trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
-> Substitute="^\s+":"", "^[\s\S]*\S\K\s+$":""
+> Substitute="\A\s+":"", "\A[\s\S]*\S\K(?(?=\s)\s+)\z":""
 > ```
 > `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
 >  
 > `"\A\s+":""` - [https://regex101.com/r/k67YDk/1](https://regex101.com/r/k67YDk/1)  
 > `"\A[\s\S]*\S\K(?(?=\s)\s+)\z":""` - [https://regex101.com/r/yk6az1/1](https://regex101.com/r/yk6az1/1)  
 
-> ⁉️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents.
+> ⁉️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents. The `^[\s\S]*\S\K\s+$` has an issue.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="^\s+":"", "^[\s\S]*\S\K\s+$":""
@@ -178,6 +178,9 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 >  
 > `"^\s+":""` - [https://regex101.com/r/ZN1AKY/1](https://regex101.com/r/ZN1AKY/1)  
 > `"^[\s\S]*\S\K\s+$":""` - [https://regex101.com/r/ns6SnH/1](https://regex101.com/r/ns6SnH/1)  
+> 
+> 🚩 What is the issue of `^[\s\S]*\S\K\s+$`  
+> If target string for parse has not **whitespace characters** at the end of the string, It will take more steps. [https://regex101.com/r/ZgU4kH/1](https://regex101.com/r/ZgU4kH/1)  
 
 > ⁉️ **4+21** steps. `([\s\S]*\S)` capturing is not good for performance.
 > ```ini
