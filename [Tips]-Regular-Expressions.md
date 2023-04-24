@@ -13,6 +13,35 @@
 * **PCRE** [8.37](http://www.rexegg.com/pcre-doc/08.37/pcresyntax.html) (2015-04-28) - ([pcre.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/pcre.h), [config.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/config.h) **not PCRE2**)
 > PCRE 8.37 corresponds approximately with Perl 5.12, Unicode 6.3.0.  
 
+
+<details><summary><b>Perl 5.12</b></summary>
+
+<p><br></p>
+
+Type|Link|Description
+:-:|:-:|:-
+Tutorials|[perlrequick](https://perldoc.perl.org/5.12.0/perlrequick)|Perl regular expressions quick start
+Tutorials|[perlretut](https://perldoc.perl.org/5.12.0/perlretut)|Perl regular expressions tutorial
+Reference Manual|[perlre](https://perldoc.perl.org/5.12.0/perlre)|Perl regular expressions, the rest of the story
+Reference Manual|[perlrebackslash](https://perldoc.perl.org/5.12.0/perlrebackslash)|Perl regular expression backslash sequences
+Reference Manual|[perlrecharclass](https://perldoc.perl.org/5.12.0/perlrecharclass)|Perl regular expression character classes
+Reference Manual|[perlreref](https://perldoc.perl.org/5.12.0/perlreref)|Perl regular expressions quick reference
+
+<p><br></p>
+
+<b>Japanese</b>
+
+タイプ|リンク|内容
+:-:|:-:|:-
+チュートリアル|[perlrequick](https://perldoc.jp/docs/perl/5.12.1/perlrequick.pod)|Perl 正規表現のクイックスタート
+チュートリアル|[perlretut](https://perldoc.jp/docs/perl/5.12.1/perlretut.pod)|Perl の正規表現のチュートリアル
+リファレンスマニュアル|[perlre](https://perldoc.jp/docs/perl/5.12.1/perlre.pod)|Perl 正規表現
+リファレンスマニュアル|[perlrebackslash](https://perldoc.jp/docs/perl/5.12.1/perlrebackslash.pod)|Perl 正規表現逆スラッシュシーケンスとエスケープ
+リファレンスマニュアル|[perlrecharclass](https://perldoc.jp/docs/perl/5.12.1/perlrecharclass.pod)|Perl 正規表現文字クラス
+リファレンスマニュアル|[perlreref](https://perldoc.jp/docs/perl/5.12.1/perlreref.pod)|Perl の正規表現のリファレンス
+
+</details>
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
 ### Testing
