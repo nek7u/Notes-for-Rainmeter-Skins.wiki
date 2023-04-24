@@ -102,7 +102,7 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 
 `\s` is character class for whitespace. `[\t\n\v\f\r ]`  
 
-For multibyte  
+For multibyte languages  
 
 `[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}\x{FEFF}]`  
 > Unicode character from [here](https://github.com/php/php-src/issues/9216#issuecomment-1201689675)  
@@ -166,20 +166,22 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 Measure=String
 String=#CRLF#    #CRLF#  ABCDEFGHIJKLM#CRLF#NOPQRSTUVWXYZ  #CRLF#    #CRLF#
 RegExpSubstitute=1
-Substitute="\A\s+":"", "\A[\s\S]*\S\K(?(?=\s)\s+)\z":""
+Substitute="\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
-> ✔️ **4+23** steps. Trim the beginning of the contents then trim the end of the contents.
+> ✔️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
-> Substitute="\A\s+":"", "\A[\s\S]*\S\K(?(?=\s)\s+)\z":""
+> Substitute="\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
 > ```
 > `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
 >  
 > `"\A\s+":""` - [https://regex101.com/r/k67YDk/1](https://regex101.com/r/k67YDk/1)  
-> `"\A[\s\S]*\S\K(?(?=\s)\s+)\z":""` - [https://regex101.com/r/yk6az1/1](https://regex101.com/r/yk6az1/1)  
+> `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/yk6az1/4](https://regex101.com/r/yk6az1/4)  
 > `"\A[\s\S]*\S\K(*SKIP)\s+\z":""` - [https://regex101.com/r/yk6az1/2](https://regex101.com/r/yk6az1/2)  
+> `"\A[\s\S]*\S\K(?(?=\s)\s+)\z":""` - [https://regex101.com/r/yk6az1/1](https://regex101.com/r/yk6az1/1)  
+
 
 > ⁉️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents. The `^[\s\S]*\S\K\s+$` has an issue.
 > ```ini
@@ -192,7 +194,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"^[\s\S]*\S\K\s+$":""` - [https://regex101.com/r/ns6SnH/1](https://regex101.com/r/ns6SnH/1)  
 > 
 > 🚩 What is the issue of `^[\s\S]*\S\K\s+$`  
-> If target string for parse has not **whitespace characters** at the end of the string, It will take more steps. [https://regex101.com/r/ZgU4kH/1](https://regex101.com/r/ZgU4kH/1)  
+> If target string for parse has not **whitespace characters** at the end of the string, It will take more steps. Unnesessary backtracking occurs. [https://regex101.com/r/ZgU4kH/1](https://regex101.com/r/ZgU4kH/1)  
 
 > ⁉️ **4+21** steps. `([\s\S]*\S)` capturing is not good for performance.
 > ```ini
@@ -215,7 +217,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > 💡 Trimming whitespace characters for mulibyte languages  
 > ```ini
 > RegExpSubstitute=1
-> Substitute="\A[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}\x{FEFF}]+":"", "\A[\s\S]*[^\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}]\K(*SKIP)[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}]+\z":""
+> Substitute="\A[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}\x{FEFF}]+":"", "\A[\s\S]*[^\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}]\K[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}]*\z":""
 > ```
 > 
 > 
@@ -234,21 +236,21 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 Measure=String
 String=#CRLF#  Line1: ABCDEF  #CRLF#  Line2: GHIJKL  #CRLF#  Line3: MNOPQR  #CRLF#  Line4: STUVWX  #CRLF#  Line5: YZ  #CRLF#
 RegExpSubstitute=1
-Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
+Substitute="(?m).*\S\K\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
-> ✔️ **51+4+15** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
+> ✔️ **51+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
-> Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K(?(?=\s)\s+)\z":""
+> Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
 > ```
 > `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
 > `[\10]` newline character. It is same as [`#CRLF#`](https://docs.rainmeter.net/manual/variables/built-in-variables/#CRLF). See also [Character Variables](https://docs.rainmeter.net/manual/variables/character-variables/) in Rainmeter  
 >  
-> `"(?m).*\S\K\s+":"[\10]"` - [https://regex101.com/r/LtDpNR/1](https://regex101.com/r/LtDpNR/1)  
+> `"(?m).*\S\K\s*":"[\10]"` - [https://regex101.com/r/LtDpNR/2](https://regex101.com/r/LtDpNR/2)  
 > `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
-> `"\A[\s\S]*\S\K(?(?=\s)\s+)\z":""` - [https://regex101.com/r/akhacM/2](https://regex101.com/r/akhacM/2)  
+> `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/akhacM/2](https://regex101.com/r/akhacM/3)  
 
 > ⁉️ **19+88+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
 > ```ini
@@ -417,7 +419,7 @@ OP Headset
 ```
 
 > ✏️ Delete whitespace characters at the end of each lines.  
-> Regular expression `(?m).*\S\K\s+` Substitution `\n` - [https://regex101.com/r/gXR6QV/1](https://regex101.com/r/gXR6QV/1)
+> Regular expression `(?m).*\S\K\s*` Substitution `\n` - [https://regex101.com/r/QS1J9w/3](https://regex101.com/r/QS1J9w/3)
 
 ```
 
@@ -436,7 +438,7 @@ OP Headset
 ```
 
 > ✏️ Delete whitespace characters at the very end of the string.  
-> Regular expression `\A[\s\S]*\S\K\s+\z` Substitution `` - [https://regex101.com/r/gRKFXn/1](https://regex101.com/r/gRKFXn/1)
+> Regular expression `\A[\s\S]*\S\K\s*\z` Substitution `` - [https://regex101.com/r/gRKFXn/2](https://regex101.com/r/gRKFXn/2)
 
 ```
 OnePlus Bullets Wireless Z
