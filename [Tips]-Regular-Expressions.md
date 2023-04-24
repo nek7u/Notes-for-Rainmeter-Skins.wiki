@@ -105,7 +105,17 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 For multibyte  
 
 `[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}\x{FEFF}]`  
-> Unicode from [here](https://github.com/php/php-src/issues/9216#issuecomment-1201689675)  
+> Unicode character from [here](https://github.com/php/php-src/issues/9216#issuecomment-1201689675)  
+
+Regex for **trimming** whitespace characters at the **beginning** of string.  
+```
+\A[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}\x{FEFF}]+
+```
+Regex for **trimming** whitespace characters at the **end** of the string.  
+```
+\A[\s\S]*[^\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}]\K(*SKIP)[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}]+\z
+```
+
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
