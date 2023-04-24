@@ -45,7 +45,7 @@ Reference Manual|[perlreref](https://perldoc.perl.org/5.12.0/perlreref)|Perl reg
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
 ### Testing
-<details><summary><a target="_blank" href="https://regex101.com" rel="noopener">https://regex101.com</a> settings example</summary>
+<details><summary>https://regex101.com settings example</summary>
 
 <br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.webparser.regexp.png)
