@@ -46,14 +46,11 @@ Link|Description
 
 ### Testing
 [https://regex101.com](https://regex101.com)  
-<details><summary>Settings example</summary>
 
-<br><br>
-![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.webparser.regexp.png)
+**Settings**  
 
-</details>
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.webparser.regexp.png)  
 
-**Settings**
 * WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/#RegExp) option<br>
 regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `none`
 * Measure [IfMatch](https://docs.rainmeter.net/manual/measures/general-options/ifmatchactions/#IfMatch) option<br>
