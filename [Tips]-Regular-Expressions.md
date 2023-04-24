@@ -194,7 +194,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"^[\s\S]*\S\K\s+$":""` - [https://regex101.com/r/ns6SnH/1](https://regex101.com/r/ns6SnH/1)  
 > 
 > 🚩 What is the issue of `^[\s\S]*\S\K\s+$`  
-> If target string for parse has not **whitespace characters** at the end of the string, It will take more steps. Unnesessary backtracking occurs. [https://regex101.com/r/ZgU4kH/1](https://regex101.com/r/ZgU4kH/1)  
+> If target string for parsing has not **whitespace characters** at the end of the string, It will take more steps. Unnesessary backtracking occurs. [https://regex101.com/r/ZgU4kH/1](https://regex101.com/r/ZgU4kH/1)  
 
 > ⁉️ **4+21** steps. `([\s\S]*\S)` capturing is not good for performance.
 > ```ini
