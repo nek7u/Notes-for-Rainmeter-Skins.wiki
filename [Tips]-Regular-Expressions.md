@@ -168,6 +168,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 >  
 > `"\A\s+":""` - [https://regex101.com/r/k67YDk/1](https://regex101.com/r/k67YDk/1)  
 > `"\A[\s\S]*\S\K(?(?=\s)\s+)\z":""` - [https://regex101.com/r/yk6az1/1](https://regex101.com/r/yk6az1/1)  
+> `"\A[\s\S]*\S\K(*SKIP)\s+\z":""` - [https://regex101.com/r/yk6az1/2](https://regex101.com/r/yk6az1/2)  
 
 > ⁉️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents. The `^[\s\S]*\S\K\s+$` has an issue.
 > ```ini
