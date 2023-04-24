@@ -13,7 +13,7 @@
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
 **Regular Expressions on Rainmeter**
-* **PCRE** [8.37](http://www.rexegg.com/pcre-doc/08.37/pcresyntax.html) (2015-04-28) - ([pcre.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/pcre.h), [config.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/config.h) **not PCRE2**)
+* **PCRE** [8.37](https://www.rexegg.com/pcre-doc/08.37/pcresyntax.html) (2015-04-28) - ([pcre.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/pcre.h), [config.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/config.h) **not PCRE2**)
 > PCRE 8.37 corresponds approximately with Perl 5.12, Unicode 6.3.0.  
 
 
