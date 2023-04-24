@@ -18,27 +18,27 @@
 
 <p><br></p>
 
-Type|Link|Description
-:-:|:-:|:-
-Tutorials|[perlrequick](https://perldoc.perl.org/5.12.0/perlrequick)|Perl regular expressions quick start
-Tutorials|[perlretut](https://perldoc.perl.org/5.12.0/perlretut)|Perl regular expressions tutorial
-Reference Manual|[perlre](https://perldoc.perl.org/5.12.0/perlre)|Perl regular expressions, the rest of the story
-Reference Manual|[perlrebackslash](https://perldoc.perl.org/5.12.0/perlrebackslash)|Perl regular expression backslash sequences
-Reference Manual|[perlrecharclass](https://perldoc.perl.org/5.12.0/perlrecharclass)|Perl regular expression character classes
-Reference Manual|[perlreref](https://perldoc.perl.org/5.12.0/perlreref)|Perl regular expressions quick reference
+Link|Description
+:-|:-
+[perlrequick](https://perldoc.perl.org/5.12.0/perlrequick)|Quick start
+[perlretut](https://perldoc.perl.org/5.12.0/perlretut)|Tutorial
+[perlre](https://perldoc.perl.org/5.12.0/perlre)|Description, the rest of the story
+[perlrebackslash](https://perldoc.perl.org/5.12.0/perlrebackslash)|Backslash sequences
+[perlrecharclass](https://perldoc.perl.org/5.12.0/perlrecharclass)|Character classes
+[perlreref](https://perldoc.perl.org/5.12.0/perlreref)|Quick reference
 
 <p><br></p>
 
 <b>Japanese</b>
 
-タイプ|リンク|内容
-:-:|:-:|:-
-チュートリアル|[perlrequick](https://perldoc.jp/docs/perl/5.12.1/perlrequick.pod)|Perl 正規表現のクイックスタート
-チュートリアル|[perlretut](https://perldoc.jp/docs/perl/5.12.1/perlretut.pod)|Perl の正規表現のチュートリアル
-リファレンスマニュアル|[perlre](https://perldoc.jp/docs/perl/5.12.1/perlre.pod)|Perl 正規表現
-リファレンスマニュアル|[perlrebackslash](https://perldoc.jp/docs/perl/5.12.1/perlrebackslash.pod)|Perl 正規表現逆スラッシュシーケンスとエスケープ
-リファレンスマニュアル|[perlrecharclass](https://perldoc.jp/docs/perl/5.12.1/perlrecharclass.pod)|Perl 正規表現文字クラス
-リファレンスマニュアル|[perlreref](https://perldoc.jp/docs/perl/5.12.1/perlreref.pod)|Perl の正規表現のリファレンス
+リンク|内容
+:-|:-
+[perlrequick](https://perldoc.jp/docs/perl/5.12.1/perlrequick.pod)|クイックスタート
+[perlretut](https://perldoc.jp/docs/perl/5.12.1/perlretut.pod)|チュートリアル
+[perlre](https://perldoc.jp/docs/perl/5.12.1/perlre.pod)|説明
+[perlrebackslash](https://perldoc.jp/docs/perl/5.12.1/perlrebackslash.pod)|逆スラッシュシーケンスとエスケープ
+[perlrecharclass](https://perldoc.jp/docs/perl/5.12.1/perlrecharclass.pod)|文字クラス
+[perlreref](https://perldoc.jp/docs/perl/5.12.1/perlreref.pod)|リファレンス
 
 </details>
 
