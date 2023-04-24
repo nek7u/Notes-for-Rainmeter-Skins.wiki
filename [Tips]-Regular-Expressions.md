@@ -216,17 +216,17 @@ Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
-> ✔️ **51+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
+> ✔️ **51+4+15** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
-> Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
+> Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K(?(?=\s)\s+)\z":""
 > ```
 > `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
 > `[\10]` newline character. It is same as [`#CRLF#`](https://docs.rainmeter.net/manual/variables/built-in-variables/#CRLF). See also [Character Variables](https://docs.rainmeter.net/manual/variables/character-variables/) in Rainmeter  
 >  
 > `"(?m).*\S\K\s+":"[\10]"` - [https://regex101.com/r/LtDpNR/1](https://regex101.com/r/LtDpNR/1)  
 > `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
-> `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/akhacM/1](https://regex101.com/r/akhacM/1)  
+> `"\A[\s\S]*\S\K(?(?=\s)\s+)\z":""` - [https://regex101.com/r/akhacM/2](https://regex101.com/r/akhacM/2)  
 
 > ⁉️ **19+88+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
 > ```ini
