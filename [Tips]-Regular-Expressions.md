@@ -74,7 +74,7 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global
 **Regex Debugger** at the bottom left of the [regex101](https://regex101.com)'s page is useful to learn and improve a regex.<br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point2.png)  
 
-<p><br></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
 **`*` and `+` are greedy by default.**<br><br>
 Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://regex101.com/)<br>
@@ -95,6 +95,17 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 > 💡 Regular expression engine usually parse a string from left to right..  
 > As you can see if the expression is **greedy**, regex engine is parsing from **right to left**.  
 > This means you can specify a direction of parsing to the regex engine. `from left to right` (from the beginning to the end) or `from right to left` (from the end to the beginning)
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+**Whitespace character**
+
+`\s` is character class for whitespace. `[\t\n\v\f\r ]`  
+
+For multibyte  
+
+`[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}\x{FEFF}]`  
+> Unicode from [here](https://github.com/php/php-src/issues/9216#issuecomment-1201689675)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
@@ -200,6 +211,16 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > RegExpSubstitute=1
 > Substitute="(?:^\s+|\s+$)":""
 > ```
+
+> 💡 Trimming whitespace characters for mulibyte languages  
+> ```ini
+> RegExpSubstitute=1
+> Substitute="\A[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}\x{FEFF}]+":"", "\A[\s\S]*[^\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}]\K(*SKIP)[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}]+\z":""
+> ```
+> 
+> 
+> 
+> 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
