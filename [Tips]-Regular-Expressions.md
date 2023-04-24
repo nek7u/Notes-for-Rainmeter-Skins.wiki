@@ -155,7 +155,7 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 Measure=String
 String=#CRLF#    #CRLF#  ABCDEFGHIJKLM#CRLF#NOPQRSTUVWXYZ  #CRLF#    #CRLF#
 RegExpSubstitute=1
-Substitute="^\s+":"", "^[\s\S]*\S\K\s+$":""
+Substitute="\A\s+":"", "\A[\s\S]*\S\K(?(?=\s)\s+)\z":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
