@@ -459,7 +459,7 @@ OP Headset
 
 ```ini
 RegExpSubstitute=1
-Substitute="(?m)^[^|]+":"[\10]", "\|Connected\|(.+)\|":"[\10]\1", "\n\|.+":"", "(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
+Substitute="(?m)^[^|]+":"[\10]", "\|Connected\|(.+)\|":"[\10]\1", "\n\|.+":"", "(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
 ```
 > 💡 Substitution `\n` on the regex101.com, `[\10]` or `#CRLF#` in Rainmeter skin.  
 
