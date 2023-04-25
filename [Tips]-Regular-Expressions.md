@@ -424,7 +424,7 @@ OP Headset
 
 ```
 
-> ✏️ Delete whitespace characters at the end of each lines.  
+> ✏️ Remove whitespace characters at the end of each lines.  
 > Regular expression `(?m).*\S\K\s*` Substitution `\n` - [https://regex101.com/r/QS1J9w/3](https://regex101.com/r/QS1J9w/3)
 
 ```
@@ -434,7 +434,7 @@ OP Headset
 
 ```
 
-> ✏️ Delete whitespace characters at the very beginning of the string.  
+> ✏️ Remove whitespace characters at the very beginning of the string.  
 > Regular expression `\A\s+` Substitution `` - [https://regex101.com/r/9TgfB2/1](https://regex101.com/r/9TgfB2/1)
 
 ```
@@ -443,7 +443,7 @@ OP Headset
 
 ```
 
-> ✏️ Delete whitespace characters at the very end of the string.  
+> ✏️ Remove whitespace characters at the very end of the string.  
 > Regular expression `\A[\s\S]*\S\K\s*\z` Substitution `` - [https://regex101.com/r/gRKFXn/2](https://regex101.com/r/gRKFXn/2)
 
 ```
