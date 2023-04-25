@@ -158,7 +158,7 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 
 **2. Trimming whitespace character at the end of string**  
 
-`\s+$` v.s. `\A[\s\S]*\S\K\s*\z`  
+[`\s+$`](https://regex101.com/r/VxVns6/1) v.s. [`\A[\s\S]*\S\K\s*\z`](https://regex101.com/r/VxVns6/2)  
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex.trimeof.gif)
 
