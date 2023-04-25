@@ -156,7 +156,15 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**2. Trimming whitespace character from a string**
+**2. Trimming whitespace character at the end of string**  
+
+`\s+$` v.s. `\A[\s\S]*\S\K\s*\z`  
+
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex.trimeof.gif)
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+**3. Trimming whitespace character from a string**
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples02.png)  
 
@@ -226,7 +234,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**3. Trimming whitespace character at each line**
+**4. Trimming whitespace character at each line**
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples03.png)  
 
