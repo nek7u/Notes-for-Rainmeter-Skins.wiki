@@ -162,8 +162,8 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex.trimeof.gif)
 
-> `^` Beginning of line or string  
-> `$` End of line or string  
+> `^` Beginning of string | Beginning of line when `(?m)` multiline mode  
+> `$` End of line string | End of line when `(?m)` multiline mode  
 > `\A` Very beginning of string  
 > `\z` Very end of string  
 > `\s` Whitespace characters `[\r\n\t\f\v ]`  
