@@ -98,7 +98,7 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**Whitespace character**
+**Whitespace characters**
 
 `\s` is character class for whitespace. `[\t\n\v\f\r ]`  
 
@@ -156,7 +156,7 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**2. Trimming whitespace character at the end of string**  
+**2. Trimming whitespace characters at the end of string**  
 
 [`\s+$`](https://regex101.com/r/VxVns6/1) v.s. [`\A[\s\S]*\S\K\s*\z`](https://regex101.com/r/VxVns6/2)  
 
@@ -234,7 +234,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
-**4. Trimming whitespace character at each line**
+**4. Trimming whitespace characters at each line**
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples03.png)  
 
