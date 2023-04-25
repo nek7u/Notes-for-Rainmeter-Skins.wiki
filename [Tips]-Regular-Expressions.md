@@ -265,8 +265,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > RegExpSubstitute=1
 > Substitute="\n\s+":"[\10]", "\s+\n":"[\10]", "\s*\n\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
 > ```
-> `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
-> `[\10]` newline character. It is same as [`#CRLF#`](https://docs.rainmeter.net/manual/variables/built-in-variables/#CRLF). See also [Character Variables](https://docs.rainmeter.net/manual/variables/character-variables/) in Rainmeter  
+
 >  
 > `"\n\s+":"[\10]"` - [https://regex101.com/r/aHGzQr/1](https://regex101.com/r/aHGzQr/1)  
 > `"\s+\n":"[\10]"` - [https://regex101.com/r/vCUoyz/1](https://regex101.com/r/vCUoyz/1)  
@@ -278,8 +277,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > RegExpSubstitute=1
 > Substitute="\s+\n":"[\10]", "\n\s+":"[\10]", "\s*\n\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
 > ```
-> `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
-> `[\10]` newline character. It is same as [`#CRLF#`](https://docs.rainmeter.net/manual/variables/built-in-variables/#CRLF). See also [Character Variables](https://docs.rainmeter.net/manual/variables/character-variables/) in Rainmeter  
+
 >  
 > `"\s+\n":"[\10]"` - [https://regex101.com/r/KifLmx/1](https://regex101.com/r/KifLmx/1)  
 > `"\n\s+":"[\10]"` - [https://regex101.com/r/KNfkkc/1](https://regex101.com/r/KNfkkc/1)  
