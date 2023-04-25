@@ -183,7 +183,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > RegExpSubstitute=1
 > Substitute="\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
 > ```
-> `\K` resets current match  
+> `\K` reset current match  
 >  
 > `"\A\s+":""` - [https://regex101.com/r/k67YDk/1](https://regex101.com/r/k67YDk/1)  
 > `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/yk6az1/4](https://regex101.com/r/yk6az1/4)  
