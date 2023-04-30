@@ -1,4 +1,4 @@
-**Learn the basic of Regular Expressions**
+**Learn a basic of Regular Expressions**
 * YouTube [Video](https://www.youtube.com/watch?v=EkluES9Rvak) `48:18` by O'Reilly  
 * [Learn Regex - The easy way](https://github.com/ziishaned/learn-regex/blob/master/README.md)  
 
