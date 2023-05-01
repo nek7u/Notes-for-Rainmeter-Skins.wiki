@@ -252,7 +252,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 Measure=String
 String=#CRLF#  Line1: ABCDEF  #CRLF#  Line2: GHIJKL  #CRLF#  Line3: MNOPQR  #CRLF#  Line4: STUVWX  #CRLF#  Line5: YZ  #CRLF#
 RegExpSubstitute=1
-Substitute="(?m).*\S\K\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
+Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
