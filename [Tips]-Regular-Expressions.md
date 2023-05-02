@@ -373,19 +373,19 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 ```
 Start discovering devices for 10 seconds
 -------------------------------------------------------------------------
-|LE|dc:b7:2e:57:e1:c3|Paired   |<Unknown>                               |
-|LE|4c:9f:6d:cd:be:d4|         |<Unknown>                               |
-|LE|5d:62:41:e0:9e:d2|         |<Unknown>                               |
-|LE|50:c3:46:b9:de:09|         |<Unknown>                               |
-|  |00:14:be:00:8e:36|Paired   |BW-FYE5 R                               |
-|  |00:14:be:19:7c:94|Paired   |BW-FYE5 R                               |
-|  |b2:76:68:66:7f:c7|Paired   |KN320                                   |
-|  |00:1f:20:92:9d:9e|Paired   |Logitech K810                           |
-|LE|c1:56:ae:74:9c:68|Paired   |MX Master                               |
-|  |98:09:cf:d3:32:93|Connected|OnePlus Bullets Wireless Z              |
-|LE|98:09:cf:d3:32:93|Connected|OP Headset                              |
-|  |dc:b7:2e:57:e1:c3|Paired   |POCO X3 NFC                             |
-|  |d0:bc:c1:e0:c0:a6|Paired   |Wireless Controller                     |
+|LE|2e:57:e1:dc:b7:c3|Paired   |<Unknown>                               |
+|LE|6d:cd:be:4c:9f:d4|         |<Unknown>                               |
+|LE|41:e0:9e:5d:62:d2|         |<Unknown>                               |
+|LE|46:b9:de:50:c3:09|         |<Unknown>                               |
+|  |be:00:8e:00:14:36|Paired   |BW-FYE5 R                               |
+|  |be:19:7c:00:14:94|Paired   |BW-FYE5 R                               |
+|  |68:66:7f:b2:76:c7|Paired   |KN320                                   |
+|  |20:92:9d:00:1f:9e|Paired   |Logitech K810                           |
+|LE|ae:74:9c:c1:56:68|Paired   |MX Master                               |
+|  |cf:d3:32:98:09:93|Connected|OnePlus Bullets Wireless Z              |
+|LE|cf:d3:32:98:09:93|Connected|OP Headset                              |
+|  |2e:57:e1:dc:b7:c3|Paired   |POCO X3 NFC                             |
+|  |c1:e0:c0:d0:bc:a6|Paired   |Wireless Controller                     |
 -------------------------------------------------------------------------
 ```
 
@@ -394,19 +394,19 @@ Start discovering devices for 10 seconds
 
 ```
 
-|LE|dc:b7:2e:57:e1:c3|Paired   |<Unknown>                               |
-|LE|4c:9f:6d:cd:be:d4|         |<Unknown>                               |
-|LE|5d:62:41:e0:9e:d2|         |<Unknown>                               |
-|LE|50:c3:46:b9:de:09|         |<Unknown>                               |
-|  |00:14:be:00:8e:36|Paired   |BW-FYE5 R                               |
-|  |00:14:be:19:7c:94|Paired   |BW-FYE5 R                               |
-|  |b2:76:68:66:7f:c7|Paired   |KN320                                   |
-|  |00:1f:20:92:9d:9e|Paired   |Logitech K810                           |
-|LE|c1:56:ae:74:9c:68|Paired   |MX Master                               |
-|  |98:09:cf:d3:32:93|Connected|OnePlus Bullets Wireless Z              |
-|LE|98:09:cf:d3:32:93|Connected|OP Headset                              |
-|  |dc:b7:2e:57:e1:c3|Paired   |POCO X3 NFC                             |
-|  |d0:bc:c1:e0:c0:a6|Paired   |Wireless Controller                     |
+|LE|2e:57:e1:dc:b7:c3|Paired   |<Unknown>                               |
+|LE|6d:cd:be:4c:9f:d4|         |<Unknown>                               |
+|LE|41:e0:9e:5d:62:d2|         |<Unknown>                               |
+|LE|46:b9:de:50:c3:09|         |<Unknown>                               |
+|  |be:00:8e:00:14:36|Paired   |BW-FYE5 R                               |
+|  |be:19:7c:00:14:94|Paired   |BW-FYE5 R                               |
+|  |68:66:7f:b2:76:c7|Paired   |KN320                                   |
+|  |20:92:9d:00:1f:9e|Paired   |Logitech K810                           |
+|LE|ae:74:9c:c1:56:68|Paired   |MX Master                               |
+|  |cf:d3:32:98:09:93|Connected|OnePlus Bullets Wireless Z              |
+|LE|cf:d3:32:98:09:93|Connected|OP Headset                              |
+|  |2e:57:e1:dc:b7:c3|Paired   |POCO X3 NFC                             |
+|  |c1:e0:c0:d0:bc:a6|Paired   |Wireless Controller                     |
 
 
 ```
@@ -416,21 +416,21 @@ Start discovering devices for 10 seconds
 
 ```
 
-|LE|dc:b7:2e:57:e1:c3|Paired   |<Unknown>                               |
-|LE|4c:9f:6d:cd:be:d4|         |<Unknown>                               |
-|LE|5d:62:41:e0:9e:d2|         |<Unknown>                               |
-|LE|50:c3:46:b9:de:09|         |<Unknown>                               |
-|  |00:14:be:00:8e:36|Paired   |BW-FYE5 R                               |
-|  |00:14:be:19:7c:94|Paired   |BW-FYE5 R                               |
-|  |b2:76:68:66:7f:c7|Paired   |KN320                                   |
-|  |00:1f:20:92:9d:9e|Paired   |Logitech K810                           |
-|LE|c1:56:ae:74:9c:68|Paired   |MX Master                               |
-|  |98:09:cf:d3:32:93
+|LE|2e:57:e1:dc:b7:c3|Paired   |<Unknown>                               |
+|LE|6d:cd:be:4c:9f:d4|         |<Unknown>                               |
+|LE|41:e0:9e:5d:62:d2|         |<Unknown>                               |
+|LE|46:b9:de:50:c3:09|         |<Unknown>                               |
+|  |be:00:8e:00:14:36|Paired   |BW-FYE5 R                               |
+|  |be:19:7c:00:14:94|Paired   |BW-FYE5 R                               |
+|  |68:66:7f:b2:76:c7|Paired   |KN320                                   |
+|  |20:92:9d:00:1f:9e|Paired   |Logitech K810                           |
+|LE|ae:74:9c:c1:56:68|Paired   |MX Master                               |
+|  |cf:d3:32:98:09:93
 OnePlus Bullets Wireless Z              
-|LE|98:09:cf:d3:32:93
+|LE|cf:d3:32:98:09:93
 OP Headset                              
-|  |dc:b7:2e:57:e1:c3|Paired   |POCO X3 NFC                             |
-|  |d0:bc:c1:e0:c0:a6|Paired   |Wireless Controller                     |
+|  |2e:57:e1:dc:b7:c3|Paired   |POCO X3 NFC                             |
+|  |c1:e0:c0:d0:bc:a6|Paired   |Wireless Controller                     |
 
 
 ```
