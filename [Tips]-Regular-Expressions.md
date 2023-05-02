@@ -256,7 +256,7 @@ Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
-> ✔️ **51+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
+> ✔️ **51+4+10** steps. Trim each line, trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
@@ -268,7 +268,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
 > `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/akhacM/2](https://regex101.com/r/akhacM/3)  
 
-> ⁉️ **19+88+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
+> ⁉️ **19+88+4+10** steps. Trim each line, trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="\n\s+":"[\10]", "\s+\n":"[\10]", "\s*\n\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
@@ -280,7 +280,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"\A\s+":""` - [https://regex101.com/r/U20zKc/1](https://regex101.com/r/U20zKc/1)  
 > `"[\s\S]*\K\s\z":""` - [https://regex101.com/r/31g44q/1](https://regex101.com/r/31g44q/1)  
 
-> ⁉️ **123+18+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
+> ⁉️ **123+18+4+10** steps. Trim each line, trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="\s+\n":"[\10]", "\n\s+":"[\10]", "\s*\n\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
@@ -292,7 +292,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"\A\s+":""` - [https://regex101.com/r/U20zKc/1](https://regex101.com/r/U20zKc/1)  
 > `"[\s\S]*\K\s\z":""` - [https://regex101.com/r/31g44q/1](https://regex101.com/r/31g44q/1)  
 
-> ⁉️ **157+4+10** steps. Trim each lines, trim the beginning of the contents then trim the end of the contents.
+> ⁉️ **157+4+10** steps. Trim each line, trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
 > Substitute="\s*\n\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
@@ -432,7 +432,7 @@ OP Headset
 
 ```
 
-> ✏️ Remove whitespace characters at the end of each lines.  
+> ✏️ Remove whitespace characters at the end of each line.  
 > Regular expression `(?m).*\S\K\s*` Substitution `\n` - [https://regex101.com/r/QS1J9w/3](https://regex101.com/r/QS1J9w/3)
 
 ```
