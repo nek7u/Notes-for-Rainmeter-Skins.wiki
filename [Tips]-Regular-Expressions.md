@@ -198,6 +198,8 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"\A[\s\S]*\S\K(*SKIP)\s+\z":""` - [https://regex101.com/r/yk6az1/2](https://regex101.com/r/yk6az1/2)  
 > `"\A[\s\S]*\S\K(?(?=\s)\s+)\z":""` - [https://regex101.com/r/yk6az1/1](https://regex101.com/r/yk6az1/1)  
 
+<details><summary>Other Regex</summary>
+<p><br></p>
 
 > ⁉️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents. The `^[\s\S]*\S\K\s+$` has an issue.
 > ```ini
@@ -229,6 +231,8 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > RegExpSubstitute=1
 > Substitute="(?:^\s+|\s+$)":""
 > ```
+
+</details>
 
 > 💡 Trimming whitespace characters for mulibyte languages  
 > ```ini
@@ -268,6 +272,9 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
 > `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/akhacM/2](https://regex101.com/r/akhacM/3)  
 
+<details><summary>Other Regex</summary>
+<p><br></p>
+
 > ⁉️ **19+88+4+10** steps. Trim each line, trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
@@ -301,6 +308,8 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `"\s*\n\s*":"[\10]"` - [https://regex101.com/r/4fXaqs/1](https://regex101.com/r/4fXaqs/1)  
 > `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
 > `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/akhacM/1](https://regex101.com/r/akhacM/1)  
+
+</details>
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
@@ -338,11 +347,16 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 >  
 > `\A.+\z|\A[\s\S]*\n\K.+\z` - [https://regex101.com/r/ucqPuw/1](https://regex101.com/r/ucqPuw/1)  
 
+<details><summary>Other Regex</summary>
+<p><br></p>
+
 > ⁉️ **23** steps. Matching last line. This expression is simple but regex engine parse from the beginning of the string. If there are tons of lines, it will take more time to parse.
 > ```ini
 > InlinePattern2=(?m)^.*\z
 > ```
 > `(?m)` Multi line. Causes ^ and $ to match the begin/end of each line. `\z` Very End of String
+
+</details>
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
