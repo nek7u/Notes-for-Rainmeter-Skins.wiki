@@ -103,9 +103,11 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 `\s` is character class for whitespace. `[\t\n\v\f\r ]`  
 
 For multibyte languages  
+> `\h` Matches spaces, tabs, non-breaking/mathematical/ideographic spaces, and so on. Works with Unicode.  
+> `[\t\x{00A0}\x{1680}\x{180E}\x{2000}\x{2001}\x{2002}\x{2003}\x{2004}\x{2005}\x{2006}\x{2007}\x{2008}\x{2009}\x{200A}\x{202F}\x{205F}\x{3000}]`  
 
-`[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}\x{FEFF}]`  
-> Unicode character from [here](https://github.com/php/php-src/issues/9216#issuecomment-1201689675)  
+> `[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}\x{FEFF}]`  
+> Unicode character from [here](https://github.com/php/php-src/issues/9216#issuecomment-1201689675)   
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
