@@ -41,7 +41,7 @@ Hex|F4|F3|F1|F0|EF|ED|EC|EB|E9|E8|E7|E5
 **Font size**|9|10|11|12|13|14|15|16|17|18|19|20
 
 Calculate font size in point? ... There is no basis.  
-`Font size = math.round((256 - [First byte]) * 72 / [dpi])`  
+❓ `Font size = math.round((256 - [First byte]) * 72 / [dpi])`  
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
