@@ -10,9 +10,9 @@ Yu Gothic UI|2724|2048|Japanese
 Leelawadee UI|2724|2048|Thai, Cambodia (Khmer)
 Malgun Gothic|2724|2048|Korean
 Nirmala UI|2724|2048|India (Hindi, Bangla, Marathi, Telugu, Tamil, etc),<br>Sri Lanka (Sinhala)
-Microsoft YaHei UI|2601|2048|Chinese Simplified
-Microsoft JhengHei UI|2601|2048|Chinese Traditional (Taiwan, Hong Kong)
-Ebrima|2781|2048|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
+Microsoft YaHei UI|**2601**|2048|Chinese Simplified
+Microsoft JhengHei UI|**2601**|2048|Chinese Traditional (Taiwan, Hong Kong)
+Ebrima|**2781**|2048|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
 
 
 
