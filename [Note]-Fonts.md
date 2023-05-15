@@ -76,7 +76,7 @@ Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/window
 
 Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-
-29-|53,00,65,00,67,00,6f,00,<br>65,00,20,00,55,00,49,00|00,53,00,65,00,67,00,6f,<br>00,65,00,20,00,55,00,49||Char|lfFaceName|0053=S ([Unicode](https://en.wikibooks.org/wiki/Unicode/Character_reference/0000-0FFF)),<br>ie. **Segoe UI**
+29-|53,00,65,00,67,00,6f,00,<br>65,00,20,00,55,00,49,00|00,53,00,65,00,67,00,6f,<br>00,65,00,20,00,55,00,49|-|Char|lfFaceName|0053=S ([Unicode](https://en.wikibooks.org/wiki/Unicode/Character_reference/0000-0FFF)),<br>ie. **Segoe UI**
 
 > [LOGFONTA structure (wingdi.h)](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)  
 > [Endian(LE, BE)](https://en.wikipedia.org/wiki/Endianness#Overview)  
