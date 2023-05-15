@@ -58,7 +58,7 @@ Windows Registry Editor Version 5.00
 
 **UTF-16 [LE](https://en.wikipedia.org/wiki/Endianness#Overview)**
 
-Entry|Value(LE)|Value(BE)||ByteType|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
+Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-
 1-4|f4,ff,ff,ff|ff,ff,ff,f4|4|Long|lfHeight|
 5-8|00,00,00,00|00,00,00,00|4|Long|lfWidth|
@@ -80,7 +80,7 @@ Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/window
 
 > [LOGFONTA structure (wingdi.h)](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)  
 > [Endian(LE, BE)](https://en.wikipedia.org/wiki/Endianness#Overview)  
-
+> [Data Type Ranges](https://learn.microsoft.com/cpp/cpp/data-type-ranges)  
 
 
 
