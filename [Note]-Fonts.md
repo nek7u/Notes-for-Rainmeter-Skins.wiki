@@ -18,7 +18,10 @@ Ebrima|**2781**|2048|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
 > ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/various-font-metrics.png)  
 > image file from [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
 
+<!--
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
 
 **Windows UI**
 ```
@@ -43,6 +46,7 @@ Hex|F4|F3|F1|F0|EF|ED|EC|EB|E9|E8|E7|E5
 Calculate font size in point? ... There is no basis.  
 ❓ `Font size = math.round((256 - [First byte]) * 72 / [dpi])`  
 
+-->
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
