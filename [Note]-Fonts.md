@@ -64,7 +64,7 @@ Windows Registry Editor Version 5.00
 
 Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-
-1-4|f4,ff,ff,ff|ff,ff,ff,f4|4|Long|lfHeight|-12
+1-4|f4,ff,ff,ff|ff,ff,ff,f4|4|Long|lfHeight|-12<br>PointSize = math.round(math.abs(-12)*72/96)
 5-8|00,00,00,00|00,00,00,00|4|Long|lfWidth|
 9-12|00,00,00,00|00,00,00,00|4|Long|lfEscapement|
 13-16|00,00,00,00|00,00,00,00|4|Long|lfOrientation|
