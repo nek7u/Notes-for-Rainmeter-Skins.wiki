@@ -1,4 +1,5 @@
-**System fonts in Windows**
+**System fonts in Windows** 
+> [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts)  
 
 Font|Line spacing|EM height|Language / Region
 :-|:-:|:-:|:-
