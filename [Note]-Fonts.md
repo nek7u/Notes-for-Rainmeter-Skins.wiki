@@ -45,3 +45,45 @@ Calculate font size in point? ... There is no basis.
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+"MenuFont"=hex:f4,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,00,\
+  00,00,01,00,00,05,00,53,00,65,00,67,00,6f,00,65,00,20,00,55,00,49,00,00,00,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+```
+
+**UTF-16 [LE](https://en.wikipedia.org/wiki/Endianness#Overview)**
+
+Entry|Value(LE)|Value(BE)||ByteType|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
+:-:|:-:|:-:|:-:|:-:|:-:|:-
+1-4|f4,ff,ff,ff|ff,ff,ff,f4|4|Long|lfHeight|
+5-8|00,00,00,00|00,00,00,00|4|Long|lfWidth|
+9-12|00,00,00,00|00,00,00,00|4|Long|lfEscapement|
+13-16|00,00,00,00|00,00,00,00|4|Long|lfOrientation|
+17-20|90,01,00,00|00,00,01,90|4|Long|lfWeight|0190(hex)=400(dec),<br>ie. Font weight is **Regular**
+21|00|00|1|Byte|lfItalic|00=Normal, 01=Italic
+22|00|00|1|Byte|lfUnderline|
+23|00|00|1|Byte|lfStrikeOut|
+24|01|01|1|Byte|lfCharSet|
+25|00|00|1|Byte|lfOutPrecision|
+26|00|00|1|Byte|lfClipPrecision|
+27|05|05|1|Byte|lfQuality|
+28|00|00|1|Byte|lfPitchAndFamily|
+
+Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
+:-:|:-:|:-:|:-:|:-:|:-:|:-
+29-|53,00,65,00,67,00,6f,00,<br>65,00,20,00,55,00,49,00|00,53,00,65,00,67,00,6f,<br>00,65,00,20,00,55,00,49||Char|lfFaceName|0053=S ([Unicode](https://en.wikibooks.org/wiki/Unicode/Character_reference/0000-0FFF)),<br>ie. **Segoe UI**
+
+> [LOGFONTA structure (wingdi.h)](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)  
+> [Endian(LE, BE)](https://en.wikipedia.org/wiki/Endianness#Overview)  
+
+
+
+
+
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
