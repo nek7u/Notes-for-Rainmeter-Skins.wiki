@@ -50,6 +50,10 @@ Calculate font size in point? ... There is no basis.
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
+**Registry binary string and data structure**  
+
+UTF-16 [LE](https://en.wikipedia.org/wiki/Endianness#Overview)  
+
 ```
 Windows Registry Editor Version 5.00
 
@@ -60,7 +64,6 @@ Windows Registry Editor Version 5.00
   00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
 ```
 
-**UTF-16 [LE](https://en.wikipedia.org/wiki/Endianness#Overview)**
 
 Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-
@@ -72,7 +75,7 @@ Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/window
 21|00|00|1|Byte|lfItalic|00=false, 01=true
 22|00|00|1|Byte|lfUnderline|00=false, 01=true
 23|00|00|1|Byte|lfStrikeOut|00=false, 01=true
-24|01|01|1|Byte|lfCharSet|
+24|01|01|1|Byte|lfCharSet|[CharacterSet Enumeration](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/0d0b32ac-a836-4bd2-a112-b6000a1b4fc9)
 25|00|00|1|Byte|lfOutPrecision|
 26|00|00|1|Byte|lfClipPrecision|
 27|05|05|1|Byte|lfQuality|
@@ -89,7 +92,7 @@ lfHeight = -MulDiv(PointSize, GetDeviceCaps(hDC, LOGPIXELSY), 72);
 > [LOGFONTA structure (wingdi.h)](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)  
 > [Endian(LE, BE)](https://en.wikipedia.org/wiki/Endianness#Overview)  
 > [Data Type Ranges](https://learn.microsoft.com/cpp/cpp/data-type-ranges)  
-
+> [https://superuser.com/a/859430](https://superuser.com/a/859430)  
 
 
 
