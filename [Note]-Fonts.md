@@ -75,11 +75,11 @@ Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/window
 21|00|00|1|Byte|lfItalic|00=false, 01=true
 22|00|00|1|Byte|lfUnderline|00=false, 01=true
 23|00|00|1|Byte|lfStrikeOut|00=false, 01=true
-24|01|01|1|Byte|lfCharSet|[CharacterSet Enumeration](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/0d0b32ac-a836-4bd2-a112-b6000a1b4fc9)
+24|01|01|1|Byte|lfCharSet|01=DEFAULT_CHARSET<br>[CharacterSet Enumeration](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/0d0b32ac-a836-4bd2-a112-b6000a1b4fc9)
 25|00|00|1|Byte|lfOutPrecision|
 26|00|00|1|Byte|lfClipPrecision|
-27|05|05|1|Byte|lfQuality|
-28|00|00|1|Byte|lfPitchAndFamily|
+27|05|05|1|Byte|lfQuality|05=CLEARTYPE_QUALITY<br>[FontQuality Enumeration](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/9518fece-d2f2-4799-9df6-ba3db1d73371)
+28|00|00|1|Byte|lfPitchAndFamily|[PitchAndFamily Object](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/22dbe377-aec4-4669-88e6-b8fdd9351d76)
 
 Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-
