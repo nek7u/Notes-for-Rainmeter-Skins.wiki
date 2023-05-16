@@ -1,4 +1,4 @@
-**System fonts in Windows** 
+**System UI fonts in Windows** 
 
 Font|Line spacing|EM height|Language / Region
 :-|:-:|:-:|:-
@@ -18,35 +18,7 @@ Ebrima|**2781**|2048|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
 > ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/various-font-metrics.png)  
 > image file from [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
 
-<!--
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
-
-
-**Windows UI**
-```
-Windows Registry Editor Version 5.00
-
-[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
-"MenuFont"=hex:f4,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,00,\
-  00,00,01,00,00,05,00,53,00,65,00,67,00,6f,00,65,00,20,00,55,00,49,00,00,00,\
-  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,\
-  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
-```
-
-> Font size is defind at the first byte
-> https://superuser.com/a/1069328  
-
-**First byte** and **Font size** in point (96 dpi)
-Hex|F4|F3|F1|F0|EF|ED|EC|EB|E9|E8|E7|E5
-:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-(Dec)|244|243|241|240|239|237|236|235|233|232|231|229
-**Font size**|9|10|11|12|13|14|15|16|17|18|19|20
-
-Calculate font size in point? ... There is no basis.  
-❓ `Font size = math.round((256 - [First byte]) * 72 / [dpi])`  
-
--->
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
@@ -65,7 +37,7 @@ Windows Registry Editor Version 5.00
 ```
 
 
-Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
+Entry|Value (LE)|Value (BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-
 1-4|f4,ff,ff,ff|ff,ff,ff,f4|4|Long|lfHeight|-12<br>PointSize = math.round(math.abs(-12)*72/96)
 5-8|00,00,00,00|00,00,00,00|4|Long|lfWidth|
@@ -81,7 +53,7 @@ Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/window
 27|05|05|1|Byte|lfQuality|05=CLEARTYPE_QUALITY<br>[FontQuality Enumeration](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/9518fece-d2f2-4799-9df6-ba3db1d73371)
 28|00|00|1|Byte|lfPitchAndFamily|[PitchAndFamily Object](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/22dbe377-aec4-4669-88e6-b8fdd9351d76)
 
-Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
+Entry|Value (LE)|Value (BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-
 29-|53,00,65,00,67,00,6f,00,<br>65,00,20,00,55,00,49,00|00,53,00,65,00,67,00,6f,<br>00,65,00,20,00,55,00,49|-|Char|lfFaceName|0053=S ([Unicode](https://en.wikibooks.org/wiki/Unicode/Character_reference/0000-0FFF)),<br>ie. **Segoe UI**
 
@@ -98,3 +70,45 @@ lfHeight = -MulDiv(PointSize, GetDeviceCaps(hDC, LOGPIXELSY), 72);
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+
+**Windows System UI font**
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+"MenuFont"=hex:f4,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,00,\
+  00,00,01,00,00,05,00,53,00,65,00,67,00,6f,00,65,00,20,00,55,00,49,00,00,00,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+```
+
+**First 4 bytes** and **Font size** in point (96 dpi)  
+
+Hex (LE)|Hex (BE)|Pixels|Points
+:-:|:-:|:-:|:-:
+F4FFFFFF|FFFFFFF4|-12|9
+F3FFFFFF|FFFFFFF3|-13|10
+F1FFFFFF|FFFFFFF1|-15|11
+F0FFFFFF|FFFFFFF0|-16|12
+EFFFFFFF|FFFFFFEF|-17|13
+EDFFFFFF|FFFFFFED|-19|14
+ECFFFFFF|FFFFFFEC|-20|15
+EBFFFFFF|FFFFFFEB|-21|16
+E9FFFFFF|FFFFFFE9|-23|17
+E8FFFFFF|FFFFFFE8|-24|18
+E7FFFFFF|FFFFFFE7|-25|19
+E5FFFFFF|FFFFFFE5|-27|20
+
+`Font size (in point) = math.round(math.abs([First 4 bytes]) * 72 / [LogPixels dpi])`  
+
+
+
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+
