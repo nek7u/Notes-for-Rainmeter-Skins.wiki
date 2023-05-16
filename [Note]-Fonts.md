@@ -69,9 +69,9 @@ Entry|Value(LE)|Value(BE)|Byte|Type|[Members](https://learn.microsoft.com/window
 9-12|00,00,00,00|00,00,00,00|4|Long|lfEscapement|
 13-16|00,00,00,00|00,00,00,00|4|Long|lfOrientation|
 17-20|90,01,00,00|00,00,01,90|4|Long|lfWeight|0190(hex)=400(dec),<br>ie. Font weight is **Regular**
-21|00|00|1|Byte|lfItalic|00=Normal, 01=Italic
-22|00|00|1|Byte|lfUnderline|
-23|00|00|1|Byte|lfStrikeOut|
+21|00|00|1|Byte|lfItalic|00=false, 01=true
+22|00|00|1|Byte|lfUnderline|00=false, 01=true
+23|00|00|1|Byte|lfStrikeOut|00=false, 01=true
 24|01|01|1|Byte|lfCharSet|
 25|00|00|1|Byte|lfOutPrecision|
 26|00|00|1|Byte|lfClipPrecision|
