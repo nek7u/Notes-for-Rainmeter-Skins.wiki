@@ -56,8 +56,8 @@ E8FFFFFF|FFFFFFE8|-24|18
 E7FFFFFF|FFFFFFE7|-25|19
 E5FFFFFF|FFFFFFE5|-27|20
 
-`Font size (in point) = math.round(math.abs([First 4 bytes]) * 72 / [LogPixels dpi])`  
-
+> `Font size (in point) = math.round(math.abs([First 4 bytes]) * 72 / [LogPixels dpi])`  
+> Data type is `long`, 4 bytes, -2,147,483,648 to 2,147,483,647  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
