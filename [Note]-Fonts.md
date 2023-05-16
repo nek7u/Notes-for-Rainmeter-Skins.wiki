@@ -19,6 +19,45 @@ Ebrima|**2781**|2048|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
 > image file from [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
 
 
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+
+
+**Windows System UI font size**
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+"MenuFont"=hex:f4,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,00,\
+  00,00,01,00,00,05,00,53,00,65,00,67,00,6f,00,65,00,20,00,55,00,49,00,00,00,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+
+; "CaptionFont"=
+; "IconFont"=
+; "MessageFont"=
+; "SmCaptionFont"=
+; "StatusFont"=
+```
+
+**First 4 bytes** and **Font size** in point (96 dpi)  
+
+Hex (LE)|Hex (BE)|Pixels|Points
+:-:|:-:|:-:|:-:
+F4FFFFFF|FFFFFFF4|-12|9
+F3FFFFFF|FFFFFFF3|-13|10
+F1FFFFFF|FFFFFFF1|-15|11
+F0FFFFFF|FFFFFFF0|-16|12
+EFFFFFFF|FFFFFFEF|-17|13
+EDFFFFFF|FFFFFFED|-19|14
+ECFFFFFF|FFFFFFEC|-20|15
+EBFFFFFF|FFFFFFEB|-21|16
+E9FFFFFF|FFFFFFE9|-23|17
+E8FFFFFF|FFFFFFE8|-24|18
+E7FFFFFF|FFFFFFE7|-25|19
+E5FFFFFF|FFFFFFE5|-27|20
+
+`Font size (in point) = math.round(math.abs([First 4 bytes]) * 72 / [LogPixels dpi])`  
+
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
@@ -72,39 +111,6 @@ lfHeight = -MulDiv(PointSize, GetDeviceCaps(hDC, LOGPIXELSY), 72);
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
 
-
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
-
-
-**Windows System UI font**
-```
-Windows Registry Editor Version 5.00
-
-[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
-"MenuFont"=hex:f4,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,00,\
-  00,00,01,00,00,05,00,53,00,65,00,67,00,6f,00,65,00,20,00,55,00,49,00,00,00,\
-  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,\
-  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
-```
-
-**First 4 bytes** and **Font size** in point (96 dpi)  
-
-Hex (LE)|Hex (BE)|Pixels|Points
-:-:|:-:|:-:|:-:
-F4FFFFFF|FFFFFFF4|-12|9
-F3FFFFFF|FFFFFFF3|-13|10
-F1FFFFFF|FFFFFFF1|-15|11
-F0FFFFFF|FFFFFFF0|-16|12
-EFFFFFFF|FFFFFFEF|-17|13
-EDFFFFFF|FFFFFFED|-19|14
-ECFFFFFF|FFFFFFEC|-20|15
-EBFFFFFF|FFFFFFEB|-21|16
-E9FFFFFF|FFFFFFE9|-23|17
-E8FFFFFF|FFFFFFE8|-24|18
-E7FFFFFF|FFFFFFE7|-25|19
-E5FFFFFF|FFFFFFE5|-27|20
-
-`Font size (in point) = math.round(math.abs([First 4 bytes]) * 72 / [LogPixels dpi])`  
 
 
 
