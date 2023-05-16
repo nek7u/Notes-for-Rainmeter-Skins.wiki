@@ -39,7 +39,7 @@ Windows Registry Editor Version 5.00
 ; "StatusFont"=
 ```
 
-**First 4 bytes** and **Font size** in point (96 dpi)  
+**First 4 bytes** and **Font size** (96 dpi)  
 
 Hex (LE)|Hex (BE)|Pixels|Points
 :-:|:-:|:-:|:-:
