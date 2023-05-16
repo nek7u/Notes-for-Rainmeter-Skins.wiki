@@ -58,7 +58,25 @@ E5FFFFFF|FFFFFFE5|-27|20
 
 > Data type is **long**, 4 bytes, -2,147,483,648 to 2,147,483,647  
 
-> `Font size (in point) = math.round(math.abs([First 4 bytes]) * 72 / [LogPixels dpi])`  
+> `Font size (in point) = math.round(math.abs([First 4 bytes]) * 72 / [LogPixelsY dpi])`  
+
+<p><br></p>
+
+How to get LogPixelsY value?
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontDPI]
+"LogPixels"=dword:00000060
+```
+
+```cmd
+C:\> wmic.exe path Win32_DisplayConfiguration get LogPixels /format:value | find "="
+LogPixels=96
+
+C:\> wmic.exe path Win32_DesktopMonitor get PixelsPerYLogicalInch /format:value | find "="
+PixelsPerYLogicalInch=96
+```
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
