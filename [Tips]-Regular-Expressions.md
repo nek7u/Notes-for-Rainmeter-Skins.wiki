@@ -67,7 +67,7 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global
 > rainmeter/Library/[Measure.cpp](https://github.com/rainmeter/rainmeter/blob/cfb214594488630ac5717e273c793fe3cc6f9eab/Library/Measure.cpp#L237)  
 
 
-I don't understand C++ code at all, **Measure Substitute** and **String meter InliePattern** behaves something like:
+I don't understand C++ code at all, **Measure Substitute** and **String meter InliePattern** behaves as something like:
 ```
 while(match_result is true)
   match_result = string.replace("test string", /regular expressions/g)
