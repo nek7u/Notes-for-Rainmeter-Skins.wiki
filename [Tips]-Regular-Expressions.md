@@ -62,7 +62,28 @@ regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `none`
 regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Substitution` REGEX FLAGS `global`
 * String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inline/#InlinePattern) option<br>
 regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global`
+
 > 💡 These settings are not exactry same with Rainmeter's behavior.  
+> rainmeter/Library/[Measure.cpp](https://github.com/rainmeter/rainmeter/blob/cfb214594488630ac5717e273c793fe3cc6f9eab/Library/Measure.cpp#L237)  
+
+
+I don't understand C++ code at all, **Measure Substitute** and **String meter InliePattern** do something like:
+```
+while(match_result)
+  match_result = /regular expressions/g
+end
+```
+> **TEST STRING** `1234ABCD`  
+> **REGULAR EXPRESSION** `^\d`  
+> 
+> * regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Substitution` REGEX FLAGS `global`  
+> **RESULT** `234ABCD`
+> 
+> * Rainmeter Measure Substitute  
+> **RESULT** `ABCD`
+
+
+
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
