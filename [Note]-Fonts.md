@@ -60,6 +60,32 @@ E5FFFFFF|FFFFFFE5|-27|20
 
 > `Font size (in point) = math.round(math.abs([First 4 bytes]) * 72 / [LogPixelsY dpi])`  
 
+<details><summary>Calclate font size from first byte</summary>
+
+<p><br></p>
+
+There is no basis for this formula.
+```
+math.round((256 - [first byte]) * 72 / 96)
+```
+
+Hex|Dec|Pixels|Points
+:-:|:-:|:-:|:-:
+F4|244|12|9
+F3|243|13|10
+F1|241|15|11
+F0|240|16|12
+EF|239|17|13
+ED|237|19|14
+EC|236|20|15
+EB|235|21|16
+E9|233|23|17
+E8|232|24|18
+E7|231|25|19
+E5|229|27|20
+
+</details>
+
 <p><br></p>
 
 How to get LogPixelsY value?
