@@ -12,8 +12,8 @@ Leelawadee UI|2048|2724|2210|514|Thai, Cambodia (Khmer)
 Nirmala UI|2048|2724|2210|514|India (Hindi, Bangla, Marathi,<br>Telugu, Tamil, etc),<br>Sri Lanka (Sinhala)
 Malgun Gothic|2048|2724|2229|495|Korean
 Microsoft YaHei UI|2048|**2601**|2080|521|Chinese Simplified
-Microsoft JhengHei UI|2048|**2601**|2080|521|Chinese Traditional (Taiwan, Hong Kong)
-Ebrima|2048|**2781**|2210|514|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
+Microsoft JhengHei UI|2048|**2601**|2080|521|Chinese Traditional<br>(Taiwan, Hong Kong)
+Ebrima|2048|**2781**|2210|514|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/various-font-metrics.png)  
 
