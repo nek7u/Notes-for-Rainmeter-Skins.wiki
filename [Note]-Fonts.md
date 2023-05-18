@@ -15,7 +15,7 @@ Microsoft YaHei UI|2048|**2601**|2080|521|Chinese Simplified
 Microsoft JhengHei UI|2048|**2601**|2080|521|Chinese Traditional<br>(Taiwan, Hong Kong)
 Ebrima|2048|**2781**|2210|514|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
 
-<img width="480" src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/ascent.descent.svg" />
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/ascent.descent.svg)
 
 ```ps1
 # PowerShell
