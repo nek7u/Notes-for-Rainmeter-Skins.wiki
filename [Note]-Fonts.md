@@ -67,7 +67,7 @@ E8FF FFFF|FFFF FFE8|-24|18
 E7FF FFFF|FFFF FFE7|-25|19
 E5FF FFFF|FFFF FFE5|-27|20
 
-> 💡 Windows Calculator Menu > Programmer, select DEC and hit `-12=`, you can get `FFFF FFF4`  
+> 💡 Windows Calculator Menu > Programmer, select DEC and hit `-12=`, you can see `FFFF FFF4` in HEX  
 
 Data type is **long**, 4 bytes, -2,147,483,648 to 2,147,483,647  
 > [Data Type Ranges](https://learn.microsoft.com/cpp/cpp/data-type-ranges)  
