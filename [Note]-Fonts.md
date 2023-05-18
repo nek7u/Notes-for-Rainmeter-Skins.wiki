@@ -19,7 +19,7 @@ Ebrima|2048|**2781**|2210|514|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
 
 ```ps1
 # PowerShell
-[void][System.Reflection.Assembly]::LoadWithPartialName('System.Drawing');(New-Object System.Drawing.Text.InstalledFontCollection).Families|%{"{0}, h={2}, s={1}, a={3}, d={4}" -f $_.GetName(1033), $_.GetEmHeight(0), $_.GetLineSpacing(0), $_.GetCellAscent(0), $_.GetCellDescent(0)}
+[void][System.Reflection.Assembly]::LoadWithPartialName('System.Drawing');(New-Object System.Drawing.Text.InstalledFontCollection).Families|%{"{0}, h={1}, s={2}, a={3}, d={4}" -f $_.GetName(1033), $_.GetEmHeight(0), $_.GetLineSpacing(0), $_.GetCellAscent(0), $_.GetCellDescent(0)}
 ```
 
 > fonts list from [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts)  
