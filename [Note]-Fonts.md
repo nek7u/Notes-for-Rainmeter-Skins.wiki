@@ -15,9 +15,8 @@ Microsoft YaHei UI|2048|**2601**|2080|521|Chinese Simplified
 Microsoft JhengHei UI|2048|**2601**|2080|521|Chinese Traditional (Taiwan, Hong Kong)
 Ebrima|2048|**2781**|2210|514|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
 
-> [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts)  
-
-> ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/various-font-metrics.png)  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/various-font-metrics.png)  
+> fonts list from [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts)  
 > image file from [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
 
 
