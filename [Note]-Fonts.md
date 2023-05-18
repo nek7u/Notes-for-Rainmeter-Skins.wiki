@@ -16,13 +16,16 @@ Microsoft JhengHei UI|2048|**2601**|2080|521|Chinese Traditional (Taiwan, Hong K
 Ebrima|2048|**2781**|2210|514|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/various-font-metrics.png)  
-> fonts list from [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts)  
-> image file from [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
 
 ```ps1
 # PowerShell
 [void][System.Reflection.Assembly]::LoadWithPartialName('System.Drawing');(New-Object System.Drawing.Text.InstalledFontCollection).Families|%{"{0}, h={2}, s={1}, a={3}, d={4}" -f $_.GetName(1033), $_.GetEmHeight(0), $_.GetLineSpacing(0), $_.GetCellAscent(0), $_.GetCellDescent(0)}
 ```
+
+> fonts list from [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts)  
+> image file from [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
+> [FontFamily Class](https://learn.microsoft.com/dotnet/api/system.drawing.fontfamily)  
+
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
