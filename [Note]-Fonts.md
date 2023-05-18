@@ -60,8 +60,9 @@ E8FFFFFF|FFFFFFE8|-24|18
 E7FFFFFF|FFFFFFE7|-25|19
 E5FFFFFF|FFFFFFE5|-27|20
 
-> Data type is **long**, 4 bytes, -2,147,483,648 to 2,147,483,647  
-
+Data type is **long**, 4 bytes, -2,147,483,648 to 2,147,483,647  
+> [Data Type Ranges](https://learn.microsoft.com/cpp/cpp/data-type-ranges)  
+> [Endian(LE, BE)](https://en.wikipedia.org/wiki/Endianness#Overview)  
 
 <details><summary>Calclate font size from first byte</summary>
 
@@ -150,8 +151,6 @@ lfHeight = -MulDiv(PointSize, GetDeviceCaps(hDC, LOGPIXELSY), 72);
 ```
 
 > [LOGFONTA structure (wingdi.h)](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)  
-> [Endian(LE, BE)](https://en.wikipedia.org/wiki/Endianness#Overview)  
-> [Data Type Ranges](https://learn.microsoft.com/cpp/cpp/data-type-ranges)  
 > [https://superuser.com/a/859430](https://superuser.com/a/859430)  
 
 
