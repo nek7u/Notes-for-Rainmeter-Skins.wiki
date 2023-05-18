@@ -174,7 +174,7 @@ REG_BINARY has total **92** bytes value. UTF-16 LE
 Bytes|Field
 :-:|:-
 28|LOGFONT Data, Flags 
-62|LOGFONT FaceName - 2 byte per charactor(Unicode), max **31** charactors
+62|LOGFONT FaceName - 2 byte per charactor ([Unicode](https://en.wikibooks.org/wiki/Unicode/Character_reference/0000-0FFF)), max **31** charactors
 2|[NUL] 0000
 
 
