@@ -23,8 +23,7 @@ Ebrima|2048|**2781**|2210|514|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya
 ```
 
 > fonts list from [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts)  
-> image file from [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
-> [FontFamily Class](https://learn.microsoft.com/dotnet/api/system.drawing.fontfamily)  
+> [FontFamily Class](https://learn.microsoft.com/dotnet/api/system.drawing.fontfamily), [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
