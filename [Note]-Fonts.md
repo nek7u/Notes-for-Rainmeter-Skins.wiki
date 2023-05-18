@@ -40,6 +40,9 @@ Windows Registry Editor Version 5.00
 ```
 
 **First 4 bytes** and **Font size** (96 dpi)  
+```
+Font size (in point) = math.round(math.abs([First 4 bytes]) * 72 / [LogPixelsY dpi])
+```  
 
 Hex (LE)|Hex (BE)|Pixels|Points
 :-:|:-:|:-:|:-:
@@ -58,7 +61,6 @@ E5FFFFFF|FFFFFFE5|-27|20
 
 > Data type is **long**, 4 bytes, -2,147,483,648 to 2,147,483,647  
 
-> `Font size (in point) = math.round(math.abs([First 4 bytes]) * 72 / [LogPixelsY dpi])`  
 
 <details><summary>Calclate font size from first byte</summary>
 
@@ -66,7 +68,7 @@ E5FFFFFF|FFFFFFE5|-27|20
 
 There is no basis for this formula.
 ```
-math.round((256 - [first byte]) * 72 / 96)
+Font size (in point) = math.round((256 - [first byte]) * 72 / 96)
 ```
 
 Hex|Dec|Pixels|Points
