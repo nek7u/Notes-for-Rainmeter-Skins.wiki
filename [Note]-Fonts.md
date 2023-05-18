@@ -100,6 +100,13 @@ E5|229|27|20
 <p><br></p>
 
 How to get LogPixelsY value?
+
+```c++
+// C++
+GetDeviceCaps(hDC, LOGPIXELSY)
+```
+> [GetDeviceCaps function (wingdi.h)](https://learn.microsoft.com/windows/win32/api/wingdi/nf-wingdi-getdevicecaps)
+
 ```
 Windows Registry Editor Version 5.00
 
@@ -161,6 +168,14 @@ lfHeight = -MulDiv(PointSize, GetDeviceCaps(hDC, LOGPIXELSY), 72);
 > [https://superuser.com/a/859430](https://superuser.com/a/859430)  
 
 
+> ❓ Why Windows has 31 charactors limit for Font face name length?  
+REG_BINARY has total **92** bytes value. UTF-16 LE   
+
+Bytes|Field
+:-:|:-
+28|LOGFONT Data, Flags 
+62|LOGFONT FaceName - 2 byte per charactor(Unicode), max **31** charactors
+2|[NUL] 0000
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
