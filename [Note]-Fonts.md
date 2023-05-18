@@ -1,6 +1,6 @@
 ### Windows System UI Fonts  
 
-**System UI fonts in Windows** 
+**UI fonts by language/region** 
 
 Font|EM height|Line spacing|Ascent|Descent|Language / Region
 :-|:-:|:-:|:-:|:-:|:-
@@ -24,7 +24,7 @@ Ebrima|2048|**2781**|2210|514|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
 
 
-**Windows System UI font size**
+**UI font size**
 ```
 Windows Registry Editor Version 5.00
 
