@@ -4,12 +4,12 @@
 
 Font|EM height|Line spacing|Ascent|Descent|Language / Region
 :-|:-:|:-:|:-:|:-:|:-
-Segoe UI|2048|2724|2210|514|Latin, Cyrillic, Greek, Turkish, Hebrew, Arabic, Vietnamese
-Segoe UI Variable|2048|2724|2210|514|Latin, Cyrillic, Greek, Turkish, Hebrew, Arabic, Vietnamese
+Segoe UI|2048|2724|2210|514|Latin, Cyrillic, Greek, Turkish,<br>Hebrew, Arabic, Vietnamese
+Segoe UI Variable|2048|2724|2210|514|Latin, Cyrillic, Greek, Turkish,<br>Hebrew, Arabic, Vietnamese
 Gadugi|2048|2724|2210|514|Cherokee
 Yu Gothic UI|2048|2724|2210|514|Japanese
 Leelawadee UI|2048|2724|2210|514|Thai, Cambodia (Khmer)
-Nirmala UI|2048|2724|2210|514|India (Hindi, Bangla, Marathi, Telugu, Tamil, etc),<br>Sri Lanka (Sinhala)
+Nirmala UI|2048|2724|2210|514|India (Hindi, Bangla, Marathi,<br>Telugu, Tamil, etc),<br>Sri Lanka (Sinhala)
 Malgun Gothic|2048|2724|2229|495|Korean
 Microsoft YaHei UI|2048|**2601**|2080|521|Chinese Simplified
 Microsoft JhengHei UI|2048|**2601**|2080|521|Chinese Traditional (Taiwan, Hong Kong)
