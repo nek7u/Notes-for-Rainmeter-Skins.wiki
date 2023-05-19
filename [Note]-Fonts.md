@@ -6,6 +6,8 @@ Font|EM height|Line spacing|Ascent|Descent|Language / Region
 :-|:-:|:-:|:-:|:-:|:-
 Segoe UI|2048|2724|2210|514|Latin, Cyrillic, Greek, Turkish,<br>Hebrew, Arabic, Vietnamese
 Segoe UI Variable|2048|2724|2210|514|Latin, Cyrillic, Greek, Turkish,<br>Hebrew, Arabic, Vietnamese
+Segoe UI Emoji|2048|2724|2210|514|
+Segoe UI Symbol|2048|2724|2210|514|
 Gadugi|2048|2724|2210|514|Cherokee
 Yu Gothic UI|2048|2724|2210|514|Japanese
 Leelawadee UI|2048|2724|2210|514|Thai, Cambodia (Khmer)
