@@ -156,7 +156,7 @@ Entry|Value (LE)|Value (BE)|Byte|Type|[Members](https://learn.microsoft.com/wind
 25|00|00|1|Byte|lfOutPrecision|
 26|00|00|1|Byte|lfClipPrecision|
 27|05|05|1|Byte|lfQuality|05=CLEARTYPE_QUALITY<br>[FontQuality Enumeration](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/9518fece-d2f2-4799-9df6-ba3db1d73371)
-28|00|00|1|Byte|lfPitchAndFamily|[PitchAndFamily Object](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/22dbe377-aec4-4669-88e6-b8fdd9351d76)
+28|00|00|1|Byte|lfPitchAndFamily|[PitchAndFamily Object](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/b73da50d-697d-41bd-bc51-213fd1c68a2e)
 
 Entry|Value (LE)|Value (BE)|Byte|Type|[Members](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-logfonta)|Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-
