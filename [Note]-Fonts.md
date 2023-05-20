@@ -155,8 +155,8 @@ Entry|Value (LE)|Value (BE)|Byte|Type|[Members](https://learn.microsoft.com/wind
 22|00|00|1|Byte|lfUnderline|00=false, 01=true
 23|00|00|1|Byte|lfStrikeOut|00=false, 01=true
 24|01|01|1|Byte|lfCharSet|01=DEFAULT_CHARSET<br>[CharacterSet Enumeration](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/0d0b32ac-a836-4bd2-a112-b6000a1b4fc9)
-25|00|00|1|Byte|lfOutPrecision|
-26|00|00|1|Byte|lfClipPrecision|
+25|00|00|1|Byte|lfOutPrecision|[OutPrecision Enumeration](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/28ebf288-63cf-4b64-9113-410a63cf792d)
+26|00|00|1|Byte|lfClipPrecision|[ClipPrecision Flags](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/c85e4c50-f581-4d22-826c-854e7b50e75d)
 27|05|05|1|Byte|lfQuality|05=CLEARTYPE_QUALITY<br>[FontQuality Enumeration](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/9518fece-d2f2-4799-9df6-ba3db1d73371)
 28|00|00|1|Byte|lfPitchAndFamily|[PitchAndFamily Object](https://learn.microsoft.com/openspecs/windows_protocols/ms-wmf/b73da50d-697d-41bd-bc51-213fd1c68a2e)
 
