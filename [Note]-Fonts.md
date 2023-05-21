@@ -36,16 +36,18 @@ Ebrima|2048|**2781**|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
 <!-- ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/ascent
 .descent.svg) -->
 
-> **EM height, Line spacing, Cell Ascent, Cell Descent**  
+> **EM height, Line spacing**  
 ```ps1
 # PowerShell
 [void][System.Reflection.Assembly]::LoadWithPartialName('System.Drawing');(New-Object System.Drawing.Text.InstalledFontCollection).Families|%{"{0}, h={1}, s={2}, a={3}, d={4}" -f $_.GetName(1033), $_.GetEmHeight(0), $_.GetLineSpacing(0), $_.GetCellAscent(0), $_.GetCellDescent(0)}
 ```
 
+<!--
 > **EM size, Ascent, Descent**  
 > FontForge, Menu > Element > Font Info > General  
 > FontForge, Menu > Element > Font Info > OS/2 > Metrics  
 > [about Win Ascent, Win Descent](https://fontforge.org/archive/faq.html#linespace)  
+-->
 
 > fonts list from [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts)  
 > [FontFamily Class](https://learn.microsoft.com/dotnet/api/system.drawing.fontfamily), [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
