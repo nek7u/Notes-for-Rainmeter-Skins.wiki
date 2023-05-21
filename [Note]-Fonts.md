@@ -2,14 +2,14 @@
 
 **UI fonts by language/region** 
 
-Font|EM height|Line spacing|Ascent|Descent|Language / Region
+Font|EM height<br>EM Size|Line spacing|Cell Ascent<br>Ascent|Cell Descent<br>Descent|Language / Region
 :-|:-:|:-:|:-:|:-:|:-
-Segoe UI|2048|2724|2210|514|Latin, Cyrillic, Greek, Turkish,<br>Hebrew, Arabic, Vietnamese
-Segoe UI Variable|2048|2724|2210|514|Latin, Cyrillic, Greek, Turkish,<br>Hebrew, Arabic, Vietnamese
-Segoe UI Emoji|2048|2724|2210|514|
-Segoe UI Symbol|2048|2724|2210|514|
-Gadugi|2048|2724|2210|514|Cherokee
-Yu Gothic UI|2048|2724|2210|514|Japanese
+Segoe UI|2048|2724|2210<br>1638|514<br>410|Latin, Cyrillic, Greek, Turkish,<br>Hebrew, Arabic, Vietnamese
+Segoe UI Variable|2048|2724|2210<br>1638|514<br>410|Latin, Cyrillic, Greek, Turkish,<br>Hebrew, Arabic, Vietnamese
+Segoe UI Emoji|2048|2724|2210<br>1638|514<br>410|
+Segoe UI Symbol|2048|2724|2210<br>1638|514<br>410|
+Gadugi|2048|2724|2210<br>1638|514<br>410|Cherokee
+Yu Gothic UI|2048|2724|2210<br>1638|514<br>410|Japanese
 Leelawadee UI|2048|2724|2210|514|Thai, Cambodia (Khmer)
 Nirmala UI|2048|2724|2210|514|India (Hindi, Bangla, Marathi,<br>Telugu, Tamil, etc),<br>Sri Lanka (Sinhala)
 Malgun Gothic|2048|2724|2229|495|Korean
@@ -19,10 +19,16 @@ Ebrima|2048|**2781**|2210|514|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/ascent.descent.svg)
 
+> **EM height, Line spacing, Cell Ascent, Cell Descent**  
 ```ps1
 # PowerShell
 [void][System.Reflection.Assembly]::LoadWithPartialName('System.Drawing');(New-Object System.Drawing.Text.InstalledFontCollection).Families|%{"{0}, h={1}, s={2}, a={3}, d={4}" -f $_.GetName(1033), $_.GetEmHeight(0), $_.GetLineSpacing(0), $_.GetCellAscent(0), $_.GetCellDescent(0)}
 ```
+
+> **EM size, Ascent, Descent**  
+> FontForge, Menu > Element > Font Info > General  
+> FontForge, Menu > Element > Font Info > OS/2 > Metrics  
+> [about Win Ascent, Win Descent](https://fontforge.org/archive/faq.html#linespace)  
 
 > fonts list from [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts)  
 > [FontFamily Class](https://learn.microsoft.com/dotnet/api/system.drawing.fontfamily), [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
