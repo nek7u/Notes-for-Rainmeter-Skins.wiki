@@ -198,7 +198,7 @@ lfHeight = -MulDiv(PointSize, GetDeviceCaps(hDC, LOGPIXELSY), 72);
 
 
 Windows has **31** charactors limit for Font face name length.  
-**MenuFont** REG_BINARY has total **92** bytes value. UTF-16 LE   
+**MenuFont** REG_BINARY value has total **92** bytes size. UTF-16 LE   
 
 Bytes|Field
 :-:|:-
