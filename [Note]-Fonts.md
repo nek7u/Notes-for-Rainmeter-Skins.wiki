@@ -204,7 +204,7 @@ Bytes|Field
 :-:|:-
 28|LOGFONT Data, Flags 
 62|LOGFONT FaceName - 2 byte per charactor ([Unicode](https://en.wikibooks.org/wiki/Unicode/Character_reference/0000-0FFF)), max **31** charactors
-2|[NUL] 0000
+2|[NUL] 0000, Null-terminated string
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
