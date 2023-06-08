@@ -21,17 +21,17 @@ Ebrima|2048|**2781**|2210<br>1638|514<br>410|Ethiopia (Amharic, Tigrinya),<br>Er
 
 Font|EM height|Line spacing|Language / Region
 :-|:-:|:-:|:-
-Segoe UI|2048|2724|Latin, Cyrillic, Greek, Turkish,Hebrew, Arabic, Vietnamese
-Segoe UI Variable|2048|2724|Latin, Cyrillic, Greek, Turkish,Hebrew, Arabic, Vietnamese
+Segoe UI|2048|2724|Latin, Cyrillic, Greek, Turkish, Hebrew, Arabic, Vietnamese
+Segoe UI Variable|2048|2724|Latin, Cyrillic, Greek, Turkish, Hebrew, Arabic, Vietnamese
 Segoe UI Emoji|2048|2724|
 Segoe UI Symbol|2048|2724|
 Gadugi|2048|2724|Cherokee
 Yu Gothic UI|2048|2724|Japanese
 Leelawadee UI|2048|2724|Thai, Cambodia (Khmer)
-Nirmala UI|2048|2724|India (Hindi, Bangla, Marathi,Telugu, Tamil, etc),<br>Sri Lanka (Sinhala)
+Nirmala UI|2048|2724|India (Hindi, Bangla, Marathi, Telugu, Tamil, etc),<br>Sri Lanka (Sinhala)
 Malgun Gothic|2048|2724|Korean
 Microsoft YaHei UI|2048|**2601**|Chinese Simplified
-Microsoft JhengHei UI|2048|**2601**|Chinese Traditional(Taiwan, Hong Kong)
+Microsoft JhengHei UI|2048|**2601**|Chinese Traditional (Taiwan, Hong Kong)
 Ebrima|2048|**2781**|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
 <!-- ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/ascent
 .descent.svg) -->
