@@ -1,2 +1,55 @@
+![Windows](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/master/wiki/images/misc/badge-windows10-11.svg) [![Rainmeter](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/badge-rainmeter44gt.svg)](https://www.rainmeter.net/) ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/badge-scalableskin.svg)
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p><br></p>
+
+## Rainmeter.ini Cleaner
+
+
+**What is this?**
+* Rainmeter.ini Cleaner is a [Rainmeter](https://www.rainmeter.net) skin for Microsoft Windows.  
+* This is a utility used to keep Rainmeter.ini clean.  
+* You can delete skin config name (entire section) in the Rainmeter.ini that is not exist.
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
+## Download
+
+📦 [Rainmeter_ini_Cleaner.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-06-10/Rainmeter_ini_Cleaner.rmskin) (196 KB, GitHub.com)  
+SHA256 `fe1508437968ebe861a9755a32b1db4b34acacf8b0efc13ac1076764114dda21`  
+
+> 💡 The default location of the skin installed  
+> &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\Rainmeter.ini Cleaner`  
+
+> ⚙️ Settings are saved in  
+> &nbsp;&nbsp;`Rainmeter.ini Cleaner\Config.inc`  
+> &nbsp;&nbsp;`Rainmeter.ini Cleaner\Settings.inc`  
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
+## Changelog  
+* 2023-06-10 (YYYY-MM-DD)  
+  * Initial release.
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
+## Acknowledgments
+
+**App**
+* [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
+
+**Plugins**
+* [ActionTimer](https://docs.rainmeter.net/manual/plugins/actiontimer/), [RunCommand](https://docs.rainmeter.net/manual/plugins/runcommand/) by [Brian](https://github.com/brianferguson)
+* [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
+
+**Addon**
+* [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (32 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `b994ae5cbfb5ad308656e9a8bf7a4a866fdeb9e23699f89f048d7f92e6bb8577`  
+
+**Fonts**
+* [tabler Icons](https://github.com/tabler/tabler-icons) by [Paweł Kuna](https://github.com/codecalm)
+
+**Code & Techniques**
+* [Advanced custom skin context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)
+* [#CURRENTSECTION# as a variable](https://forum.rainmeter.net/viewtopic.php?t=37787) by [Active Colors](https://www.deviantart.com/activecolors)  
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
