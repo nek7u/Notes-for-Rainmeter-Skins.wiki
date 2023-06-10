@@ -4,6 +4,15 @@
 
 ## Rainmeter.ini Cleaner
 
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/rainmeter_ini_cleaner/skin.preview.png)  
+
+<details><summary>Animated preview</summary>
+
+<p><br></p>
+
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/rainmeter_ini_cleaner/rainmeter_ini_cleaner.gif)
+
+</details>
 
 **What is this?**
 * Rainmeter.ini Cleaner is a [Rainmeter](https://www.rainmeter.net) skin for Microsoft Windows.  
@@ -23,6 +32,9 @@ SHA256 `fe1508437968ebe861a9755a32b1db4b34acacf8b0efc13ac1076764114dda21`
 > ⚙️ Settings are saved in  
 > &nbsp;&nbsp;`Rainmeter.ini Cleaner\Config.inc`  
 > &nbsp;&nbsp;`Rainmeter.ini Cleaner\Settings.inc`  
+
+> 💡 Skin scaling  
+> &nbsp;&nbsp;Right-click on the skin > Menu > Settings > Skin scaling >  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
