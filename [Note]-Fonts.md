@@ -49,7 +49,7 @@ Ebrima|2048|**2781**|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
 > [about Win Ascent, Win Descent](https://fontforge.org/archive/faq.html#linespace)  
 -->
 
-> fonts list from [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts)  
+> fonts list from [International fonts](https://learn.microsoft.com/windows/apps/design/globalizing/loc-international-fonts) for Win 10/11, [Win 8.1](https://learn.microsoft.com/en-us/windows/win32/menurc/fonts-and-font-metrics)    
 > [FontFamily Class](https://learn.microsoft.com/dotnet/api/system.drawing.fontfamily), [How to: Obtain Font Metrics](https://learn.microsoft.com/dotnet/desktop/winforms/advanced/how-to-obtain-font-metrics?view=netframeworkdesktop-4.8)  
 
 
