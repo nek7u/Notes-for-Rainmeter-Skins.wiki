@@ -34,13 +34,32 @@ SHA256 `fe1508437968ebe861a9755a32b1db4b34acacf8b0efc13ac1076764114dda21`
 > &nbsp;&nbsp;`Rainmeter.ini Cleaner\Settings.inc`  
 
 > 💡 Skin scaling  
-> &nbsp;&nbsp;Right-click on the skin > Menu > Settings > Skin scaling >  
+> &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling >  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog  
 * 2023-06-10 (YYYY-MM-DD)  
   * Initial release.
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
+## Q & A  
+
+**Q. What is Rainmeter?**  
+**A.** [Rainmeter](https://www.rainmeter.net) is a desktop customization tool for Microsoft Windows.<br>It is a free and open source software. [Rainmeter on Github](https://github.com/rainmeter/rainmeter)  
+
+**Q. What is the Rainmeter.ini for?**  
+**A.** See [Rainmeter.ini](https://docs.rainmeter.net/manual/settings/#RainmeterIni)  
+
+**Q. Where can I find the Rainmeter.ini?**  
+**A.** Right-click on the skin: Menu > Open Rainmeter settings folder  
+The default location is `C:\Users\%UserName%\AppData\Roaming\Rainmeter`.  
+
+**Q. Where are backup files saved?**  
+**A.** `C:\Users\%UserName%\AppData\Roaming\Rainmeter\_backup\`.  
+
+
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
