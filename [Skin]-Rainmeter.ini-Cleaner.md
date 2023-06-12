@@ -52,7 +52,7 @@ SHA256 `fe1508437968ebe861a9755a32b1db4b34acacf8b0efc13ac1076764114dda21`
 **Q. What is the Rainmeter.ini for?**  
 **A.** See [Rainmeter.ini](https://docs.rainmeter.net/manual/settings/#RainmeterIni)  
 
-**Q. Where can I find the Rainmeter.ini?**  
+**Q. How can I find the Rainmeter.ini?**  
 **A.** Right-click on the skin: Menu > Open Rainmeter settings folder  
 The default location is `C:\Users\%UserName%\AppData\Roaming\Rainmeter`.  
 
