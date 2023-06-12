@@ -20,6 +20,7 @@
 * You can delete skin config name (entire section) in the Rainmeter.ini that is not exist.
 
 **What isn't this?**
+* It is not a skin manager.  
 * It is not a skin installer/uninstaller.  
 * It does not have a 3rd party skin's load/unload/refresh functionality.  
 
