@@ -19,6 +19,10 @@
 * This is a utility used to keep [Rainmeter.ini](https://docs.rainmeter.net/manual/settings/#RainmeterIni) clean.  
 * You can delete skin config name (entire section) in the Rainmeter.ini that is not exist.
 
+**What isn't this?**
+* It is not a skin installer/uninstaller.  
+* It does not have a 3rd party skin's load/unload/refresh functionality.  
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Download
