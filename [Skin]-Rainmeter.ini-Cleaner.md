@@ -64,7 +64,8 @@ The default location is `C:\Users\%UserName%\AppData\Roaming\Rainmeter`.
 **Q. Where are backup files saved?**  
 **A.** `C:\Users\%UserName%\AppData\Roaming\Rainmeter\_backup\`.  
 
-
+**Q. How does Rainmeter.ini Cleaner skin work?**  
+**A.**  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
