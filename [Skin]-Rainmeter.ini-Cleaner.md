@@ -28,8 +28,8 @@
 
 ## Download
 
-📦 [Rainmeter_ini_Cleaner.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-06-10/Rainmeter_ini_Cleaner.rmskin) (196 KB, GitHub.com)  
-SHA256 `fe1508437968ebe861a9755a32b1db4b34acacf8b0efc13ac1076764114dda21`  
+📦 [Rainmeter_ini_Cleaner.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-06-10/Rainmeter_ini_Cleaner.rmskin) (198 KB, GitHub.com)  
+SHA256 `c72d11d5d6e9dcca612848d291fcdf994cb98f33ca5cecda7f05cb373beb7ed6`  
 
 > 💡 The default location of the skin installed  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\Rainmeter.ini Cleaner`  
@@ -44,7 +44,10 @@ SHA256 `fe1508437968ebe861a9755a32b1db4b34acacf8b0efc13ac1076764114dda21`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog  
-* 2023-06-10 (YYYY-MM-DD)  
+* 2023-06-15 (YYYY-MM-DD)  
+  * Fixed some small issues
+  * Updated UI
+* 2023-06-10  
   * Initial release.
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
