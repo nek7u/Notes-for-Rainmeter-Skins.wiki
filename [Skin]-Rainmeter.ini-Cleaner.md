@@ -68,7 +68,20 @@ The default location is `C:\Users\%UserName%\AppData\Roaming\Rainmeter`.
 **A.** `C:\Users\%UserName%\AppData\Roaming\Rainmeter\_backup\`.  
 
 **Q. How does Rainmeter.ini Cleaner skin work?**  
-**A.**  
+**A.** See below. 
+<details><summary>details</summary>
+
+1. Create a folder list  
+`cmd.exe /U /C dir "#SKINSPATH#" /AD /B /S`  
+2. Read a Rainmeter.ini with WebParser, then parse and create a section name list.  
+`[Rainmeter]`, `[TrayMeasure]`, `@Backup`, `Backup` and `@Vault` are excluded.  
+3. Create an item list for ListBox and display.
+4. When <kbd>Clean up</kbd> is clicked, do nircmd inidelsec command to the each selected items.  
+`nircmd.exe inidelsec "#SETTINGSPATH#Rainmeter.ini" "{section name}"`  
+
+> `nircmd.exe inidelsec` https://www.nirsoft.net/utils/nircmd2.html#inidelsec  
+
+</details>
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
