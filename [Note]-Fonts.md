@@ -25,6 +25,7 @@ Segoe UI|2048|2724|Latin, Cyrillic, Greek, Turkish, Hebrew, Arabic, Vietnamese
 Segoe UI Variable|2048|2724|Latin, Cyrillic, Greek, Turkish, Hebrew, Arabic, Vietnamese
 Segoe UI Emoji|2048|2724|
 Segoe UI Symbol|2048|2724|
+Segoe MDL2 Assets|2048|**2048**|
 Gadugi|2048|2724|Cherokee
 Yu Gothic UI|2048|2724|Japanese
 Leelawadee UI|2048|2724|Thai, Cambodia (Khmer)
