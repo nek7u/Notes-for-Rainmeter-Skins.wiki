@@ -76,7 +76,7 @@ The default location is `C:\Users\%UserName%\AppData\Roaming\Rainmeter`.
 2. Read a Rainmeter.ini with WebParser, then parse and create a section name list.  
 `[Rainmeter]`, `[TrayMeasure]`, `[@Backup]`, `[Backup]` and `[@Vault]` are excluded.  
 3. Create an item list for ListBox and display.
-4. When <kbd>Clean up</kbd> is clicked, do nircmd inidelsec command to the each selected item.  
+4. When <kbd>Clean up</kbd> is clicked, execute `nircmd inidelsec` command to the each selected items.  
 `nircmd.exe inidelsec "#SETTINGSPATH#Rainmeter.ini" "{section name}"`  
 
 > `nircmd.exe inidelsec` https://www.nirsoft.net/utils/nircmd2.html#inidelsec  
@@ -102,7 +102,7 @@ The default location is `C:\Users\%UserName%\AppData\Roaming\Rainmeter`.
 
 **Code & Techniques**
 * [Advanced custom skin context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)
-* [#CURRENTSECTION# as a variable](https://forum.rainmeter.net/viewtopic.php?t=37787) by [Active Colors](https://www.deviantart.com/activecolors)  
+* [MeterStyle and #CURRENTSECTION#](https://forum.rainmeter.net/viewtopic.php?t=37787) by [Active Colors](https://www.deviantart.com/activecolors)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
