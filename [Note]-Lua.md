@@ -37,6 +37,7 @@ string.find, string.match, string.gmatch, string.gsub
 |:-:|:-|:-|
 |`.`|any character||
 |`%a`|any letter|ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz|
+|`%b`|`%b()` `%b""` `%b<>`|See http://www.lua.org/pil/20.2.html|
 |`%c`|any control character||
 |`%d`|any digit|0123456789|
 |`%l`|any lowercase letter|abcdefghijklmnopqrstuvwxyz|
@@ -49,5 +50,7 @@ string.find, string.match, string.gmatch, string.gsub
 
 `%A` any non-letter.  
 To make `^$()%.[]*+-?` literal use `%` like `%^`.
+
+> [Patterns Tutorial](http://lua-users.org/wiki/PatternsTutorial)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
