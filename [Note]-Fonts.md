@@ -40,7 +40,8 @@ Ebrima|2048|**2781**|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
 > **EM height, Line spacing**  
 ```ps1
 # PowerShell
-Add-Type -AssemblyName System.Drawing;(New-Object System.Drawing.Text.InstalledFontCollection).Families|%{"{0}, h={1}, s={2}, a={3}, d={4}" -f $_.GetName(1033), $_.GetEmHeight(0), $_.GetLineSpacing(0), $_.GetCellAscent(0), $_.GetCellDescent(0)}
+# Add-Type -AssemblyName System.Drawing;(New-Object System.Drawing.Text.InstalledFontCollection).Families|%{"{0}, h={1}, s={2}, a={3}, d={4}" -f $_.GetName(1033), $_.GetEmHeight(0), $_.GetLineSpacing(0), $_.GetCellAscent(0), $_.GetCellDescent(0)}
+Add-Type -AssemblyName System.Drawing; [System.Drawing.FontFamily]::Families|%{"{0} - h={1}, l={2}, a={3}, d={4} " -f $_.GetName(1033), $_.GetEmHeight(0), $_.GetLineSpacing(0), $_.GetCellAscent(0), $_.GetCellDescent(0)}
 ```
 
 <!--
