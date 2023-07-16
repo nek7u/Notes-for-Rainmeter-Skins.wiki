@@ -75,7 +75,7 @@ The default location is `C:\Users\%UserName%\AppData\Roaming\Rainmeter`.
 `cmd.exe /U /C dir "#SKINSPATH#" /AD /B /S`  
 2. Read a Rainmeter.ini with WebParser, then parse and create a section name list.  
 `[Rainmeter]`, `[TrayMeasure]`, `[@Backup]`, `[Backup]` and `[@Vault]` are excluded.  
-3. Create an item list for ListBox and display.
+3. Create an items for ListBox and display.
 4. When <kbd>Clean up</kbd> is clicked, execute `nircmd inidelsec` command to the each selected items.  
 `nircmd.exe inidelsec "#SETTINGSPATH#Rainmeter.ini" "{section name}"`  
 
