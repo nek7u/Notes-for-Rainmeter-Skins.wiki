@@ -31,15 +31,15 @@
 📦 [Rainmeter_ini_Cleaner.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-07-19/Rainmeter_ini_Cleaner.rmskin) (204 KB, GitHub.com)  
 SHA256 `7d041ff090e01ea47f20b4e4d618fc5e116c9e917571a1a00335587022daca42`  
 
+> 💡 Skin scaling  
+> &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling >  
+
 > 💡 The default location of the skin installed  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\Rainmeter.ini Cleaner`  
 
 > ⚙️ Settings are saved in  
 > &nbsp;&nbsp;`Rainmeter.ini Cleaner\Config.inc`  
 > &nbsp;&nbsp;`Rainmeter.ini Cleaner\Settings.inc`  
-
-> 💡 Skin scaling  
-> &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling >  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
