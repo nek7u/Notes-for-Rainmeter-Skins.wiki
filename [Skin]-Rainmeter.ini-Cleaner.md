@@ -28,7 +28,7 @@
 
 ## Download
 
-📦 [Rainmeter_ini_Cleaner.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-06-15/Rainmeter_ini_Cleaner.rmskin) (204 KB, GitHub.com)  
+📦 [Rainmeter_ini_Cleaner.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-07-19/Rainmeter_ini_Cleaner.rmskin) (204 KB, GitHub.com)  
 SHA256 `7d041ff090e01ea47f20b4e4d618fc5e116c9e917571a1a00335587022daca42`  
 
 > 💡 The default location of the skin installed  
