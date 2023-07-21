@@ -28,8 +28,8 @@
 
 ## Download
 
-📦 [Rainmeter_ini_Cleaner.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-07-19/Rainmeter_ini_Cleaner.rmskin) (204 KB, GitHub.com)  
-SHA256 `7d041ff090e01ea47f20b4e4d618fc5e116c9e917571a1a00335587022daca42`  
+📦 [Rainmeter_ini_Cleaner.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-06-15/Rainmeter_ini_Cleaner.rmskin) (198 KB, GitHub.com)  
+SHA256 `c72d11d5d6e9dcca612848d291fcdf994cb98f33ca5cecda7f05cb373beb7ed6`  
 
 > 💡 Skin scaling  
 > &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling >  
@@ -44,10 +44,7 @@ SHA256 `7d041ff090e01ea47f20b4e4d618fc5e116c9e917571a1a00335587022daca42`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog  
-* 2023-07-19 (YYYY-MM-DD)  
-  * Re-writed code  
-  * Changed UI  
-* 2023-06-15  
+* 2023-06-15 (YYYY-MM-DD)  
   * Fixed some small issues
   * Updated UI
 * 2023-06-10  
