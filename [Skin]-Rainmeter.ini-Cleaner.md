@@ -34,7 +34,7 @@ SHA256 `29170111ac2951e2cba89f2bc7fbea9f822e3fb46eb194f464e5cc4dd27db9e8`
 > 💡 Skin scaling  
 > &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling >  
 
-> 🏷️ The default location of the skin installed  
+> 📍 The default location of the skin installed  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\Rainmeter.ini Cleaner`  
 
 > ⚙️ Settings are saved in  
