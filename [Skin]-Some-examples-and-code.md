@@ -57,7 +57,7 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 
 </details>
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/4c62a414c18a3857308a6c296030a688aa4847f5/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Context menus
 Skin: Custom context menus for skin and meters. It can have sub-menus.  
@@ -187,12 +187,12 @@ Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmete
 > [ContextTitle](https://docs.rainmeter.net/manual/skins/rainmeter-section/#ContextTitle), [!SkinCustomMenu](https://docs.rainmeter.net/manual/bangs/#SkinCustomMenu), [!SetVariable](https://docs.rainmeter.net/manual/bangs/#SetVariable), [!WriteKeyValue](https://docs.rainmeter.net/manual/bangs/#WriteKeyValue), [RightMouseUpAction](https://docs.rainmeter.net/manual/mouse-actions/#RightMouseUpAction), [@Include option](https://docs.rainmeter.net/manual/skins/include-option/), [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/)  
 > [#CURRENTCONFIG#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTCONFIG), [#CURRENTFILE#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTFILE), [#CURRENTSECTION#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTSECTION), [#ROOTCONFIG#](https://docs.rainmeter.net/manual/variables/built-in-variables/#ROOTCONFIG), [#ROOTCONFIGPATH#](https://docs.rainmeter.net/manual/variables/built-in-variables/#ROOTCONFIGPATH), [#SKINSPATH#](https://docs.rainmeter.net/manual/variables/built-in-variables/#SKINSPATH) - [Built-In Variables](https://docs.rainmeter.net/manual/variables/built-in-variables/)  
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/4c62a414c18a3857308a6c296030a688aa4847f5/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Resize by dragging  
 Skin: Resize the picture by mouse dragging  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/imageview_resizing.gif)  
-Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-11-11/Demo.ImageViewer.rmskin) (286 KB, GitHub.com)  
+Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-08-18/Demo.ImageViewer.rmskin) (240 KB, GitHub.com)  
 
 <details><summary>Code</summary>
 
@@ -202,8 +202,7 @@ Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter
 
 ```ini
 [Variables]
-
-;; Scale factor
+;; Skin scaling | 1.00 for 96 dpi, 1.50 for 144 dpi, 2.00 for 192 dpi 4K
 $=1.0
 
 PATH_TO_IMAGE_FILE=#CURRENTPATH#DownloadFile\nasa.jpg
@@ -213,24 +212,28 @@ IMAGEVIEW_H_CURRENT=100
 ;;
 ;; # Temporary Variables
 ;;
-;; ANCHOR, HW_RATIO
+;; ANCHOR, HW_RATIO, NEW_NUM_VALUE
 ;; MOUSE_X_FROM, MOUSE_X_FROM, MOUSE_X_TO, MOUSE_Y_TO
 ;; SKIN_X_PREVIOUS, SKIN_Y_PREVIOUS, IMAGEVIEW_W_PREVIOUS, IMAGEVIEW_H_PREVIOUS
 ;;
-ACTM=[!SetOption ImageView DynamicVariables 0][!ShowMeterGroup gBackground][!ShowMeterGroup gGrip][!CommandMeasure sScript "background_update()"][!Redraw]
-ACTN=[!SetOption ImageView DynamicVariables 1][!HideMeterGroup gBackground][!HideMeterGroup gGrip]
+ACTM=[!ShowMeterGroup gBackground][!ShowMeterGroup gGrip][!CommandMeasure sScript "background_update()"][!Redraw]
+ACTN=[!HideMeterGroup gBackground][!HideMeterGroup gGrip][!SetVariable NEW_NUM_VALUE "-1"]
 
 [Metadata]
 Name=Demo Image Viewer
 Author=https://github.com/nek7u
-Version=2022-11-11
-License=https://creativecommons.org/licenses/by-nc-sa/4.0/
-Information=Demo Image Viewer - resize by dragging
+Version=2023-08-18
+License=MIT License
+Information=Demo Image Viewer - resize by mouse dragging.|Feel free to copy code and use it for any purposes.
 
 [Rainmeter]
 Update=-1
-;DefaultUpdateDivider=-1
+; DefaultUpdateDivider=-1
 AccurateText=1
+ContextTitle=nasa.jpg
+ContextAction=[!WriteKeyValue Variables PATH_TO_IMAGE_FILE "#*CURRENTPATH*#DownloadFile\nasa.jpg"][!Refresh]
+ContextTitle2=cup.png
+ContextAction2=[!WriteKeyValue Variables PATH_TO_IMAGE_FILE "#*CURRENTPATH*#DownloadFile\cup.png"][!Refresh]
 DefaultKeepOnScreen=0
 DefaultSnapEdges=0
 MouseActionCursor=0
@@ -238,11 +241,13 @@ OnRefreshAction=[!KeepOnScreen 0][!EnableMeasureGroup gAction]
 
 [sScript]
 Measure=Script
-ScriptFile=#@#Scripts\misc.lua
+ScriptFile=#@#Scripts\init.lua
 Disabled=1
 
+;;
 ;; Aspect ratio is preserved.
 ;; Resizing behavior is the same as `picture in picture` window of a chrome web browser.
+;;
 [aMouseDragging]
 Measure=String
 DynamicVariables=1
@@ -250,32 +255,47 @@ Group=gAction
 IfConditionMode=1
 ;; -4=bottom left | width = height / HW_RATIO
 IfCondition=-4=#ANCHOR#
-IfTrueAction=[!SetVariable IMAGEVIEW_W_CURRENT (Round(Clamp((#IMAGEVIEW_H_PREVIOUS#+[#MOUSE_Y_FROM]-[#MOUSE_Y_TO]),(64*#$#),(2*#VSCREENAREAHEIGHT#))/#HW_RATIO#))][!UpdateMeter ImageView][!Redraw][!Move #CURRENTCONFIGX# (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
+IfTrueAction=[!SetVariable NEW_NUM_VALUE "(Round(Clamp((#IMAGEVIEW_H_PREVIOUS#+[#MOUSE_Y_FROM]-[#MOUSE_Y_TO]),(64*#$#),(2*#VSCREENAREAHEIGHT#))/#HW_RATIO#))"]
+IfCondition2=(-4=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
+IfTrueAction2=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move #CURRENTCONFIGX# (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
 ;; -1=top left | width = height / HW_RATIO
-IfCondition2=-1=#ANCHOR#
-IfTrueAction2=[!SetVariable IMAGEVIEW_W_CURRENT (Round(Clamp(#IMAGEVIEW_H_PREVIOUS#-[#MOUSE_Y_FROM]+[#MOUSE_Y_TO],(64*#$#),(2*#VSCREENAREAHEIGHT#))/#HW_RATIO#))][!UpdateMeter ImageView][!Redraw]
+IfCondition3=-1=#ANCHOR#
+IfTrueAction3=[!SetVariable NEW_NUM_VALUE "(Round(Clamp(#IMAGEVIEW_H_PREVIOUS#-[#MOUSE_Y_FROM]+[#MOUSE_Y_TO],(64*#$#),(2*#VSCREENAREAHEIGHT#))/#HW_RATIO#))"]
+IfCondition4=(-1=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
+IfTrueAction4=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw]
 ;; 1=top left | width
-IfCondition3=1=#ANCHOR#
-IfTrueAction3=[!SetVariable IMAGEVIEW_W_CURRENT (Clamp(#IMAGEVIEW_W_PREVIOUS#-[#MOUSE_X_FROM]+[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))][!UpdateMeter ImageView][!Redraw]
+IfCondition5=1=#ANCHOR#
+IfTrueAction5=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_PREVIOUS#-[#MOUSE_X_FROM]+[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
+IfCondition6=(1=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
+IfTrueAction6=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw]
 ;; 2=top right | width
-IfCondition4=2=#ANCHOR#
-IfTrueAction4=[!SetVariable IMAGEVIEW_W_CURRENT (Clamp(#IMAGEVIEW_W_PREVIOUS#+[#MOUSE_X_FROM]-[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))][!UpdateMeter ImageView][!Redraw][!Move (#SKIN_X_PREVIOUS#+#IMAGEVIEW_W_PREVIOUS#-[ImageView:W]) #CURRENTCONFIGY#]
+IfCondition7=2=#ANCHOR#
+IfTrueAction7=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_PREVIOUS#+[#MOUSE_X_FROM]-[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
+IfCondition8=(2=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
+IfTrueAction8=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move (#SKIN_X_PREVIOUS#+#IMAGEVIEW_W_PREVIOUS#-[ImageView:W]) #CURRENTCONFIGY#]
 ;; 3=bottom right | width
-IfCondition5=3=#ANCHOR#
-IfTrueAction5=[!SetVariable IMAGEVIEW_W_CURRENT (Clamp(#IMAGEVIEW_W_PREVIOUS#+[#MOUSE_X_FROM]-[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))][!UpdateMeter ImageView][!Redraw][!Move (#SKIN_X_PREVIOUS#+#IMAGEVIEW_W_PREVIOUS#-[ImageView:W]) (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
+IfCondition9=3=#ANCHOR#
+IfTrueAction9=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_PREVIOUS#+[#MOUSE_X_FROM]-[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
+IfCondition10=(3=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
+IfTrueAction10=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move (#SKIN_X_PREVIOUS#+#IMAGEVIEW_W_PREVIOUS#-[ImageView:W]) (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
 ;; 4=bottom left | width
-IfCondition6=4=#ANCHOR#
-IfTrueAction6=[!SetVariable IMAGEVIEW_W_CURRENT (Clamp(#IMAGEVIEW_W_PREVIOUS#-[#MOUSE_X_FROM]+[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))][!UpdateMeter ImageView][!Redraw][!Move #CURRENTCONFIGX# (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
+IfCondition11=4=#ANCHOR#
+IfTrueAction11=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_PREVIOUS#-[#MOUSE_X_FROM]+[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
+IfCondition12=(4=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
+IfTrueAction12=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move #CURRENTCONFIGX# (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
 Disabled=1
 
+;;
+;; Mouse.dll plugin is not good at dealing with nested variables. `[#VAR]`
 ;; Mouse.dll by NighthawkSLO | https://github.com/NighthawkSLO/Mouse.dll/wiki/Documentation
+;;
 [pMouse]
 Measure=Plugin
 Plugin=Mouse
 RelativeToSkin=0
 RequireDragging=1
 LeftMouseDragAction=[!SetVariable MOUSE_X_TO $MouseX$][!SetVariable MOUSE_Y_TO $MouseY$][!UpdateMeasure aMouseDragging]
-LeftMouseUpAction=[!CommandMeasure #CURRENTSECTION# "Stop"][!WriteKeyValue Variables IMAGEVIEW_W_CURRENT [#IMAGEVIEW_W_CURRENT]][!WriteKeyValue Variables IMAGEVIEW_H_CURRENT ([&sScript:get_image_height()])]#ACTM#
+LeftMouseUpAction=[!CommandMeasure #CURRENTSECTION# "Stop"]#ACTM#
 
 [Background]
 Meter=Image
@@ -298,7 +318,9 @@ PreserveAspectRatio=1
 Group=gGrip
 MouseActionCursor=1
 SolidColor=00000001
-;SolidColor=FFFF004D
+;; @debug
+; SolidColor=FFFF004D
+;; @debug
 [GripLeft]
 Meter=Image
 MeterStyle=tGrip
@@ -306,7 +328,7 @@ X=0
 Y=(10*#$#)
 W=(10*#$#)
 H=#IMAGEVIEW_H_CURRENT#
-MouseActionCursorName=aero_ew.cur
+MouseActionCursorName=SIZE_WE
 LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 3][!SetVariable SKIN_X_PREVIOUS [#CURRENTCONFIGX]][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 [GripTop]
 Meter=Image
@@ -315,7 +337,7 @@ X=(10*#$#)
 Y=0
 W=#IMAGEVIEW_W_CURRENT#
 H=(10*#$#)
-MouseActionCursorName=aero_ns.cur
+MouseActionCursorName=SIZE_NS
 LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR -4][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_Y_FROM ([#CURRENTCONFIGY]+[#CURRENTSECTION#:Y]+$MouseY$)][!CommandMeasure pMouse "Start"]
 [GripRight]
 Meter=Image
@@ -324,7 +346,7 @@ X=(10*#$#+#IMAGEVIEW_W_CURRENT#)
 Y=(10*#$#)
 W=(10*#$#)
 H=#IMAGEVIEW_H_CURRENT#
-MouseActionCursorName=aero_ew.cur
+MouseActionCursorName=SIZE_WE
 LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 1][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 [GripBottom]
 Meter=Image
@@ -333,7 +355,7 @@ X=(10*#$#)
 Y=(10*#$#+#IMAGEVIEW_H_CURRENT#)
 W=#IMAGEVIEW_W_CURRENT#
 H=(10*#$#)
-MouseActionCursorName=aero_ns.cur
+MouseActionCursorName=SIZE_NS
 LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR -1][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_Y_FROM ([#CURRENTCONFIGY]+[#CURRENTSECTION#:Y]+$MouseY$)][!CommandMeasure pMouse "Start"]
 [GripTopLeft]
 Meter=Image
@@ -342,7 +364,7 @@ X=0
 Y=0
 W=(10*#$#*2)
 H=(10*#$#*2)
-MouseActionCursorName=aero_nwse.cur
+MouseActionCursorName=SIZE_NWSE
 LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 3][!SetVariable SKIN_X_PREVIOUS [#CURRENTCONFIGX]][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 [GripTopRight]
 Meter=Image
@@ -351,7 +373,7 @@ X=(10*#$#+#IMAGEVIEW_W_CURRENT#)
 Y=0
 W=(10*#$#)
 H=(10*#$#)
-MouseActionCursorName=aero_nesw.cur
+MouseActionCursorName=SIZE_NESW
 LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 4][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 [GripBottomLeft]
 Meter=Image
@@ -360,7 +382,7 @@ X=0
 Y=#IMAGEVIEW_H_CURRENT#
 W=(10*#$#*2)
 H=(10*#$#*2)
-MouseActionCursorName=aero_nesw.cur
+MouseActionCursorName=SIZE_NESW
 LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 2][!SetVariable SKIN_X_PREVIOUS [#CURRENTCONFIGX]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 [GripBottomRight]
 Meter=Image
@@ -369,26 +391,27 @@ X=#IMAGEVIEW_W_CURRENT#
 Y=#IMAGEVIEW_H_CURRENT#
 W=(10*#$#*2)
 H=(10*#$#*2)
-MouseActionCursorName=aero_nwse.cur
+MouseActionCursorName=SIZE_NWSE
 LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 1][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+
+[Ninja]
+Meter=String
+Hidden=1
+OnUpdateAction=[!CommandMeasure sScript "background_update()"]
 ```
 
-**misc.lua**  
+**init.lua**  
 
 ```lua
 function Initialize()
 	-- Global Variables
-	IV = SKIN:GetMeter('ImageView')
-end
-
-function get_image_height()
-	return IV:GetH()
+	image_view = SKIN:GetMeter('ImageView')
 end
 
 function background_update()
-	local ivh = IV:GetH()
-	if 0<ivh then
-		SKIN:Bang('!SetVariable', 'IMAGEVIEW_H_CURRENT', ivh)
+	local image_view_height = image_view:GetH()
+	if 0<image_view_height then
+		SKIN:Bang('!SetVariable', 'IMAGEVIEW_H_CURRENT', image_view_height)
 		SKIN:Bang('!SetOptionGroup', 'gBackground', 'DynamicVariables', 0)
 		SKIN:Bang('!UpdateMeterGroup', 'gBackground')
 		SKIN:Bang('!SetOptionGroup', 'gGrip', 'DynamicVariables', 0)
@@ -398,7 +421,7 @@ end
 ```
 </details>
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/4c62a414c18a3857308a6c296030a688aa4847f5/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Vertical scroll bar
 Skin: Displays HTTP response headers and response body. Testing a capability of RunCommand Plugin + curl.exe.  
@@ -733,4 +756,4 @@ end
 
 </details>
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/4c62a414c18a3857308a6c296030a688aa4847f5/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
