@@ -192,7 +192,7 @@ Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmete
 ## Resize by dragging  
 Skin: Resize the picture by mouse dragging  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/imageview_resizing.gif)  
-Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-08-18/Demo.ImageViewer.rmskin) (240 KB, GitHub.com)  
+Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-08-21/Demo.ImageViewer.rmskin) (240 KB, GitHub.com)  
 
 <details><summary>Code</summary>
 
@@ -206,23 +206,23 @@ Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter
 $=1.0
 
 PATH_TO_IMAGE_FILE=#CURRENTPATH#DownloadFile\nasa.jpg
-IMAGEVIEW_W_CURRENT=200
-IMAGEVIEW_H_CURRENT=100
+IMAGEVIEW_W=200
+IMAGEVIEW_H=100
 
 ;;
 ;; # Temporary Variables
 ;;
 ;; ANCHOR, HW_RATIO, NEW_NUM_VALUE
 ;; MOUSE_X_FROM, MOUSE_X_FROM, MOUSE_X_TO, MOUSE_Y_TO
-;; SKIN_X_PREVIOUS, SKIN_Y_PREVIOUS, IMAGEVIEW_W_PREVIOUS, IMAGEVIEW_H_PREVIOUS
+;; SKIN_X_FROM, SKIN_Y_FROM, IMAGEVIEW_W_FROM, IMAGEVIEW_H_FROM
 ;;
-ACTM=[!ShowMeterGroup gBackground][!ShowMeterGroup gGrip][!CommandMeasure sScript "background_update()"][!Redraw]
-ACTN=[!HideMeterGroup gBackground][!HideMeterGroup gGrip][!SetVariable NEW_NUM_VALUE "-1"]
+ACT_FINISHUP=[!ShowMeterGroup gBackground][!ShowMeterGroup gGrip][!CommandMeasure I "background_update()"][!Redraw]
+ACT_STARTUP=[!HideMeterGroup gBackground][!HideMeterGroup gGrip][!SetVariable NEW_NUM_VALUE "-1"]
 
 [Metadata]
 Name=Demo Image Viewer
 Author=https://github.com/nek7u
-Version=2023-08-18
+Version=2023-08-21
 License=MIT License
 Information=Demo Image Viewer - resize by mouse dragging.|Feel free to copy code and use it for any purposes.
 
@@ -237,9 +237,9 @@ ContextAction2=[!WriteKeyValue Variables PATH_TO_IMAGE_FILE "#*CURRENTPATH*#Down
 DefaultKeepOnScreen=0
 DefaultSnapEdges=0
 MouseActionCursor=0
-OnRefreshAction=[!KeepOnScreen 0][!EnableMeasureGroup gAction]
+OnRefreshAction=[!EnableMeasureGroup gAction]
 
-[sScript]
+[I]
 Measure=Script
 ScriptFile=#@#Scripts\init.lua
 Disabled=1
@@ -253,36 +253,36 @@ Measure=String
 DynamicVariables=1
 Group=gAction
 IfConditionMode=1
-;; -4=bottom left | width = height / HW_RATIO
+;; bottom left | width = height / HW_RATIO
 IfCondition=-4=#ANCHOR#
-IfTrueAction=[!SetVariable NEW_NUM_VALUE "(Round(Clamp((#IMAGEVIEW_H_PREVIOUS#+[#MOUSE_Y_FROM]-[#MOUSE_Y_TO]),(64*#$#),(2*#VSCREENAREAHEIGHT#))/#HW_RATIO#))"]
-IfCondition2=(-4=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
-IfTrueAction2=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move #CURRENTCONFIGX# (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
-;; -1=top left | width = height / HW_RATIO
+IfTrueAction=[!SetVariable NEW_NUM_VALUE "(Round(Clamp((#IMAGEVIEW_H_FROM#+[#MOUSE_Y_FROM]-[#MOUSE_Y_TO]),(64*#$#),(2*#VSCREENAREAHEIGHT#))/#HW_RATIO#))"]
+IfCondition2=(-4=#ANCHOR#)&&([#IMAGEVIEW_W]<>[#NEW_NUM_VALUE])
+IfTrueAction2=[!SetVariable IMAGEVIEW_W "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move #CURRENTCONFIGX# (#SKIN_Y_FROM#+#IMAGEVIEW_H_FROM#-[ImageView:H])]
+;; top left | width = height / HW_RATIO
 IfCondition3=-1=#ANCHOR#
-IfTrueAction3=[!SetVariable NEW_NUM_VALUE "(Round(Clamp(#IMAGEVIEW_H_PREVIOUS#-[#MOUSE_Y_FROM]+[#MOUSE_Y_TO],(64*#$#),(2*#VSCREENAREAHEIGHT#))/#HW_RATIO#))"]
-IfCondition4=(-1=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
-IfTrueAction4=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw]
-;; 1=top left | width
+IfTrueAction3=[!SetVariable NEW_NUM_VALUE "(Round(Clamp(#IMAGEVIEW_H_FROM#-[#MOUSE_Y_FROM]+[#MOUSE_Y_TO],(64*#$#),(2*#VSCREENAREAHEIGHT#))/#HW_RATIO#))"]
+IfCondition4=(-1=#ANCHOR#)&&([#IMAGEVIEW_W]<>[#NEW_NUM_VALUE])
+IfTrueAction4=[!SetVariable IMAGEVIEW_W "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw]
+;; top left | width
 IfCondition5=1=#ANCHOR#
-IfTrueAction5=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_PREVIOUS#-[#MOUSE_X_FROM]+[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
-IfCondition6=(1=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
-IfTrueAction6=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw]
-;; 2=top right | width
+IfTrueAction5=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_FROM#-[#MOUSE_X_FROM]+[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
+IfCondition6=(1=#ANCHOR#)&&([#IMAGEVIEW_W]<>[#NEW_NUM_VALUE])
+IfTrueAction6=[!SetVariable IMAGEVIEW_W "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw]
+;; top right | width
 IfCondition7=2=#ANCHOR#
-IfTrueAction7=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_PREVIOUS#+[#MOUSE_X_FROM]-[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
-IfCondition8=(2=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
-IfTrueAction8=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move (#SKIN_X_PREVIOUS#+#IMAGEVIEW_W_PREVIOUS#-[ImageView:W]) #CURRENTCONFIGY#]
-;; 3=bottom right | width
+IfTrueAction7=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_FROM#+[#MOUSE_X_FROM]-[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
+IfCondition8=(2=#ANCHOR#)&&([#IMAGEVIEW_W]<>[#NEW_NUM_VALUE])
+IfTrueAction8=[!SetVariable IMAGEVIEW_W "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move (#SKIN_X_FROM#+#IMAGEVIEW_W_FROM#-[ImageView:W]) #CURRENTCONFIGY#]
+;; bottom right | width
 IfCondition9=3=#ANCHOR#
-IfTrueAction9=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_PREVIOUS#+[#MOUSE_X_FROM]-[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
-IfCondition10=(3=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
-IfTrueAction10=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move (#SKIN_X_PREVIOUS#+#IMAGEVIEW_W_PREVIOUS#-[ImageView:W]) (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
-;; 4=bottom left | width
+IfTrueAction9=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_FROM#+[#MOUSE_X_FROM]-[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
+IfCondition10=(3=#ANCHOR#)&&([#IMAGEVIEW_W]<>[#NEW_NUM_VALUE])
+IfTrueAction10=[!SetVariable IMAGEVIEW_W "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move (#SKIN_X_FROM#+#IMAGEVIEW_W_FROM#-[ImageView:W]) (#SKIN_Y_FROM#+#IMAGEVIEW_H_FROM#-[ImageView:H])]
+;; bottom left | width
 IfCondition11=4=#ANCHOR#
-IfTrueAction11=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_PREVIOUS#-[#MOUSE_X_FROM]+[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
-IfCondition12=(4=#ANCHOR#)&&([#IMAGEVIEW_W_CURRENT]<>[#NEW_NUM_VALUE])
-IfTrueAction12=[!SetVariable IMAGEVIEW_W_CURRENT "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move #CURRENTCONFIGX# (#SKIN_Y_PREVIOUS#+#IMAGEVIEW_H_PREVIOUS#-[ImageView:H])]
+IfTrueAction11=[!SetVariable NEW_NUM_VALUE "(Clamp(#IMAGEVIEW_W_FROM#-[#MOUSE_X_FROM]+[#MOUSE_X_TO],(64*#$#),(2*#VSCREENAREAWIDTH#)))"]
+IfCondition12=(4=#ANCHOR#)&&([#IMAGEVIEW_W]<>[#NEW_NUM_VALUE])
+IfTrueAction12=[!SetVariable IMAGEVIEW_W "[#NEW_NUM_VALUE]"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!Redraw][!Move #CURRENTCONFIGX# (#SKIN_Y_FROM#+#IMAGEVIEW_H_FROM#-[ImageView:H])]
 Disabled=1
 
 ;;
@@ -295,14 +295,14 @@ Plugin=Mouse
 RelativeToSkin=0
 RequireDragging=1
 LeftMouseDragAction=[!SetVariable MOUSE_X_TO $MouseX$][!SetVariable MOUSE_Y_TO $MouseY$][!UpdateMeasure aMouseDragging]
-LeftMouseUpAction=[!CommandMeasure #CURRENTSECTION# "Stop"]#ACTM#
+LeftMouseUpAction=[!CommandMeasure #CURRENTSECTION# "Stop"]#ACT_FINISHUP#
 
 [Background]
 Meter=Image
 X=(10*#$#)
 Y=(10*#$#)
-W=#IMAGEVIEW_W_CURRENT#
-H=#IMAGEVIEW_H_CURRENT#
+W=#IMAGEVIEW_W#
+H=#IMAGEVIEW_H#
 SolidColor=111111
 Group=gBackground
 
@@ -310,7 +310,7 @@ Group=gBackground
 Meter=Image
 X=(10*#$#)
 Y=(10*#$#)
-W=#IMAGEVIEW_W_CURRENT#
+W=#IMAGEVIEW_W#
 ImageName=#PATH_TO_IMAGE_FILE#
 PreserveAspectRatio=1
 
@@ -327,36 +327,36 @@ MeterStyle=tGrip
 X=0
 Y=(10*#$#)
 W=(10*#$#)
-H=#IMAGEVIEW_H_CURRENT#
+H=#IMAGEVIEW_H#
 MouseActionCursorName=SIZE_WE
-LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 3][!SetVariable SKIN_X_PREVIOUS [#CURRENTCONFIGX]][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+LeftMouseDownAction=#ACT_STARTUP#[!SetVariable ANCHOR 3][!SetVariable SKIN_X_FROM [#CURRENTCONFIGX]][!SetVariable SKIN_Y_FROM [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_FROM [ImageView:W]][!SetVariable IMAGEVIEW_H_FROM [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_FROM]/[#IMAGEVIEW_W_FROM])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 [GripTop]
 Meter=Image
 MeterStyle=tGrip
 X=(10*#$#)
 Y=0
-W=#IMAGEVIEW_W_CURRENT#
+W=#IMAGEVIEW_W#
 H=(10*#$#)
 MouseActionCursorName=SIZE_NS
-LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR -4][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_Y_FROM ([#CURRENTCONFIGY]+[#CURRENTSECTION#:Y]+$MouseY$)][!CommandMeasure pMouse "Start"]
+LeftMouseDownAction=#ACT_STARTUP#[!SetVariable ANCHOR -4][!SetVariable SKIN_Y_FROM [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_FROM [ImageView:W]][!SetVariable IMAGEVIEW_H_FROM [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_FROM]/[#IMAGEVIEW_W_FROM])][!SetVariable MOUSE_Y_FROM ([#CURRENTCONFIGY]+[#CURRENTSECTION#:Y]+$MouseY$)][!CommandMeasure pMouse "Start"]
 [GripRight]
 Meter=Image
 MeterStyle=tGrip
-X=(10*#$#+#IMAGEVIEW_W_CURRENT#)
+X=(10*#$#+#IMAGEVIEW_W#)
 Y=(10*#$#)
 W=(10*#$#)
-H=#IMAGEVIEW_H_CURRENT#
+H=#IMAGEVIEW_H#
 MouseActionCursorName=SIZE_WE
-LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 1][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+LeftMouseDownAction=#ACT_STARTUP#[!SetVariable ANCHOR 1][!SetVariable IMAGEVIEW_W_FROM [ImageView:W]][!SetVariable IMAGEVIEW_H_FROM [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_FROM]/[#IMAGEVIEW_W_FROM])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 [GripBottom]
 Meter=Image
 MeterStyle=tGrip
 X=(10*#$#)
-Y=(10*#$#+#IMAGEVIEW_H_CURRENT#)
-W=#IMAGEVIEW_W_CURRENT#
+Y=(10*#$#+#IMAGEVIEW_H#)
+W=#IMAGEVIEW_W#
 H=(10*#$#)
 MouseActionCursorName=SIZE_NS
-LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR -1][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_Y_FROM ([#CURRENTCONFIGY]+[#CURRENTSECTION#:Y]+$MouseY$)][!CommandMeasure pMouse "Start"]
+LeftMouseDownAction=#ACT_STARTUP#[!SetVariable ANCHOR -1][!SetVariable IMAGEVIEW_W_FROM [ImageView:W]][!SetVariable IMAGEVIEW_H_FROM [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_FROM]/[#IMAGEVIEW_W_FROM])][!SetVariable MOUSE_Y_FROM ([#CURRENTCONFIGY]+[#CURRENTSECTION#:Y]+$MouseY$)][!CommandMeasure pMouse "Start"]
 [GripTopLeft]
 Meter=Image
 MeterStyle=tGrip
@@ -365,39 +365,39 @@ Y=0
 W=(10*#$#*2)
 H=(10*#$#*2)
 MouseActionCursorName=SIZE_NWSE
-LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 3][!SetVariable SKIN_X_PREVIOUS [#CURRENTCONFIGX]][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+LeftMouseDownAction=#ACT_STARTUP#[!SetVariable ANCHOR 3][!SetVariable SKIN_X_FROM [#CURRENTCONFIGX]][!SetVariable SKIN_Y_FROM [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_FROM [ImageView:W]][!SetVariable IMAGEVIEW_H_FROM [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_FROM]/[#IMAGEVIEW_W_FROM])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 [GripTopRight]
 Meter=Image
 MeterStyle=tGrip
-X=(10*#$#+#IMAGEVIEW_W_CURRENT#)
+X=(10*#$#+#IMAGEVIEW_W#)
 Y=0
 W=(10*#$#)
 H=(10*#$#)
 MouseActionCursorName=SIZE_NESW
-LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 4][!SetVariable SKIN_Y_PREVIOUS [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+LeftMouseDownAction=#ACT_STARTUP#[!SetVariable ANCHOR 4][!SetVariable SKIN_Y_FROM [#CURRENTCONFIGY]][!SetVariable IMAGEVIEW_W_FROM [ImageView:W]][!SetVariable IMAGEVIEW_H_FROM [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_FROM]/[#IMAGEVIEW_W_FROM])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 [GripBottomLeft]
 Meter=Image
 MeterStyle=tGrip
 X=0
-Y=#IMAGEVIEW_H_CURRENT#
+Y=#IMAGEVIEW_H#
 W=(10*#$#*2)
 H=(10*#$#*2)
 MouseActionCursorName=SIZE_NESW
-LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 2][!SetVariable SKIN_X_PREVIOUS [#CURRENTCONFIGX]][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+LeftMouseDownAction=#ACT_STARTUP#[!SetVariable ANCHOR 2][!SetVariable SKIN_X_FROM [#CURRENTCONFIGX]][!SetVariable IMAGEVIEW_W_FROM [ImageView:W]][!SetVariable IMAGEVIEW_H_FROM [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_FROM]/[#IMAGEVIEW_W_FROM])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 [GripBottomRight]
 Meter=Image
 MeterStyle=tGrip
-X=#IMAGEVIEW_W_CURRENT#
-Y=#IMAGEVIEW_H_CURRENT#
+X=#IMAGEVIEW_W#
+Y=#IMAGEVIEW_H#
 W=(10*#$#*2)
 H=(10*#$#*2)
 MouseActionCursorName=SIZE_NWSE
-LeftMouseDownAction=#ACTN#[!SetVariable ANCHOR 1][!SetVariable IMAGEVIEW_W_PREVIOUS [ImageView:W]][!SetVariable IMAGEVIEW_H_PREVIOUS [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_PREVIOUS]/[#IMAGEVIEW_W_PREVIOUS])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
+LeftMouseDownAction=#ACT_STARTUP#[!SetVariable ANCHOR 1][!SetVariable IMAGEVIEW_W_FROM [ImageView:W]][!SetVariable IMAGEVIEW_H_FROM [ImageView:H]][!SetVariable HW_RATIO ([#IMAGEVIEW_H_FROM]/[#IMAGEVIEW_W_FROM])][!SetVariable MOUSE_X_FROM ([#CURRENTCONFIGX]+[#CURRENTSECTION#:X]+$MouseX$)][!CommandMeasure pMouse "Start"]
 
 [Ninja]
 Meter=String
 Hidden=1
-OnUpdateAction=[!CommandMeasure sScript "background_update()"]
+OnUpdateAction=[!CommandMeasure I "background_update()"]
 ```
 
 **init.lua**  
@@ -405,13 +405,13 @@ OnUpdateAction=[!CommandMeasure sScript "background_update()"]
 ```lua
 function Initialize()
 	-- Global Variables
-	image_view = SKIN:GetMeter('ImageView')
+	imageview = SKIN:GetMeter('ImageView')
 end
 
 function background_update()
-	local image_view_height = image_view:GetH()
-	if 0<image_view_height then
-		SKIN:Bang('!SetVariable', 'IMAGEVIEW_H_CURRENT', image_view_height)
+	local imageview_height = imageview:GetH()
+	if 0<imageview_height then
+		SKIN:Bang('!SetVariable', 'IMAGEVIEW_H', imageview_height)
 		SKIN:Bang('!SetOptionGroup', 'gBackground', 'DynamicVariables', 0)
 		SKIN:Bang('!UpdateMeterGroup', 'gBackground')
 		SKIN:Bang('!SetOptionGroup', 'gGrip', 'DynamicVariables', 0)
