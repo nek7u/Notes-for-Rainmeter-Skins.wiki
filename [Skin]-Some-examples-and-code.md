@@ -203,7 +203,7 @@ Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter
 ```ini
 [Variables]
 ;; Skin scaling | 1.00 for 96dpi, 1.50 for 144dpi, 2.00 for 192dpi/4K
-$=1.0
+$=1.00
 
 PATH_TO_IMAGE_FILE=#CURRENTPATH#DownloadFile\nasa.jpg
 IMAGEVIEW_W=400
