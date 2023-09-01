@@ -192,7 +192,7 @@ Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmete
 ## Resize by dragging  
 Skin: Resize the picture by mouse dragging  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/imageview_resizing.gif)  
-Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-08-24/Demo.ImageViewer.rmskin) (240 KB, GitHub.com)  
+Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-01/Demo.ImageViewer.rmskin) (240 KB, GitHub.com)  
 
 <details><summary>Code</summary>
 
@@ -215,7 +215,7 @@ ACT_STARTUP=[!HideMeterGroup gBackground][!HideMeterGroup gGrip]
 [Metadata]
 Name=Demo Image Viewer
 Author=https://github.com/nek7u
-Version=2023-08-24
+Version=2023-09-01
 License=MIT License
 Information=Demo Image Viewer - resize by mouse dragging.|Feel free to copy code and use it for any purposes.
 
@@ -224,9 +224,9 @@ Update=-1
 ; DefaultUpdateDivider=-1
 AccurateText=1
 ContextTitle=nasa.jpg
-ContextAction=[!SetVariable PATH_TO_IMAGE_FILE "#CURRENTPATH#DownloadFile\nasa.jpg"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!UpdateMeter Ninja][!Redraw]
+ContextAction=[!SetVariable PATH_TO_IMAGE_FILE "#CURRENTPATH#DownloadFile\nasa.jpg"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!CommandMeasure I "background_update()"][!Redraw]
 ContextTitle2=cup.png
-ContextAction2=[!SetVariable PATH_TO_IMAGE_FILE "#CURRENTPATH#DownloadFile\cup.png"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!UpdateMeter Ninja][!Redraw]
+ContextAction2=[!SetVariable PATH_TO_IMAGE_FILE "#CURRENTPATH#DownloadFile\cup.png"][!SetOption ImageView DynamicVariables 0][!UpdateMeter ImageView][!CommandMeasure I "background_update()"][!Redraw]
 DefaultKeepOnScreen=0
 DefaultSnapEdges=0
 MouseActionCursor=0
@@ -376,29 +376,30 @@ local math_min, math_max, math_ceil = math.min, math.max, math.ceil
 --
 function Initialize()
 
-	SKIN = _G[1]['SKIN']
-	imageview_w_min = 64 * SKIN:GetVariable('$',1)
-	imageview_w_max = 2 * SKIN:GetVariable('VSCREENAREAWIDTH',1920)
+ 	SKIN = _G[1]['SKIN']
+	imageview_w_min = 64 * SKIN:GetVariable('$', 1)
+	imageview_w_max = 2 * SKIN:GetVariable('VSCREENAREAWIDTH', 1920)
 	imageview = SKIN:GetMeter('ImageView')
 
 end
 
 --
 -- Resizing image view
--- anchor  1: top-left, 2: top-right, 3: bottom-right, 4: bottom-left
---        -1: top-left (width=height*wh_ratio), -4: bottom-left (width=height*wh_ratio)
 --
---         1  +-------+  2
---            | image |
---         4  +-------+  3
+--  (x=0,y=0) +----------+
+--            |          |
+--            |  screen  |
+--            |          |
+--            +----------+ (x=#VSCREENAREAWIDTH#,y=#VSCREENAREAHEIGHT#)
 --
 --
---  (x=0,y=0) +--------+
---            |        |
---            | screen |
---            |        |
---            +--------+ (x=#VSCREENAREAWIDTH#,y=#VSCREENAREAHEIGHT#)
+--  anchor  1: top-left, 2: top-right, 3: bottom-right, 4: bottom-left
+--         -1: top-left (width=height*wh_ratio), -4: bottom-left (width=height*wh_ratio)
 -- 
+--          1  +-------+  2
+--             | image |
+--          4  +-------+  3
+--
 function grip_drag(mouse_x_to, mouse_y_to, imageview_w)
 
 	local new_value
