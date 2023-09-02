@@ -192,7 +192,7 @@ Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmete
 ## Resize by dragging  
 Skin: Resize the picture by mouse dragging  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/imageview_resizing.gif)  
-Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-01/Demo.ImageViewer.rmskin) (240 KB, GitHub.com)  
+Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-03/Demo.ImageViewer.rmskin) (240 KB, GitHub.com)  
 
 <details><summary>Code</summary>
 
@@ -206,16 +206,16 @@ Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter
 $=1.00
 
 PATH_TO_IMAGE_FILE=#CURRENTPATH#DownloadFile\nasa.jpg
-IMAGEVIEW_W=400
-IMAGEVIEW_H=200
+IMAGEVIEW_W=(400*#$#)
+IMAGEVIEW_H=(200*#$#)
 
-ACT_FINISHUP=[!ShowMeterGroup gBackground][!ShowMeterGroup gGrip][!CommandMeasure I "background_update()"][!Redraw]
 ACT_STARTUP=[!HideMeterGroup gBackground][!HideMeterGroup gGrip]
+ACT_FINISHUP=[!ShowMeterGroup gBackground][!ShowMeterGroup gGrip][!CommandMeasure I "background_update()"][!Redraw]
 
 [Metadata]
 Name=Demo Image Viewer
 Author=https://github.com/nek7u
-Version=2023-09-01
+Version=2023-09-03
 License=MIT License
 Information=Demo Image Viewer - resize by mouse dragging.|Feel free to copy code and use it for any purposes.
 
@@ -261,8 +261,11 @@ SolidColor=171717
 Group=gBackground
 
 ;;
-;; NOTE: Keep in mind You should not use the `DynamicVariables=1` or  `MeasureName=something` option
-;;       on an Image Meter that displays an image file, if the Image Meter is in a Skin frequent update cycle.
+;; TIPS: Optimizing skin code 
+;;
+;;   Keep in mind You should not use the `DynamicVariables=1` or `MeasureName=something` option
+;;   on an Image Meter that displays an image file, if the Image Meter is in a Skin frequent
+;;   (Update=10000 or less) update cycle.
 ;;
 [ImageView]
 Meter=Image
@@ -355,6 +358,7 @@ LeftMouseDownAction=#ACT_STARTUP#[!CommandMeasure I "anchor=1; imageview_w_from=
 [Ninja]
 Meter=String
 Hidden=1
+UpdateDivider=-1
 OnUpdateAction=[!CommandMeasure I "background_update()"]
 ```
 
@@ -370,7 +374,7 @@ local math_min, math_max, math_ceil = math.min, math.max, math.ceil
 
 
 --
--- Note: `SKIN:GetVariable` returns value as a string, if the variable exists.
+-- Note: `SKIN:GetVariable()` returns value as a string, if the variable exists.
 --       Lua will automatically convert string and number types
 --       to the correct format to perform calculations.
 --
@@ -403,13 +407,14 @@ end
 function grip_drag(mouse_x_to, mouse_y_to, imageview_w)
 
 	local new_value
-	if -4==anchor then
-		new_value = math_min(math_max(math_ceil((imageview_h_from + mouse_y_from - mouse_y_to) * wh_ratio), imageview_w_min), imageview_w_max)
+
+	if 1==anchor or 4==anchor then
+		new_value = math_min(math_max(imageview_w_from - mouse_x_from + mouse_x_to, imageview_w_min), imageview_w_max)
 	elseif -1==anchor then
 		new_value = math_min(math_max(math_ceil((imageview_h_from - mouse_y_from + mouse_y_to) * wh_ratio), imageview_w_min), imageview_w_max)
-	elseif 1==anchor or 4==anchor then
-		new_value = math_min(math_max(imageview_w_from - mouse_x_from + mouse_x_to, imageview_w_min), imageview_w_max)
-	elseif 2==anchor or 3==anchor then
+	elseif -4==anchor then
+		new_value = math_min(math_max(math_ceil((imageview_h_from + mouse_y_from - mouse_y_to) * wh_ratio), imageview_w_min), imageview_w_max)
+	else  -- elseif 2==anchor or 3==anchor then
 		new_value = math_min(math_max(imageview_w_from + mouse_x_from - mouse_x_to, imageview_w_min), imageview_w_max)
 	end
 
