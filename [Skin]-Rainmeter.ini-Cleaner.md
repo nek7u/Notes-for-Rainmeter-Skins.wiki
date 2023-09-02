@@ -41,6 +41,9 @@ SHA256 `4ec534d23539ac1629ff940bc2f5d97dfd6352803ffa37a2f255aa633f13356b`
 > &nbsp;&nbsp;`Rainmeter.ini Cleaner\Config.inc`  
 > &nbsp;&nbsp;`Rainmeter.ini Cleaner\Settings.inc`  
 
+> 💡 Desktop shortcut    
+> &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Create a desktop shortcut  
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog  
