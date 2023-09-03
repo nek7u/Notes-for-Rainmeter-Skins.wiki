@@ -454,7 +454,7 @@ end
 > **Variables**  
 > &nbsp;&nbsp;[#CURRENTSECTION#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTSECTION), [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/), [Monitor Variables](https://docs.rainmeter.net/manual/variables/built-in-variables/#MonitorVariables)  
 > **Meters**  
-> &nbsp;&nbsp;[Image Meter](https://docs.rainmeter.net/manual/meters/image/), [MouseActionCursorName](https://forum.rainmeter.net/viewtopic.php?t=40127), [DynamicVariables](https://docs.rainmeter.net/manual/variables/#DynamicVariables)  
+> &nbsp;&nbsp;[Image Meter](https://docs.rainmeter.net/manual/meters/image/), [DynamicVariables](https://docs.rainmeter.net/manual/variables/#DynamicVariables), [MouseActionCursorName](https://forum.rainmeter.net/viewtopic.php?t=40127), [Mouse Actions](https://docs.rainmeter.net/manual/mouse-actions/)  
 > **Measure**  
 > &nbsp;&nbsp;[Script measure](https://docs.rainmeter.net/manual/measures/script/)  
 > **Plugins**  
