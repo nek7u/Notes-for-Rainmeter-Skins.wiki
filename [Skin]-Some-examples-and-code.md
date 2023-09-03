@@ -447,7 +447,7 @@ function background_update()
 
 end
 ```
-</details>
+<p><br></p>
 
 > **[Rainmeter]**  
 > &nbsp;&nbsp;[DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider), [Context options](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context)  
@@ -465,4 +465,7 @@ end
 > &nbsp;&nbsp;[SKIN:Bang](https://docs.rainmeter.net/manual/bangs/), [SKIN:GetVariable](https://docs.rainmeter.net/manual/lua-scripting/#GetVariable), [SKIN:GetMeter](https://docs.rainmeter.net/manual/lua-scripting/#GetMeter)  
 > &nbsp;&nbsp;[Lua Tutorial](http://lua-users.org/wiki/TutorialDirectory), [Lua Math Library](http://lua-users.org/wiki/MathLibraryTutorial)  
 
+</details>
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
