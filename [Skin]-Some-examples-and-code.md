@@ -460,7 +460,7 @@ end
 > **Plugins**  
 > &nbsp;&nbsp;[Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll/wiki/Documentation) by [NighthawkSLO](https://github.com/NighthawkSLO)  
 > **Bangs**  
-> &nbsp;&nbsp;[!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption), [!UpdateMeter](https://docs.rainmeter.net/manual/bangs/#UpdateMeter), [!CommandMeasure](https://docs.rainmeter.net/manual/lua-scripting/#CommandMeasure)  
+> &nbsp;&nbsp;[!SetVariable](https://docs.rainmeter.net/manual/bangs/#SetVariable), [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption), [!UpdateMeter](https://docs.rainmeter.net/manual/bangs/#UpdateMeter), [!CommandMeasure](https://docs.rainmeter.net/manual/lua-scripting/#CommandMeasure)  
 > **Lua**  
 > &nbsp;&nbsp;[SKIN:Bang](https://docs.rainmeter.net/manual/bangs/), [SKIN:GetVariable](https://docs.rainmeter.net/manual/lua-scripting/#GetVariable), [SKIN:GetMeter](https://docs.rainmeter.net/manual/lua-scripting/#GetMeter)  
 > &nbsp;&nbsp;[Lua Tutorial](http://lua-users.org/wiki/TutorialDirectory), [Lua Math Library](http://lua-users.org/wiki/MathLibraryTutorial)  
