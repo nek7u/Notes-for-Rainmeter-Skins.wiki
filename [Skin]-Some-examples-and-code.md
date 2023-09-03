@@ -450,7 +450,7 @@ end
 <p><br></p>
 
 > **[Rainmeter]**  
-> &nbsp;&nbsp;[Update](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Update), [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider), [Context options](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context)  
+> &nbsp;&nbsp;[Update](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Update), [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider), [AccurateText](https://docs.rainmeter.net/manual/skins/rainmeter-section/#AccurateText), [Context options](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context)  
 > **Variables**  
 > &nbsp;&nbsp;[#CURRENTSECTION#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTSECTION), [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/), [Monitor Variables](https://docs.rainmeter.net/manual/variables/built-in-variables/#MonitorVariables)  
 > **Meters**  
