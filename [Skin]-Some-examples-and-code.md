@@ -449,4 +449,20 @@ end
 ```
 </details>
 
+> **[Rainmeter]**  
+> &nbsp;&nbsp;[DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider), [Context options](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context)  
+> **Variables**  
+> &nbsp;&nbsp;[#CURRENTSECTION#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTSECTION), [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/), [Monitor Variables](https://docs.rainmeter.net/manual/variables/built-in-variables/#MonitorVariables)  
+> **Meters**  
+> &nbsp;&nbsp;[Image Meter](https://docs.rainmeter.net/manual/meters/image/), [MouseActionCursorName](https://forum.rainmeter.net/viewtopic.php?t=40127), [DynamicVariables](https://docs.rainmeter.net/manual/variables/#DynamicVariables)  
+> **Measure**  
+> &nbsp;&nbsp;[Script measure](https://docs.rainmeter.net/manual/measures/script/)  
+> **Plugins**  
+> &nbsp;&nbsp;[Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll/wiki/Documentation) by [NighthawkSLO](https://github.com/NighthawkSLO)  
+> **Bangs**  
+> &nbsp;&nbsp;[!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption), [!UpdateMeter](https://docs.rainmeter.net/manual/bangs/#UpdateMeter), [!CommandMeasure](https://docs.rainmeter.net/manual/lua-scripting/#CommandMeasure)  
+> **Lua**  
+> &nbsp;&nbsp;[SKIN:Bang](https://docs.rainmeter.net/manual/bangs/), [SKIN:GetVariable](https://docs.rainmeter.net/manual/lua-scripting/#GetVariable), [SKIN:GetMeter](https://docs.rainmeter.net/manual/lua-scripting/#GetMeter)  
+> &nbsp;&nbsp;[Lua Tutorial](http://lua-users.org/wiki/TutorialDirectory), [Lua Math Library](http://lua-users.org/wiki/MathLibraryTutorial)  
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
