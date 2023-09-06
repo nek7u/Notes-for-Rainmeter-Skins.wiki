@@ -7,9 +7,9 @@ Wiki
 ```ini
 [Rainmeter]
 Update=1000
-;Update=-1
 DefaultUpdateDivider=-1
 AccurateText=1
+MouseActionCursor=0
 ```
 ### [Rainmeter]
 [Rainmeter Documentation](https://docs.rainmeter.net/)  
