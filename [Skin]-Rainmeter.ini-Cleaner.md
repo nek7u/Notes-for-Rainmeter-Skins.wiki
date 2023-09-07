@@ -102,7 +102,7 @@ The default location is `C:\Users\%UserName%\AppData\Roaming\Rainmeter`.
 * [ActionTimer](https://docs.rainmeter.net/manual/plugins/actiontimer/), [RunCommand](https://docs.rainmeter.net/manual/plugins/runcommand/) by [Brian](https://github.com/brianferguson)
 * [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
 
-**Addon**
+**Addons**
 * [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (32 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `b994ae5cbfb5ad308656e9a8bf7a4a866fdeb9e23699f89f048d7f92e6bb8577`  
 
 **Fonts**
