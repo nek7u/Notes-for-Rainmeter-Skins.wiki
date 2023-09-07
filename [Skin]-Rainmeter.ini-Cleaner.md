@@ -103,7 +103,8 @@ The default location is `C:\Users\%UserName%\AppData\Roaming\Rainmeter`.
 * [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
 
 **Addons**
-* [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (32 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `b994ae5cbfb5ad308656e9a8bf7a4a866fdeb9e23699f89f048d7f92e6bb8577`  
+* [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (32 bit) by [NirSoft](https://www.nirsoft.net)  
+&nbsp;&nbsp;SHA256 `b994ae5cbfb5ad308656e9a8bf7a4a866fdeb9e23699f89f048d7f92e6bb8577`  
 
 **Fonts**
 * [tabler Icons](https://github.com/tabler/tabler-icons) by [Paweł Kuna](https://github.com/codecalm)
