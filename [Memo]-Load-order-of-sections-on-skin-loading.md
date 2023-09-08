@@ -6,16 +6,17 @@
 4. Execute function `Initialize()` in the Lua Script.
 5. Update All Measures by defined order.
 6. Update All Meters by defined order.
-7. Exectute `OnUpdateAction` in the [Rainmeter] section.
-8. Exectute `OnRefreshAction` in the [Rainmeter] section.  
+7. Redraw all meters.
+8. Exectute `OnUpdateAction` in the [Rainmeter] section.
+9. Exectute `OnRefreshAction` in the [Rainmeter] section.  
 -Next Update-  
-9. Update All Measures by defined order.
-10. Update All Meters by defined order.
-11. Exectute `OnUpdateAction` in the [Rainmeter] section.  
+10. Update All Measures by defined order.
+11. Update All Meters by defined order.
+12. Exectute `OnUpdateAction` in the [Rainmeter] section.  
 -Next Update-  
-12. Update All Measures by defined order.
-13. Update All Meters by defined order.
-14. Exectute `OnUpdateAction` in the [Rainmeter] section.
+13. Update All Measures by defined order.
+14. Update All Meters by defined order.
+15. Exectute `OnUpdateAction` in the [Rainmeter] section.
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/LoadOrder.png)
 
