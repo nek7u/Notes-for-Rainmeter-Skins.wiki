@@ -197,7 +197,7 @@ Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmete
 ## Resize by dragging  
 Skin: Resize the picture by mouse dragging  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/imageview_resizing.gif)  
-Download: [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-03/Demo.ImageViewer.rmskin) (240 KB, GitHub.com)  
+Download: 📦 [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-14/Demo.ImageViewer.rmskin) (241 KB, GitHub.com)  
 
 <details><summary>Code</summary>
 
@@ -220,7 +220,7 @@ ACT_FINISHUP=[!ShowMeterGroup gBackground][!ShowMeterGroup gGrip][!CommandMeasur
 [Metadata]
 Name=Demo Image Viewer
 Author=https://github.com/nek7u
-Version=2023-09-03
+Version=2023-09-14
 License=MIT License
 Information=Demo Image Viewer - resize by mouse dragging.|Feel free to copy code and use it for any purposes.
 
@@ -235,6 +235,7 @@ ContextAction2=[!SetVariable PATH_TO_IMAGE_FILE "#CURRENTPATH#DownloadFile\cup.p
 DefaultKeepOnScreen=0
 DefaultSnapEdges=0
 MouseActionCursor=0
+OnRefreshAction=[!KeepOnScreen 0][!SnapEdges 0]
 
 [I]
 Measure=Script
@@ -266,7 +267,7 @@ SolidColor=171717
 Group=gBackground
 
 ;;
-;; TIPS: Optimizing skin code 
+;; Tips: Optimizing skin code 
 ;;
 ;;   Keep in mind You should not use the `DynamicVariables=1` or `MeasureName=something` option
 ;;   on an Image Meter that displays an image file, if the Image Meter is in a Skin frequent
@@ -280,13 +281,21 @@ W=#IMAGEVIEW_W#
 ImageName=#PATH_TO_IMAGE_FILE#
 PreserveAspectRatio=1
 
+;;
+;;  anchor  1: top-left, 2: top-right, 3: bottom-right, 4: bottom-left
+;;         -1: top-left (width=height*wh_ratio), -4: bottom-left (width=height*wh_ratio)
+;; 
+;;          1  +-------+  2
+;;             | image |
+;;          4  +-------+  3
+;;
 [tGrip]
 Group=gGrip
 MouseActionCursor=1
-SolidColor=00000001
 ;; @debug
 ; SolidColor=FFFF004D
 ;; @debug
+SolidColor=00000001
 [GripLeft]
 Meter=Image
 MeterStyle=tGrip
@@ -375,20 +384,14 @@ skin_x_from, skin_y_from, imageview_w_from, imageview_h_from = 0, 0, 400, 200
 
 local SKIN
 local imageview, imageview_w_min, imageview_w_max
-local math_min, math_max, math_ceil = math.min, math.max, math.ceil
+local math_ceil, math_floor = math.ceil, math.floor
 
-
---
--- Note: `SKIN:GetVariable()` returns value as a string, if the variable exists.
---       Lua will automatically convert string and number types
---       to the correct format to perform calculations.
---
 function Initialize()
 
- 	SKIN = _G[1]['SKIN']
-	imageview_w_min = 64 * SKIN:GetVariable('$', 1)
-	imageview_w_max = 2 * SKIN:GetVariable('VSCREENAREAWIDTH', 1920)
+	SKIN = (_G[1] and _G[1]['SKIN']) or (getfenv and getfenv(1)['SKIN'])
 	imageview = SKIN:GetMeter('ImageView')
+	imageview_w_min = math_floor(0.03125 * SKIN:GetVariable('VSCREENAREAWIDTH', 1920))
+	imageview_w_max = 2 * SKIN:GetVariable('VSCREENAREAWIDTH', 1920)
 
 end
 
@@ -414,19 +417,22 @@ function grip_drag(mouse_x_to, mouse_y_to, imageview_w)
 	local new_value
 
 	if 1==anchor or 4==anchor then
-		new_value = math_min(math_max(imageview_w_from - mouse_x_from + mouse_x_to, imageview_w_min), imageview_w_max)
+		new_value = imageview_w_from - mouse_x_from + mouse_x_to
 	elseif -1==anchor then
-		new_value = math_min(math_max(math_ceil((imageview_h_from - mouse_y_from + mouse_y_to) * wh_ratio), imageview_w_min), imageview_w_max)
+		new_value = math_ceil((imageview_h_from - mouse_y_from + mouse_y_to) * wh_ratio)
 	elseif -4==anchor then
-		new_value = math_min(math_max(math_ceil((imageview_h_from + mouse_y_from - mouse_y_to) * wh_ratio), imageview_w_min), imageview_w_max)
+		new_value = math_ceil((imageview_h_from + mouse_y_from - mouse_y_to) * wh_ratio)
 	else  -- elseif 2==anchor or 3==anchor then
-		new_value = math_min(math_max(imageview_w_from + mouse_x_from - mouse_x_to, imageview_w_min), imageview_w_max)
+		new_value = imageview_w_from + mouse_x_from - mouse_x_to
 	end
+
+	new_value = imageview_w_min<=new_value and new_value or imageview_w_min
+	new_value = new_value<=imageview_w_max and new_value or imageview_w_max
 
 	if imageview_w~=new_value then
 		SKIN:Bang('!SetVariable', 'IMAGEVIEW_W', new_value)
 		SKIN:Bang('!SetOption', 'ImageView', 'DynamicVariables', 0)
-		SKIN:Bang('!UpdateMeter', 'ImageVIew')
+		SKIN:Bang('!UpdateMeter', 'ImageView')
 		SKIN:Bang('!Redraw')
 		if -4==anchor or 4==anchor then
 			SKIN:Bang('!Move', skin_x_from, (skin_y_from + imageview_h_from - imageview:GetH()))
@@ -439,11 +445,15 @@ function grip_drag(mouse_x_to, mouse_y_to, imageview_w)
 
 end
 
+--
+-- Note:  `[!SetOption SectionName DynamicVariabls 0][!UpdateMeasure(or !UpdateMeter) SectionName]`
+--        is a very useful technique for one time resolving dynamic variables of the option values.
+--
 function background_update()
 
-	local imageview_height = imageview:GetH()
-	if 0<imageview_height then
-		SKIN:Bang('!SetVariable', 'IMAGEVIEW_H', imageview_height)
+	local imageview_h = imageview:GetH()
+	if 0<imageview_h then
+		SKIN:Bang('!SetVariable', 'IMAGEVIEW_H', imageview_h)
 		SKIN:Bang('!SetOptionGroup', 'gBackground', 'DynamicVariables', 0)
 		SKIN:Bang('!UpdateMeterGroup', 'gBackground')
 		SKIN:Bang('!SetOptionGroup', 'gGrip', 'DynamicVariables', 0)
@@ -468,7 +478,7 @@ end
 > &nbsp;&nbsp;[!SetVariable](https://docs.rainmeter.net/manual/bangs/#SetVariable), [!SetOption](https://docs.rainmeter.net/manual/bangs/#SetOption), [!UpdateMeter](https://docs.rainmeter.net/manual/bangs/#UpdateMeter), [!CommandMeasure](https://docs.rainmeter.net/manual/lua-scripting/#CommandMeasure)  
 > **Lua**  
 > &nbsp;&nbsp;[SKIN:Bang](https://docs.rainmeter.net/manual/bangs/), [SKIN:GetVariable](https://docs.rainmeter.net/manual/lua-scripting/#GetVariable), [SKIN:GetMeter](https://docs.rainmeter.net/manual/lua-scripting/#GetMeter)  
-> &nbsp;&nbsp;[Lua Tutorial](http://lua-users.org/wiki/TutorialDirectory), [Lua Math Library](http://lua-users.org/wiki/MathLibraryTutorial)  
+> &nbsp;&nbsp;[Lua Tutorial](http://lua-users.org/wiki/TutorialDirectory), [Lua Math Library](http://lua-users.org/wiki/MathLibraryTutorial), [Lua Performance](https://springrts.com/wiki/Lua_Performance)  
 
 </details>
 
