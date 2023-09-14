@@ -71,7 +71,7 @@ Download: 📦 [ContextMenus.Demo.rmskin](https://github.com/nek7u/Notes-for-Rai
 <p><br></p>
 
 ```cmd
-MenusDemo
+ContextMenus.Demo
 │  Skin.ini
 └─@Contexts
         Icon1.inc
