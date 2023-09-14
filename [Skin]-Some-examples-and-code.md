@@ -60,13 +60,12 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 
-<!--
 
 ## Context menus
 Skin: Custom context menus for skin and meters. It can have sub-menus.  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/menudemo.gif)  
 
-Download: [MenusDemo.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-03-18/MenusDemo.zip) (2 KB, GitHub.com)
+Download: 📦 [ContextMenus.Demo.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-14/ContextMenus.Demo.rmskin) (3 KB, GitHub.com)
 <details><summary>Code</summary>
 
 <p><br></p>
@@ -74,48 +73,47 @@ Download: [MenusDemo.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/rel
 ```cmd
 MenusDemo
 │  Skin.ini
-└─@ContextMenus
+└─@Contexts
         Icon1.inc
         Icon2.inc
         Menu.ini
 ```
 **Skin.ini**
 ```ini
+[Variables]
+ACT1=[!SetVariable INC "#ROOTCONFIGPATH#@Contexts\[#*CURRENTSECTION*].inc"]
+ACT2=[!DeactivateConfigGroup "#ROOTCONFIG#\@Contexts"][!WriteKeyValue Rainmeter @Include "[#*INC*]" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!WriteKeyValue Variables SRC_CONFIG "#CURRENTCONFIG#" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!WriteKeyValue Variables SRC_FILE "#CURRENTFILE#" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!ActivateConfig "#ROOTCONFIG#\@Contexts" "Menu.ini"]
+
 [Rainmeter]
 Update=-1
-;DefaultUpdateDivider=-1
+; DefaultUpdateDivider=-1
 AccurateText=1
-
-[Variables]
-ACT0=[!WriteKeyValue Variables SRC_CONFIG "#CURRENTCONFIG#" "[#*INC*]"][!WriteKeyValue Variables SRC_FILE "#CURRENTFILE#" "[#*INC*]"]
-ACT1=[!DeactivateConfigGroup "#ROOTCONFIG#\@ContextMenus"][!WriteKeyValue Rainmeter @Include "[#*INC*]" "#ROOTCONFIGPATH#@ContextMenus\Menu.ini"][!ActivateConfig "#ROOTCONFIG#\@ContextMenus" "Menu.ini"]
-ACT2=[!SetVariable INC "#ROOTCONFIGPATH#@ContextMenus\[#*CURRENTSECTION*].inc"]
+MouseActionCursor=0
 
 [Background]
 Meter=Image
-W=140
-H=80
-SolidColor=333333CC
+W=280
+H=160
+SolidColor=171717B3
 
 [Icon1]
 Meter=Image
-X=20
-Y=20
-W=40
-H=40
+X=40
+Y=40
+W=80
+H=80
 SolidColor=FF00FFCC
-RightMouseUpAction=#ACT2##ACT0##ACT1#
+RightMouseUpAction=#ACT1##ACT2#
 
 [Icon2]
 Meter=Image
-X=80
-Y=20
-W=40
-H=40
+X=160
+Y=40
+W=80
+H=80
 SolidColor=00FFFFCC
-RightMouseUpAction=#ACT2##ACT0##ACT1#
+RightMouseUpAction=#ACT1##ACT2#
 ```
-> 💡 `[#VariableName]` is a [Nested Variable](https://docs.rainmeter.net/manual/variables/nesting-variables/) and `[#*VariableName*]` is a escaped notation.  
 
 <p><br></p>
 
@@ -128,11 +126,12 @@ OnRefreshAction=[!SkinCustomMenu]
 OnUnfocusAction=[!DeactivateConfig]
 @Include=
 
-[MeterDummy]
-Meter=String
+[Variables]
+SRC_CONFIG=
+SRC_FILE=
 
-[Metadata]
-Information=This is NOT a skin.
+[Dummy]
+Meter=String
 ```
 
 **Icon1.inc**
@@ -148,10 +147,8 @@ ContextTitle4=-
 ContextAction4=[]
 ContextTitle5=Selected  [\x2714]
 ContextAction5=[]
-
-[Variables]
-SRC_CONFIG=
-SRC_FILE=
+ContextTitle6=&Edit skin
+ContextAction6=[!EditSkin "#SRC_CONFIG#" "#SRC_FILE#"]
 ```
 
 **Icon2.inc**
@@ -167,13 +164,22 @@ ContextTitle4=Dark mode  [\xE1F5]
 ContextAction4=[]
 ContextTitle5=-
 ContextAction5=[]
-ContextTitle6=&Help
-ContextAction6=[]
-
-[Variables]
-SRC_CONFIG=
-SRC_FILE=
+ContextTitle6=&Refresh skin
+ContextAction6=[!Refresh "#SRC_CONFIG#"]
+ContextTitle7=&Unload skin
+ContextAction7=[!DeactivateConfig "#SRC_CONFIG#"]
 ```
+<p><br></p>
+
+> **[Rainmeter]**  
+> &nbsp;&nbsp;[Update](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Update), [DefaultUpdateDivider](https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider), [AccurateText](https://docs.rainmeter.net/manual/skins/rainmeter-section/#AccurateText), [Context options](https://docs.rainmeter.net/manual/skins/rainmeter-section/#Context), [!SkinCustomMenu](https://docs.rainmeter.net/manual/bangs/#SkinCustomMenu), [@Include option](https://docs.rainmeter.net/manual/skins/include-option/)  
+> **Variables**  
+> &nbsp;&nbsp;[#CURRENTSECTION#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTSECTION), [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/)  
+> **Meters**  
+> &nbsp;&nbsp;[Image Meter](https://docs.rainmeter.net/manual/meters/image/), [RightMouseUpAction](https://docs.rainmeter.net/manual/mouse-actions/#RightMouseUpAction)  
+> **Bangs**  
+> &nbsp;&nbsp;[!SetVariable](https://docs.rainmeter.net/manual/bangs/#SetVariable), [!WriteKeyValue](https://docs.rainmeter.net/manual/bangs/#WriteKeyValue), [!ActivateConfig](https://docs.rainmeter.net/manual/bangs/#ActivateConfig), [!DeactivateConfigGroup](https://docs.rainmeter.net/manual/bangs/#DeactivateConfigGroup)  
+
 </details>
 
 <details><summary>Example</summary>
@@ -181,18 +187,15 @@ SRC_FILE=
 <p><br></p>
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/menudemo.2022-03-18.gif)  
-Download: [MenusDemo.2022-03-18.zip](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2022-03-18-example/MenusDemo.2022-03-18.zip) (5 KB, GitHub.com)  
+Download: 📦 [ContextMenus.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-14/ContextMenus.Example.rmskin) (9 KB, GitHub.com)  
 
 </details>
 
-<p><br></p>
-
-> [ContextTitle](https://docs.rainmeter.net/manual/skins/rainmeter-section/#ContextTitle), [!SkinCustomMenu](https://docs.rainmeter.net/manual/bangs/#SkinCustomMenu), [!SetVariable](https://docs.rainmeter.net/manual/bangs/#SetVariable), [!WriteKeyValue](https://docs.rainmeter.net/manual/bangs/#WriteKeyValue), [RightMouseUpAction](https://docs.rainmeter.net/manual/mouse-actions/#RightMouseUpAction), [@Include option](https://docs.rainmeter.net/manual/skins/include-option/), [Nesting Variables](https://docs.rainmeter.net/manual/variables/nesting-variables/)  
-> [#CURRENTCONFIG#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTCONFIG), [#CURRENTFILE#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTFILE), [#CURRENTSECTION#](https://docs.rainmeter.net/manual/variables/built-in-variables/#CURRENTSECTION), [#ROOTCONFIG#](https://docs.rainmeter.net/manual/variables/built-in-variables/#ROOTCONFIG), [#ROOTCONFIGPATH#](https://docs.rainmeter.net/manual/variables/built-in-variables/#ROOTCONFIGPATH), [#SKINSPATH#](https://docs.rainmeter.net/manual/variables/built-in-variables/#SKINSPATH) - [Built-In Variables](https://docs.rainmeter.net/manual/variables/built-in-variables/)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
--->
+
+
 
 ## Resize by dragging  
 Skin: Resize the picture by mouse dragging  
