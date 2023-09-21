@@ -490,7 +490,9 @@ end
 ## Localization  
 Skin: Localization for a Rainmeter skin with Lua metatable  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/localization_example/localication_example_preview.png)  
-Download: 📦 [Localization.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-21/Localization.Example.rmskin) (25 KB, GitHub.com)
+Download: 📦 [Localization.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-21/Localization.Example.rmskin) (25 KB, GitHub.com)  
+> 💡 Skin scaling  
+> &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling >  
 
 <details><summary>Code</summary>
 
