@@ -519,7 +519,7 @@ FontColor=171717
 FontFace=Segoe UI
 FontSize=(Trunc(24*#$#))
 FontWeight=500
-Padding=(17*10/72*#$#),0,(15*10/72*#$#),(11*10/72*#$#)
+Padding=(17*24/72*#$#),0,(15*24/72*#$#),(11*24/72*#$#)
 SolidColor=F5F5F5
 
 [Label1]
