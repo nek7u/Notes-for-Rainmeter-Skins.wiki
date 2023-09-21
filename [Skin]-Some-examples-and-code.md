@@ -487,3 +487,209 @@ end
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
+## Localization  
+Skin: Localization for a Rainmeter skin with Lua metatable  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/localization_example/localication_example_preview.png)  
+Download: 📦 [Localization.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-21/Localization.Example.rmskin) (25 KB, GitHub.com)
+
+<details><summary>Code</summary>
+
+<p><br></p>
+
+<p><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/localization_example/localization_file_structure.svg" width="600" /></p>
+
+**Skin.ini**  
+```ini
+[Variables]
+@IncludeConfig=#ROOTCONFIGPATH#Config.inc
+
+[Rainmeter]
+Update=-1
+; DefaultUpdateDivider=-1
+AccurateText=1
+MouseActionCursor=0
+
+[tLabel]
+Y=0R
+AntiAlias=1
+DynamicVariables=1
+FontColor=171717
+FontFace=Segoe UI
+FontSize=(Trunc(24*#$#))
+FontWeight=500
+Padding=(17*10/72*#$#),0,(15*10/72*#$#),(11*10/72*#$#)
+SolidColor=F5F5F5
+
+[Label1]
+Meter=String
+MeterStyle=tLabel
+Prefix=[&C:Q('wx_current_conditions')]:[\x0020]
+Text=[&C:Q('wx_conditions_rainy')]
+[Label2]
+Meter=String
+MeterStyle=tLabel
+Prefix=[&C:Q('wx_temperature')]:[\x0020]
+Text=[&C:Q('wx_n_unit_temp_generic', 35)]
+```
+
+**Config.inc**  
+```ini
+[Variables]
+;; Language tag. e.g. en-US, es-ES, fr-FR...  If the value is blank, system language will be used.
+;; MS-LCID Locale Name | https://learn.microsoft.com/openspecs/windows_protocols/ms-lcid/a9eac961-e77d-41a6-90a5-ce1a8b0cdb9c
+LANGUAGE_TAG=
+
+;; Skin scaling
+$=1.00
+ 
+[C]
+Measure=Script
+ScriptFile=#@#Scripts\config.lua
+Disabled=1
+
+[rLocaleName]
+Measure=Registry
+RegHKey=HKEY_CURRENT_USER
+RegKey=Control Panel\International
+RegValue=LocaleName
+Disabled=1
+OnUpdateAction=[!DisableMeasure rLocaleName]
+```
+
+**config.lua**  
+```lua
+local select, pcall, string_format = select, pcall, string.format
+local SKIN, STRINGTABLE
+
+
+-----------------------------------------------------------------------------
+-- Return true if file exists and is readable.
+--
+-- @param  {string}  path  a path to the file.
+-- @return {boolean}       true or false
+--
+-- @see                    http://lua-users.org/wiki/FileInputOutput
+-----------------------------------------------------------------------------
+local function file_exists(path)
+
+	local fh = io.open(path, 'rb')
+	if fh then fh:close() end
+	return nil ~= fh
+
+end
+
+
+-----------------------------------------------------------------------------
+-- Create a string table for localization/translation.
+--
+-- @description  String table files (en-US.lua, es-ES.lua...) are located in the @Resources\Locales.
+--               If a localized file does not exist, `en-US.lua` is used as a default language.
+--               If a key in a table does not exist (lack of the some translations),
+--               search from the default table (en-US.lua).
+--
+-- @see          Lua Metamethods Tutorial | http://lua-users.org/wiki/MetamethodsTutorial
+-----------------------------------------------------------------------------
+local function create_stringtable()
+
+	-- load `en-US.lua` and create a string table as a default_table.
+	local default_tag, path_locales = 'en-US', string_format('%sLocales\\', SKIN:GetVariable('@'))
+	local default_table = dofile(string_format('%s%s.lua', path_locales, default_tag))
+	assert('table'==type(default_table), string_format('Could not load file: %s.lua', default_tag))
+	setmetatable(default_table, { __index = function(_,k) return k:find('^%s*$') and 'undefined' or k end })
+
+	local language_tag = SKIN:GetVariable('LANGUAGE_TAG', '')
+
+	-- if variable `LANGUAGE_TAG` is not exist or the value is blank in the skin [Variables] section,
+	-- read a LocaleName value from the Windows registry.
+	if ''==language_tag then
+		SKIN:Bang('!EnableMeasure', 'rLocaleName')
+		SKIN:Bang('!UpdateMeasure', 'rLocaleName')
+		language_tag = SKIN:GetMeasure('rLocaleName'):GetStringValue()
+	end
+
+	-- if the file `{language_tag}.lua` exists in the `@Resources\Locales`,
+	-- create a string table from the file. 
+	if ''~=language_tag and default_tag~=language_tag and file_exists(string_format('%s%s.lua', path_locales, language_tag)) then
+		STRINGTABLE = dofile(string_format('%s%s.lua', path_locales, language_tag))
+	end
+	if 'table'~=type(STRINGTABLE) then STRINGTABLE = {} end
+	setmetatable(STRINGTABLE, { __index = default_table })
+
+end
+
+
+function Initialize()
+
+	SKIN = (_G[1] and _G[1]['SKIN']) or (getfenv and getfenv(1)['SKIN'])
+	create_stringtable()
+
+end
+
+
+-----------------------------------------------------------------------------
+-- Return a localized/transrated string.
+--
+-- @param  {string}        k    A key in the string table.
+-- @param  {string|number} ...  Optional argument list. [&C:Q('str_n_pixels', 160)]
+-- @return {string}             Localized/translated string
+--
+-- @example for context menus   ContextTitle10=[C:Q('menu_refreshskin')]
+--                              (Note: It does not be needed `&`)
+--
+-- @example for string meters   Text=[&C:Q('button_close')]
+--                              (Note: `DynamicVariables=1` must be set on the meter.)
+--
+-- @description                 String table files (en-US.lua, es-ES.lua...) are located in the @Resources\Locales.
+--
+-- @see                         Inline Lua          | https://docs.rainmeter.net/manual/lua-scripting/inline-lua/
+-- @see                         pcall(f, arg1, ...) | https://www.lua.org/manual/5.1/manual.html#pdf-pcall
+--                              > returns {boolean}, {*}  -  (true and `all results`) or (false and `error message`)
+-----------------------------------------------------------------------------
+function Q(k, ...)
+
+	if STRINGTABLE then
+		if 0<select('#', ...) then
+			local b, r = pcall(string_format, STRINGTABLE[k], ...)
+			if b then return r end
+		end
+		return STRINGTABLE[k]
+	end
+	return ''
+
+end
+```
+
+**en-US.lua**  
+```lua
+return {
+
+_tag                            = 'en-US',
+_language                       = 'English',
+_region                         = 'United States',
+
+-- Weather
+wx_weather                      = 'Weather',
+wx_current_conditions           = 'Current Conditions',
+wx_conditions_sunny             = 'Sunny',
+wx_conditions_cloudy            = 'Cloudy',
+wx_conditions_windy             = 'Windy',
+wx_conditions_rainy             = 'Rainy',
+wx_temperature                  = 'Temperature',
+wx_n_unit_temp_generic          = '%s°',
+wx_n_unit_temp_celsius          = '%s°C',
+wx_n_unit_temp_fahrenheit       = '%s°F',
+
+_end                            = nil
+
+}
+```
+
+<p><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/localization_example/localization_init_process_flowchart.svg" width="760" /></p>
+
+</details>
+
+
+
+
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
