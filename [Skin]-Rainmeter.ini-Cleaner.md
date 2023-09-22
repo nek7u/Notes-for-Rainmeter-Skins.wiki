@@ -17,7 +17,7 @@
 **What is this?**
 * Rainmeter.ini Cleaner is a [Rainmeter](https://www.rainmeter.net) skin for Microsoft Windows.  
 * This is a utility used to keep [Rainmeter.ini](https://docs.rainmeter.net/manual/settings/#RainmeterIni) clean.  
-* You can delete skin config name (entire section) in the Rainmeter.ini that is not exist.
+* You can remove skin config name (entire section) in the Rainmeter.ini that is not exist.
 
 **What isn't this?**
 * It is not a skin manager.  
