@@ -1,3 +1,4 @@
+<!--
 ## Toggle numbers
 Skin: Toggle numbers by scrolling the mouse wheel.  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/ToggleN.png) 
@@ -59,7 +60,7 @@ MouseScrollUpAction=[!SetVariable VAR14 "((4=#VAR14#)?1:(#VAR14#+1))"][!SetOptio
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
-
+-->
 
 ## Context menus
 Skin: Custom context menus for skin and meters. It can have sub-menus.  
