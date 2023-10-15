@@ -25,8 +25,6 @@ MouseActionCursor=0
 
 <table><tr><td><details><summary>Alpha channel table</summary>  
 
-```
-```
     
 |Hex|Dec|Alpha|
 |:---:|---:|---:|
