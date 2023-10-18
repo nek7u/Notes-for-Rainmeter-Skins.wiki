@@ -697,7 +697,7 @@ _end                            = nil
 
 ## Web Scraping
 
-Skin: An example of Web Scraping with WebParser. **Word of the Day** by https://www.dictionary.com  
+Skin: An example of Web Scraping with WebParser. **Word of the Day** by `https://www.dictionary.com`  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/webscraping_example/webscraping.preview.png)  
 Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-10-18/WebScraping.Example.rmskin) (6 KB, GitHub.com)  
 > 💡 Skin scaling  
