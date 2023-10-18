@@ -493,7 +493,7 @@ Skin: Localization for a Rainmeter skin with Lua metatable
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/localization_example/localication_example_preview.png)  
 Download: 📦 [Localization.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-09-21/Localization.Example.rmskin) (25 KB, GitHub.com)  
 > 💡 Skin scaling  
-> &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling >  
+> &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling > 100% - 500%  
 
 <details><summary>Code</summary>
 
@@ -692,7 +692,225 @@ _end                            = nil
 </details>
 
 
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 
+## Web Scraping
+
+Skin: An example of Web Scraping with WebParser. **Word of the Day** by https://www.dictionary.com  
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/webscraping_example/webscraping.preview.png)  
+Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-10-18/WebScraping.Example.rmskin) (6 KB, GitHub.com)  
+> 💡 Skin scaling  
+> &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling > 100% - 500%  
+
+<details><summary>Code</summary>
+
+<p><br></p>
+
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/webscraping_example/webparser.values.png)
+
+**Skin.ini**
+```ini
+[Variables]
+@IncludeConfig=#ROOTCONFIGPATH#Config.inc
+
+FONTSIZE_LABEL1=15
+CONTENT_M=(Trunc(10*#$#))
+CONTENT_W=(Trunc(320*#$#))
+
+SRC_CONFIG=#CURRENTCONFIG#
+SRC_FILE=#CURRENTFILE#
+ACT1=[!DeactivateConfigGroup "#ROOTCONFIG#\@Contexts"][!WriteKeyValue Rainmeter @Include "[#*INC*]" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!WriteKeyValue Variables SRC_CONFIG "#SRC_CONFIG#" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!WriteKeyValue Variables SRC_FILE "#SRC_FILE#" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!ActivateConfig "#ROOTCONFIG#\@Contexts" "Menu.ini"]
+ACT_UPDATE_BACKGROUND=[!SetOption Background H "([Label1:H]+[Label2:H]+2*#CONTENT_M#)"][!SetOption Background W "(Max([Label1:W],[Label2:W])+2*#CONTENT_M#)"][!UpdateMeter Background][!Redraw]
+
+[Metadata]
+Name=WebScraping.Example
+Author=https://github.com/nek7u
+Version=2023-10-18
+License=MIT License
+Information=An example of Web Scraping with WebParser.|"Word of the Day" by https://www.dictionary.com||Feel free to copy code and use it for any purposes.
+
+[Rainmeter]
+Update=60000
+DefaultUpdateDivider=-1
+AccurateText=1
+ContextTitle=#CURRENTCONFIG#
+ContextAction=["#ROOTCONFIGPATH#"]
+ContextTitle2=-
+ContextAction2=[]
+ContextTitle3=Settings#SYMBOL_SUBMENU#
+ContextAction3=[!SetVariable INC "#ROOTCONFIGPATH#@Contexts\Settings.inc"]#ACT1#
+ContextTitle4=-
+ContextAction4=[]
+ContextTitle5=Refresh skin
+ContextAction5=[!Refresh]
+ContextTitle6=Unload skin
+ContextAction6=[!DeactivateConfig]
+DefaultSnapEdges=0
+DefaultKeepOnScreen=0
+MouseActionCursor=0
+RightMouseUpAction=[!SkinCustomMenu]
+
+;;
+;; DefaultUpdateDivider | https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider
+;;
+
+[sWebParser]
+Measure=WebParser
+URL=https://www.dictionary.com/e/word-of-the-day/
+RegExp=(?siU)<div class="otd-item-headword__word">(.+)<\/div>.*<div class="otd-item-headword__pronunciation">(.+)<\/a>.*<div class="otd-item-headword__pos">(.+)<\/div>(.+)<div class="otd-socials">
+Flags=ForceReload|NoCookies|NoCacheWrite
+Header=Cache-Control: no-store
+Header2=DNT: 1
+Header3=Connection: close
+UserAgent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:118.0) Gecko/20100101 Firefox/118.0
+UpdateDivider=1
+UpdateRate=60
+FinishAction=[!SetOption Label2 Text "%1"][!UpdateMeterGroup gLabel]#ACT_UPDATE_BACKGROUND#
+OnConnectErrorAction=[!SetOption Label2 Text "Network connection error. Unable to open url."][!UpdateMeter Label2]#ACT_UPDATE_BACKGROUND#
+OnRegExpErrorAction=[!SetOption Label2 Text "Regular expression error. Failed to parse the web page."][!UpdateMeter Label2]#ACT_UPDATE_BACKGROUND#
+
+;;
+;; Notes: UpdateRate option
+;;
+;; getting web page every hour. | Update=60000 * UpdateDivider=1 * UpdateRate=60
+;;
+;; @see  Update Guide | https://docs.rainmeter.net/tips/update-guide/
+;;
+
+;;
+;; WebParser measure  | https://docs.rainmeter.net/manual/measures/webparser/
+;; !SetOption bang    | https://docs.rainmeter.net/manual/bangs/#SetOption
+;; !UpdateMeter bang  | https://docs.rainmeter.net/manual/bangs/#UpdateMeter
+;;
+;; @see  HTTP headers | https://developer.mozilla.org/docs/Web/HTTP/Headers
+;;
+
+;; class="otd-item-headword__word"
+[sWebParserChild1]
+Measure=WebParser
+URL=[sWebParser]
+RegExpSubstitute=1
+Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":"", "^$":"Word of the Day"
+StringIndex=1
+
+;; class="otd-item-headword__pronunciation__text"
+[sWebParserChild2]
+Measure=WebParser
+URL=[sWebParser]
+RegExpSubstitute=1
+Substitute="^[\s\S]*?(\[.+?\])[\s\S]*$":"\1", "<[\s\S]+?>":"", " {2,}":" "
+StringIndex=2
+
+;; class="otd-item-headword__pronunciation-audio"
+[sWebParserChild3]
+Measure=WebParser
+URL=[sWebParser]
+RegExpSubstitute=1
+Substitute='^[\s\S]*?"(https:\/\/static\.sfdict\.com\/audio[^"]+)"[\s\S]*$':"\1"
+StringIndex=2
+
+;; class="otd-item-headword__pos"
+[sWebParserChild4]
+Measure=WebParser
+URL=[sWebParser]
+RegExpSubstitute=1
+Substitute="<span [\s\S]+?>[\s\S]+?<\/span>":"", "<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
+StringIndex=3
+
+;; class="otd-item-headword__anchors-link"
+[sWebParserChild5]
+Measure=WebParser
+URL=[sWebParser]
+RegExpSubstitute=1
+Substitute='^[\s\S]*?"(https:\/\/www\.dictionary\.com\/browse\/[^"]+)"[\s\S]*$':"\1"
+StringIndex=4
+
+;;
+;; Tips: Regular expression in the Substitute option.
+;;
+;; 1. Removing html tags
+;;    "<[\s\S]+?>":""
+;;
+;; 2. Trimming whitespace characters at the beginning of the string.
+;;    "\A\s+":""
+;;
+;; 3. Trimming whitespace characters at the end of the string. | https://regex101.com/r/IcCySb/1
+;;    "\A[\s\S]*\S\K\s*\z":""
+;;
+;; ^     Beginning of string | Beginning of line when (?m) multiline mode
+;; $     End of line string | End of line when (?m) multiline mode
+;; \A    Very beginning of string
+;; \z    Very end of string
+;; \s    Whitespace characters [\r\n\t\f\v ]
+;; \S    Non-whitespace characters [^\r\n\t\f\v ]
+;; \K    Reset current match
+;;
+;; @see  Measure substitute    | https://docs.rainmeter.net/manual/measures/general-options/substitute/
+;; @see  PCRE Regex Cheatsheet | https://www.debuggex.com/cheatsheet/regex/pcre
+;; @see  pcresyntax            | https://www.rexegg.com/pcre-doc/08.37/pcresyntax.html
+;; 
+;; @see  Online regex testing  | https://regex101.com
+;;       > Settings for measure Substitute option | https://regex101.com/r/OhQm7f/1
+;;       > FLAVOR: PCRE (PHP <7.3), FUNCTION: Substitution, REGEX FLAGS: global
+;;
+
+[Background]
+Meter=Image
+W=(#CONTENT_W#+2*#CONTENT_M#)
+H=(70*#$#+2*#CONTENT_M#)
+SolidColor=171717
+LeftMouseDoubleClickAction=["[sWebParserChild5]"]
+
+[ReferencePoint1]
+Meter=String
+X=#CONTENT_M#
+Y=#CONTENT_M#
+Hidden=1
+
+[tLabel]
+AntiAlias=1
+FontFace=Segoe UI
+Group=gLabel
+X=0r
+Y=0R
+
+[Label1]
+Meter=String
+MeterStyle=tLabel
+MeasureName=sWebParserChild1
+MeasureName2=sWebParserChild2
+FontColor=FFFFFF
+FontSize=(#FONTSIZE_LABEL1#*#$#)
+Padding=(17*#FONTSIZE_LABEL1#/72*#$#),0,(15*#FONTSIZE_LABEL1#/72*#$#),(11*#FONTSIZE_LABEL1#/72*#$#)
+TooltipText=%2
+
+[Label2]
+Meter=String
+MeterStyle=tLabel
+MeasureName=sWebParserChild4
+W=#CONTENT_W#
+ClipString=2
+FontColor=CDCDCD
+FontSize=(3/4*#FONTSIZE_LABEL1#*#$#)
+Padding=(17*3/4*#FONTSIZE_LABEL1#/72*#$#),0,(15*3/4*#FONTSIZE_LABEL1#/72*#$#),(11*3/4*#FONTSIZE_LABEL1#/72*#$#)
+Text=Loading...
+
+;;
+;; String meter ClipString option | https://docs.rainmeter.net/manual/meters/string/#ClipString
+;;
+
+;;
+;; Tips: DynamicVariables option
+;;
+;; If you are "binding" a measure to a meter with the MeasureName option,
+;; you don't need either [] or DynamicVariables. (Rainmeter docs)
+;;
+;; @see  Dynamic Cheat Sheet | https://docs.rainmeter.net/tips/dynamiccheatsheet/
+;;
+```
+
+</details>
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
