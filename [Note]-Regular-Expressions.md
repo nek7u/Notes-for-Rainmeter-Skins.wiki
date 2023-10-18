@@ -90,7 +90,7 @@ end
 
 ### Tips
 
-**Steps: Smaller numbers are fast and low cost for parsing.**<br><br>
+**Steps: Smaller number is fast and low cost for parsing.**<br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point1.png)  
 <p><br></p>
 
