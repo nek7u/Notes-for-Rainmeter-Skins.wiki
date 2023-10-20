@@ -699,7 +699,7 @@ _end                            = nil
 
 Skin: An example of Web Scraping with WebParser. **Word of the Day** by `https://www.dictionary.com`  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/webscraping_example/webscraping.preview.png)  
-Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-10-18/WebScraping.Example.rmskin) (6 KB, GitHub.com)  
+Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-10-20/WebScraping.Example.rmskin) (6 KB, GitHub.com)  
 > 💡 Skin scaling  
 > &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling > 100% - 500%  
 
@@ -715,19 +715,18 @@ Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-R
 @IncludeConfig=#ROOTCONFIGPATH#Config.inc
 
 FONTSIZE_LABEL1=15
-CONTENT_M=(Trunc(10*#$#))
-CONTENT_W=(Trunc(320*#$#))
+CONTENT_M=10
+CONTENT_W=320
 
 SRC_CONFIG=#CURRENTCONFIG#
 SRC_FILE=#CURRENTFILE#
 ACT1=[!DeactivateConfigGroup "#ROOTCONFIG#\@Contexts"][!WriteKeyValue Rainmeter @Include "[#*INC*]" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!WriteKeyValue Variables SRC_CONFIG "#SRC_CONFIG#" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!WriteKeyValue Variables SRC_FILE "#SRC_FILE#" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!ActivateConfig "#ROOTCONFIG#\@Contexts" "Menu.ini"]
-ACT_UPDATE_BACKGROUND=[!SetOption Background H "([Label1:H]+[Label2:H]+2*#CONTENT_M#)"][!SetOption Background W "(Max([Label1:W],[Label2:W])+2*#CONTENT_M#)"][!UpdateMeter Background][!Redraw]
 
 [Metadata]
 Name=WebScraping.Example
 Author=https://github.com/nek7u
-Version=2023-10-18
-License=MIT License
+Version=2023-10-20
+License=
 Information=An example of Web Scraping with WebParser.|"Word of the Day" by https://www.dictionary.com||Feel free to copy code and use it for any purposes.
 
 [Rainmeter]
@@ -749,6 +748,7 @@ ContextAction6=[!DeactivateConfig]
 DefaultSnapEdges=0
 DefaultKeepOnScreen=0
 MouseActionCursor=0
+OnRefreshAction=[!EnableMeasureGroup gAction]
 RightMouseUpAction=[!SkinCustomMenu]
 
 ;;
@@ -757,8 +757,11 @@ RightMouseUpAction=[!SkinCustomMenu]
 
 [sWebParser]
 Measure=WebParser
+;; @debug
+; URL=https://www.dictionary.com/e/word-of-the-day/deep-learning-2023-09-02/
+;; @debug
 URL=https://www.dictionary.com/e/word-of-the-day/
-RegExp=(?siU)<div class="otd-item-headword__word">(.+)<\/div>.*<div class="otd-item-headword__pronunciation">(.+)<\/a>.*<div class="otd-item-headword__pos">(.+)<\/div>(.+)<div class="otd-socials">
+RegExp=(?siU)<div class="otd-item-headword__word">(.+)<div class="otd-item-headword__pronunciation">(.+)<div class="otd-item-headword__word-list">.*<div class="otd-item-headword__pos">(.+)<div class="otd-item-headword__anchors">(.+)<div class="otd-socials">
 Flags=ForceReload|NoCookies|NoCacheWrite
 Header=Cache-Control: no-store
 Header2=DNT: 1
@@ -766,9 +769,9 @@ Header3=Connection: close
 UserAgent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:118.0) Gecko/20100101 Firefox/118.0
 UpdateDivider=1
 UpdateRate=60
-FinishAction=[!SetOption Label2 Text "%1"][!UpdateMeterGroup gLabel]#ACT_UPDATE_BACKGROUND#
-OnConnectErrorAction=[!SetOption Label2 Text "Network connection error. Unable to open url."][!UpdateMeter Label2]#ACT_UPDATE_BACKGROUND#
-OnRegExpErrorAction=[!SetOption Label2 Text "Regular expression error. Failed to parse the web page."][!UpdateMeter Label2]#ACT_UPDATE_BACKGROUND#
+FinishAction=[!SetOption Label2 Text "%1"][!UpdateMeterGroup gLabel][!UpdateMeasure aUpdateBackground]
+OnConnectErrorAction=[!SetOption Label2 Text "Network connection error. Unable to open url."][!UpdateMeter Label2][!UpdateMeasure aUpdateBackground]
+OnRegExpErrorAction=[!SetOption Label2 Text "Regular expression error. Failed to parse the web page."][!UpdateMeter Label2][!UpdateMeasure aUpdateBackground]
 
 ;;
 ;; Notes: UpdateRate option
@@ -791,7 +794,7 @@ OnRegExpErrorAction=[!SetOption Label2 Text "Regular expression error. Failed to
 Measure=WebParser
 URL=[sWebParser]
 RegExpSubstitute=1
-Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":"", "^$":"Word of the Day"
+Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":"", "\A(?(?=\N*\n)[\s\S]+|(*FAIL))":"", "^$":"Word of the Day"
 StringIndex=1
 
 ;; class="otd-item-headword__pronunciation__text"
@@ -799,7 +802,7 @@ StringIndex=1
 Measure=WebParser
 URL=[sWebParser]
 RegExpSubstitute=1
-Substitute="^[\s\S]*?(\[.+?\])[\s\S]*$":"\1", "<[\s\S]+?>":"", " {2,}":" "
+Substitute="^[\s\S]*?(\[.+?\])[\s\S]*$":"\1", "<[\s\S]+?>":"", " {2,}":" ", "\A(?(?!\[.+?\]\z)[\s\S]+)":""
 StringIndex=2
 
 ;; class="otd-item-headword__pronunciation-audio"
@@ -807,7 +810,7 @@ StringIndex=2
 Measure=WebParser
 URL=[sWebParser]
 RegExpSubstitute=1
-Substitute='^[\s\S]*?"(https:\/\/static\.sfdict\.com\/audio[^"]+)"[\s\S]*$':"\1"
+Substitute='^[\s\S]*?"(https:\/\/static\.sfdict\.com\/audio[^"]+)"[\s\S]*$':"\1", "\A(?(?!https?:\/\/.+\z)[\s\S]+)":""
 StringIndex=2
 
 ;; class="otd-item-headword__pos"
@@ -815,21 +818,29 @@ StringIndex=2
 Measure=WebParser
 URL=[sWebParser]
 RegExpSubstitute=1
-Substitute="<span [\s\S]+?>[\s\S]+?<\/span>":"", "<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
+Substitute="<span [\s\S]+?>[\s\S]+?<\/span>":"", "<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":"", "\A(?(?=\N*\n)[\s\S]+|(*FAIL))":""
 StringIndex=3
 
-;; class="otd-item-headword__anchors-link"
+;; class="luna-pos"
 [sWebParserChild5]
 Measure=WebParser
 URL=[sWebParser]
 RegExpSubstitute=1
-Substitute='^[\s\S]*?"(https:\/\/www\.dictionary\.com\/browse\/[^"]+)"[\s\S]*$':"\1"
+Substitute='^[\s\S]*?<span class="luna-pos">([^<]+)<\/span>[\s\S]*$':"\1", "\A(?(?=\N*\n)[\s\S]+|(*FAIL))":""
+StringIndex=3
+
+;; class="otd-item-headword__anchors-link"
+[sWebParserChild6]
+Measure=WebParser
+URL=[sWebParser]
+RegExpSubstitute=1
+Substitute='^[\s\S]*?"(https:\/\/www\.dictionary\.com\/browse\/[^"]+)"[\s\S]*$':"\1", "\A(?(?!https?:\/\/.+\z)[\s\S]+)":""
 StringIndex=4
 
 ;;
 ;; Tips: Regular expression in the Substitute option.
 ;;
-;; 1. Removing html tags
+;; 1. Removing html tags.
 ;;    "<[\s\S]+?>":""
 ;;
 ;; 2. Trimming whitespace characters at the beginning of the string.
@@ -837,6 +848,9 @@ StringIndex=4
 ;;
 ;; 3. Trimming whitespace characters at the end of the string. | https://regex101.com/r/IcCySb/1
 ;;    "\A[\s\S]*\S\K\s*\z":""
+;;
+;; 4. Replace the whole string with blank if the string contains new line character.
+;;    "\A(?(?=\N*\n)[\s\S]+|(*FAIL))":""
 ;;
 ;; ^     Beginning of string | Beginning of line when (?m) multiline mode
 ;; $     End of line string | End of line when (?m) multiline mode
@@ -855,17 +869,24 @@ StringIndex=4
 ;;       > FLAVOR: PCRE (PHP <7.3), FUNCTION: Substitution, REGEX FLAGS: global
 ;;
 
+[aUpdateBackground]
+Measure=String
+DynamicVariables=1
+Group=gAction
+OnUpdateAction=[!SetOption Background H "([Label1:H]+[Label2:H]+2*Trunc(#CONTENT_M#*#$#))"][!SetOption Background W "(Max([Label1:W],[Label2:W])+2*Trunc(#CONTENT_M#*#$#))"][!UpdateMeter Background][!Redraw]
+Disabled=1
+
 [Background]
 Meter=Image
-W=(#CONTENT_W#+2*#CONTENT_M#)
-H=(70*#$#+2*#CONTENT_M#)
+W=(Trunc(#CONTENT_W#*#$#)+2*Trunc(#CONTENT_M#*#$#))
+H=(70*#$#+2*Trunc(#CONTENT_M#*#$#))
 SolidColor=171717
-LeftMouseDoubleClickAction=["[sWebParserChild5]"]
+LeftMouseDoubleClickAction=["[sWebParserChild6]"]
 
 [ReferencePoint1]
 Meter=String
-X=#CONTENT_M#
-Y=#CONTENT_M#
+X=(Trunc(#CONTENT_M#*#$#))
+Y=(Trunc(#CONTENT_M#*#$#))
 Hidden=1
 
 [tLabel]
@@ -889,7 +910,7 @@ TooltipText=%2
 Meter=String
 MeterStyle=tLabel
 MeasureName=sWebParserChild4
-W=#CONTENT_W#
+W=(Trunc(#CONTENT_W#*#$#))
 ClipString=2
 FontColor=CDCDCD
 FontSize=(3/4*#FONTSIZE_LABEL1#*#$#)
