@@ -10,7 +10,7 @@
 * [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 * Online testing tool [https://regex101.com](https://regex101.com)  
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 **Regular Expressions on Rainmeter**
 * **PCRE** [8.37](https://www.rexegg.com/pcre-doc/08.37/pcresyntax.html) (2015-04-28) - ([pcre.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/pcre.h), [config.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/config.h) **not PCRE2**)
@@ -45,7 +45,7 @@ Link|Description
 
 </details>
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ### Testing
 [https://regex101.com](https://regex101.com)  
@@ -86,7 +86,7 @@ end
 
 
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ### Tips
 
@@ -97,7 +97,7 @@ end
 **Regex Debugger** at the bottom left of the [regex101](https://regex101.com)'s page is useful to learn and improve a regex.<br><br>
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.point2.png)  
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 **`*` and `+` are greedy by default.**<br><br>
 Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://regex101.com/)<br>
@@ -119,7 +119,7 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by [https://regex101.com/](https://rege
 > As you can see if the expression is **greedy**, regex engine is parsing from **right to left**.  
 > This means you can specify a direction of parsing to the regex engine. `from left to right` (from the beginning to the end) or `from right to left` (from the end to the beginning)
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 **Whitespace characters**
 
@@ -132,7 +132,7 @@ For multibyte languages
 > `[\s\x{0085}\x{00A0}\x{1680}\x{180E}\x{2000}-\x{200B}\x{2028}-\x{202F}\x{205F}\x{3000}\x{FEFF}]`  
 > Unicode character from [here](https://github.com/php/php-src/issues/9216#issuecomment-1201689675)   
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ### Examples
 
@@ -179,7 +179,7 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 > |`^[\s\S]*$`|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|**4**|The number of steps<br> is NOT affected by character count.|
 > |`(?siU)^(.*)$`|`ABCDEFGHIJKLMNOPQRSTUVWXYZ`|**59** ⁉️|The number of steps<br> is affected by character count.|
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 **2. Trimming whitespace characters at the end of string**  
 
@@ -195,7 +195,7 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 > `\S` Non-whitespace characters `[^\r\n\t\f\v ]`  
 > `\K` Reset current match  
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 **3. Trimming whitespace character from a string**
 
@@ -269,7 +269,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > 
 > 
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 **4. Trimming whitespace characters at each line**
 
@@ -336,9 +336,9 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 
 </details>
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
-**4. Matching 1st and last line**
+**5. Matching 1st and last line**
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/examples04.png)  
 
@@ -383,7 +383,29 @@ String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inl
 
 </details>
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
+**6. Patterns for measure substitute option**
+
+```ini
+[sWebParserChild1]
+Measure=WebParser
+URL=[sWebParser]
+StringIndex=1
+RegExpSubstitute=1
+Substitute="A":"B"
+```
+Title|Code|Description
+:-|:-|:-
+Removing html tags|`"<[^>]+?>":""`|`"(?s)<.+?>":""` `"<[\s\S]+?>":""` are not better.
+Left trim|`"\A\s+":""`|Trimming whitespace characters at the beginning of the string.
+Right trim|`"\A[\s\S]*\S\K\s*\z":""`|Trimming whitespace characters at the end of the string. <br>`"\s+$":""` is not better.
+`<` or `>`|`"\A(?(?=[^<>]*[<>])[\s\S]+\|(*FAIL))":""`|Replace the whole string with blank (empty string) <br>if the string contains a `<` or `>`.
+New line character|`"\A(?(?=\N+\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string contains a new line character.
+Validate url|`"\A(?(?=https?:\/\/.+\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string is not a vailid url.
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
 
 
 ### Practices
@@ -499,7 +521,7 @@ OP Headset
 ```
 
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 
 > 📜 Rainmeter skin Measure substitute option is  
@@ -512,5 +534,5 @@ Substitute="(?m)^[^|]+":"[\10]", "\|Connected\|(.+)\|":"[\10]\1", "\n\|.+":"", "
 
 </details>
 
-<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
