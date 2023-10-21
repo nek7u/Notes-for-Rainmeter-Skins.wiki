@@ -712,19 +712,44 @@ Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-R
 **Skin.ini**
 ```ini
 [Variables]
-;; Skin scaling | 1.00(100%), 1.25(125%), 1.50(150%) ...
-$=1.00
+@IncludeConfig=#ROOTCONFIGPATH#Config.inc
 
 FONTSIZE_LABEL1=15
 CONTENT_M=10
 CONTENT_W=320
 
+SRC_CONFIG=#CURRENTCONFIG#
+SRC_FILE=#CURRENTFILE#
+ACT1=[!DeactivateConfigGroup "#ROOTCONFIG#\@Contexts"][!WriteKeyValue Rainmeter @Include "[#*INC*]" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!WriteKeyValue Variables SRC_CONFIG "#SRC_CONFIG#" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!WriteKeyValue Variables SRC_FILE "#SRC_FILE#" "#ROOTCONFIGPATH#@Contexts\Menu.ini"][!ActivateConfig "#ROOTCONFIG#\@Contexts" "Menu.ini"]
+
+[Metadata]
+Name=WebScraping.Example
+Author=https://github.com/nek7u
+Version=2023-10-22
+License=
+Information=An example of Web Scraping with WebParser.|"Word of the Day" by https://www.dictionary.com||Feel free to copy code and use it for any purposes.
+
 [Rainmeter]
 Update=60000
 DefaultUpdateDivider=-1
 AccurateText=1
+ContextTitle=#CURRENTCONFIG#
+ContextAction=["#ROOTCONFIGPATH#"]
+ContextTitle2=-
+ContextAction2=[]
+ContextTitle3=Settings#SYMBOL_SUBMENU#
+ContextAction3=[!SetVariable INC "#ROOTCONFIGPATH#@Contexts\Settings.inc"]#ACT1#
+ContextTitle4=-
+ContextAction4=[]
+ContextTitle5=Refresh skin
+ContextAction5=[!Refresh]
+ContextTitle6=Unload skin
+ContextAction6=[!DeactivateConfig]
+DefaultSnapEdges=0
+DefaultKeepOnScreen=0
 MouseActionCursor=0
 OnRefreshAction=[!EnableMeasureGroup gAction]
+RightMouseUpAction=[!SkinCustomMenu]
 
 ;;
 ;; DefaultUpdateDivider | https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider
