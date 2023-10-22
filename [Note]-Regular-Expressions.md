@@ -403,7 +403,7 @@ Right trim|`"\A[\s\S]*\S\K\s*\z":""`|Trimming whitespace characters at the end o
 `<` or `>`|`"\A(?(?=[^<>]*[<>])[\s\S]+\|(*FAIL))":""`|Replace the whole string with blank (empty string) <br>if the string contains a `<` or `>`.
 New line character|`"\A(?(?=\N+\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string contains a new line character.
 Validate url|`"\A(?(?=https?:\/\/.+\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string is not a vailid url.
-Tail|`"\A[\s\S]*\n(\N*)\z":"\1"`|Getting last line of a string.
+Tail|`"\A[\s\S]*\n":""`|Getting last line of a string. `"\A[\s\S]*\n(\N*)\z":"\1"`
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
