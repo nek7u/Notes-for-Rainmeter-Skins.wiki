@@ -402,7 +402,7 @@ Left trim|`"\A\s+":""`|Trimming whitespace characters at the beginning of the st
 Right trim|`"\A[\s\S]*\S\K\s*\z":""`|Trimming whitespace characters at the end of the string. <br>`"\s+$":""` is not better.
 `<` or `>`|`"\A(?(?=[^<>]*[<>])[\s\S]+\|(*FAIL))":""`|Replace the whole string with blank (empty string) <br>if the string contains a `<` or `>`. (possibly html tags)
 New line character|`"\A(?(?=\N+\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string contains a new line character.
-Validate url|`"\A(?(?=https?:\/\/.+\z)(*FAIL)\|[\s\S]+)":""`<br>`"\A(?(?=https?:\/\/example\.com\/path[^\n"<>]*\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string is not a vailid url.
+Validate url|`"\A(?(?=https?:\/\/.+\z)(*FAIL)\|[\s\S]+)":""`<br>`"\A(?(?=https?:\/\/example\.com\/path[^\n"<>]*\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string is not a valid url.
 Tail|`"\A[\s\S]+\n":""`|Getting last line of a string. `"\A[\s\S]*\n(\N*)\z":"\1"`
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
