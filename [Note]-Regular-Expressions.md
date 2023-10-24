@@ -403,6 +403,7 @@ Right trim|`"\A[\s\S]*\S\K\s+\z":""`<br>`"\A(?(?=\s+\z)\s+\z\|[\s\S]*\S\K\s+\z)"
 `<` or `>`|`"\A(?(?=[^<>]*[<>])[\s\S]+\|(*FAIL))":""`|Replace the whole string with blank (empty string) <br>if the string contains a `<` or `>`. (possibly html tags)
 New line character|`"\A(?(?=\N+\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string contains a new line character.
 Validate url|`'\A(?(?=https?:\/\/[^\s"]+\z)(*FAIL)\|[\s\S]+)':""`<br>`"\A(?(?=https?:\/\/example\.com\/path[^\n"<>]*\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string is not a valid url.
+Numbers|`"\A(?(?=-?(?:\d+\.){0,1}\d+\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string is not a number.
 Tail|`"\A[\s\S]+\n":""`|Getting last line of a string. `"\A[\s\S]*\n(\N*)\z":"\1"`
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
