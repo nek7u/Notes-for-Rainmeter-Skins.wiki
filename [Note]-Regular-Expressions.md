@@ -219,7 +219,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 > `\K` reset current match  
 >  
 > `"\A\s+":""` - [https://regex101.com/r/k67YDk/1](https://regex101.com/r/k67YDk/1)  
-> `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/yk6az1/5](https://regex101.com/r/yk6az1/5)  
+> `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/yk6az1/4](https://regex101.com/r/yk6az1/4)  
 > `"\A[\s\S]*\S\K(*SKIP)\s+\z":""` - [https://regex101.com/r/yk6az1/2](https://regex101.com/r/yk6az1/2)  
 > `"\A[\s\S]*\S\K(?(?=\s)\s+)\z":""` - [https://regex101.com/r/yk6az1/1](https://regex101.com/r/yk6az1/1)  
 
@@ -295,7 +295,7 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 >  
 > `"(?m).*\S\K\s*":"[\10]"` - [https://regex101.com/r/LtDpNR/2](https://regex101.com/r/LtDpNR/2)  
 > `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
-> `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/akhacM/4](https://regex101.com/r/akhacM/4)  
+> `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/akhacM/3](https://regex101.com/r/akhacM/3)  
 
 <details><summary>Other Regex</summary>
 <p><br></p>
