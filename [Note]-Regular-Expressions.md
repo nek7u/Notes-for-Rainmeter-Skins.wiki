@@ -183,7 +183,7 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 
 **2. Trimming whitespace characters at the end of string**  
 
-[`\s+$`](https://regex101.com/r/VxVns6/1) v.s. [`\A[\s\S]*\S\K\s*\z`](https://regex101.com/r/VxVns6/2)  
+[`\s+$`](https://regex101.com/r/VxVns6/1) v.s. [`\A[\s\S]*\S\K\s+\z`](https://regex101.com/r/VxVns6/3)  
 
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex.trimeof.gif)
 
@@ -207,19 +207,19 @@ WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/
 Measure=String
 String=#CRLF#    #CRLF#  ABCDEFGHIJKLM#CRLF#NOPQRSTUVWXYZ  #CRLF#    #CRLF#
 RegExpSubstitute=1
-Substitute="\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
+Substitute="\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
 > ✔️ **4+18** steps. Trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
-> Substitute="\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
+> Substitute="\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
 > ```
 > `\K` reset current match  
 >  
 > `"\A\s+":""` - [https://regex101.com/r/k67YDk/1](https://regex101.com/r/k67YDk/1)  
-> `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/yk6az1/4](https://regex101.com/r/yk6az1/4)  
+> `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/yk6az1/5](https://regex101.com/r/yk6az1/5)  
 > `"\A[\s\S]*\S\K(*SKIP)\s+\z":""` - [https://regex101.com/r/yk6az1/2](https://regex101.com/r/yk6az1/2)  
 > `"\A[\s\S]*\S\K(?(?=\s)\s+)\z":""` - [https://regex101.com/r/yk6az1/1](https://regex101.com/r/yk6az1/1)  
 
@@ -281,21 +281,21 @@ Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/
 Measure=String
 String=#CRLF#  Line1: ABCDEF  #CRLF#  Line2: GHIJKL  #CRLF#  Line3: MNOPQR  #CRLF#  Line4: STUVWX  #CRLF#  Line5: YZ  #CRLF#
 RegExpSubstitute=1
-Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
+Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
 ```
 Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option
 
 > ✔️ **51+4+10** steps. Trim each line, trim the beginning of the contents then trim the end of the contents.
 > ```ini
 > RegExpSubstitute=1
-> Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
+> Substitute="(?m).*\S\K\s+":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
 > ```
 > `\K` resets the starting point of the reported match. Any previously consumed characters are no longer included in the final match  
 > `[\10]` newline character. It is same as [`#CRLF#`](https://docs.rainmeter.net/manual/variables/built-in-variables/#CRLF). See also [Character Variables](https://docs.rainmeter.net/manual/variables/character-variables/) in Rainmeter  
 >  
 > `"(?m).*\S\K\s*":"[\10]"` - [https://regex101.com/r/LtDpNR/2](https://regex101.com/r/LtDpNR/2)  
 > `"\A\s+":""` - [https://regex101.com/r/yxIVLs/1](https://regex101.com/r/yxIVLs/1)  
-> `"\A[\s\S]*\S\K\s*\z":""` - [https://regex101.com/r/akhacM/2](https://regex101.com/r/akhacM/3)  
+> `"\A[\s\S]*\S\K\s+\z":""` - [https://regex101.com/r/akhacM/4](https://regex101.com/r/akhacM/4)  
 
 <details><summary>Other Regex</summary>
 <p><br></p>
@@ -399,7 +399,7 @@ Title|Code|Description
 :-|:-|:-
 Removing html tags|`"<[^>]+?>":""`|`"(?s)<.+?>":""` `"<[\s\S]+?>":""` are not better.
 Left trim|`"\A\s+":""`|Trimming whitespace characters at the beginning of the string.
-Right trim|`"\A[\s\S]*\S\K\s*\z":""`|Trimming whitespace characters at the end of the string. <br>`"\s+$":""` is not better.
+Right trim|`"\A[\s\S]*\S\K\s+\z":""`|Trimming whitespace characters at the end of the string. <br>`"\s+$":""` is not better.
 `<` or `>`|`"\A(?(?=[^<>]*[<>])[\s\S]+\|(*FAIL))":""`|Replace the whole string with blank (empty string) <br>if the string contains a `<` or `>`. (possibly html tags)
 New line character|`"\A(?(?=\N+\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string contains a new line character.
 Validate url|`"\A(?(?=https?:\/\/.+\z)(*FAIL)\|[\s\S]+)":""`<br>`"\A(?(?=https?:\/\/example\.com\/path[^\n"<>]*\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string is not a valid url.
@@ -514,7 +514,7 @@ OP Headset
 ```
 
 > ✏️ Remove whitespace characters at the very end of the string.  
-> Regular expression `\A[\s\S]*\S\K\s*\z` Substitution `` - [https://regex101.com/r/gRKFXn/2](https://regex101.com/r/gRKFXn/2)
+> Regular expression `\A[\s\S]*\S\K\s+\z` Substitution `` - [https://regex101.com/r/gRKFXn/3](https://regex101.com/r/gRKFXn/3)
 
 ```
 OnePlus Bullets Wireless Z
@@ -529,7 +529,7 @@ OP Headset
 
 ```ini
 RegExpSubstitute=1
-Substitute="(?m)^[^|]+":"[\10]", "\|Connected\|(.+)\|":"[\10]\1", "\n\|.+":"", "(?m).*\S\K\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
+Substitute="(?m)^[^|]+":"[\10]", "\|Connected\|(.+)\|":"[\10]\1", "\n\|.+":"", "(?m).*\S\K\s*":"[\10]", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":""
 ```
 > 💡 Substitution `\n` on the regex101.com, `[\10]` or `#CRLF#` in Rainmeter skin.  
 
