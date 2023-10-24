@@ -803,8 +803,6 @@ Measure=WebParser
 URL=[sWebParser]
 StringIndex=1
 RegExp=(?i)<h1[^>]+>\K[^<>]+
-;; RegExp=<h1[^>]+>([^<>]+)
-;; StringIndex2=1
 RegExpSubstitute=1
 Substitute="\A(?(?=[^<>]*[<>])[\s\S]+|(*FAIL))":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
 
