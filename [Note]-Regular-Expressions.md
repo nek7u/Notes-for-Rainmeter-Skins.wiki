@@ -402,7 +402,7 @@ Left trim|`"\A\s+":""`|Trimming whitespace characters at the beginning of the st
 Right trim|`"\A[\s\S]*\S\K\s*\z":""`<br>`"\A(?(?=\s+\z)\s+\z\|[\s\S]*\S\K\s*\z)":""`|Trimming whitespace characters at the end of the string. <br>`"\s+$":""` is not better.
 `<` or `>`|`"\A(?(?=[^<>]*[<>])[\s\S]+\|(*FAIL))":""`|Replace the whole string with blank (empty string) <br>if the string contains a `<` or `>`. (possibly html tags)
 New line character|`"\A(?(?=\N+\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string contains a new line character.
-Validate url|`'\A(?(?=https?:\/\/[^\s"<>]+\z)(*FAIL)|[\s\S]+)':""`<br>`'\A(?(?=https?:\/\/example\.com\/path[^\s"<>]*\z)(*FAIL)|[\s\S]+)':""`|Replace the whole string with blank (empty string) <br>if the string is not a valid url.
+Validate url|`'\A(?(?=https?:\/\/[^\s"<>]+\z)(*FAIL)\|[\s\S]+)':""`<br>`'\A(?(?=https?:\/\/example\.com\/path[^\s"<>]*\z)(*FAIL)|[\s\S]+)':""`|Replace the whole string with blank (empty string) <br>if the string is not a valid url.
 Numbers|`"\A(?(?=-?(?:\d+\.){0,1}\d+\z)(*FAIL)\|[\s\S]+)":""`|Replace the whole string with blank (empty string) <br>if the string is not a number.
 Tail|`"\A[\s\S]+\n":""`|Getting last line of a string. `"\A[\s\S]*\n(\N*)\z":"\1"`
 
