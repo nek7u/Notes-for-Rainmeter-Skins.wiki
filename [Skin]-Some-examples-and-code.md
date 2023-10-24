@@ -699,7 +699,7 @@ _end                            = nil
 
 Skin: An example of Web Scraping with WebParser. **Word of the Day** by `https://www.dictionary.com`  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/webscraping_example/webscraping.preview.png)  
-Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-10-22/WebScraping.Example.rmskin) (7 KB, GitHub.com)  
+Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-10-24/WebScraping.Example.rmskin) (8 KB, GitHub.com)  
 > 💡 Skin scaling  
 > &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling > 100% - 500%  
 
@@ -725,7 +725,7 @@ ACT1=[!DeactivateConfigGroup "#ROOTCONFIG#\@Contexts"][!WriteKeyValue Rainmeter 
 [Metadata]
 Name=WebScraping.Example
 Author=https://github.com/nek7u
-Version=2023-10-22
+Version=2023-10-24
 License=
 Information=An example of Web Scraping with WebParser.|"Word of the Day" by https://www.dictionary.com||Feel free to copy code and use it for any purposes.
 
@@ -755,6 +755,7 @@ RightMouseUpAction=[!SkinCustomMenu]
 ;; DefaultUpdateDivider | https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider
 ;;
 
+
 [sWebParser]
 Measure=WebParser
 ;; @debug
@@ -768,7 +769,8 @@ RegExp=(?siU)<div class="otd-item-headword__word">(.+)<div class="otd-item-headw
 Flags=ForceReload|NoCookies|NoCacheWrite
 Header=Cache-Control: no-store
 Header2=DNT: 1
-Header3=Connection: close
+Header3=Sec-GPC: 1
+Header4=Connection: close
 UserAgent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:118.0) Gecko/20100101 Firefox/118.0
 UpdateDivider=1
 UpdateRate=60
@@ -792,103 +794,121 @@ OnRegExpErrorAction=[!SetOption Label2 Text "Regular expression error. Failed to
 ;; @see  HTTP headers | https://developer.mozilla.org/docs/Web/HTTP/Headers
 ;;
 
+
+;;
 ;; class="otd-item-headword__word" | https://regex101.com/r/0cXnAR/1
+;;
 [sWebParserChild1]
 Measure=WebParser
 URL=[sWebParser]
 StringIndex=1
-RegExpSubstitute=1
+RegExp=<h1[^>]+>\K[^<>]+
+;; RegExp=<h1[^>]+>([^<>]+)
+;; StringIndex2=1
+;; RegExpSubstitute=1
 ;; > regex101 steps: 61 + 4 + 28 + 19
-;; Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":"", "\A(?(?=\N*\n)[\s\S]+|(*FAIL))":"", "^$":"Word of the Day"
+;; Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N*\n)[\s\S]+|(*FAIL))":"", "^$":"Word of the Day"
 ;; > regex101 steps: 61 + 4 + 6 + 7
-;; Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A\N+\K[\s\S]*":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
+;; Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
 ;; > regex101 steps: 61 + 4 + 6 + 9 + 7
-;; Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A\N+\K[\s\S]*":"", "\A[\s\S]*\S\K\s*\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
+;; Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
 ;; > regex101 steps: 12 + 4 + 6 + 9 + 7
-Substitute="<[^>]+?>":"", "\A\s+":"", "\A\N+\K[\s\S]*":"", "\A[\s\S]*\S\K\s*\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
+;; Substitute="<[^>]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
 
+
+;;
 ;; class="otd-item-headword__pronunciation__text" | https://regex101.com/r/0cXnAR/2
+;;
 [sWebParserChild2]
 Measure=WebParser
 URL=[sWebParser]
 StringIndex=2
+RegExp=\[[^\]]+\]
 RegExpSubstitute=1
 ;; > regex101 steps: 277 + 28 + 4 + 23
 ;; Substitute="\A[\s\S]*?(\[.+?\])[\s\S]*\z":"\1", "<[\s\S]+?>":"", " {2,}":" ", "\A(?(?!\[.+?\]\z)[\s\S]+|(*FAIL))":""
 ;; > regex101 steps: 5 + 47 + 28 + 4 + 23
 ;; Substitute="\]\K[\s\S]+":"", "[\s\S]*\[":"[", "<[\s\S]+?>":"", " {2,}":" ", "\A(?(?=\[\N+?\]\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 5 + 4 + 8 + 4 + 23
-Substitute="\]\K[\s\S]+":"", "\A[^\[]+":"", "<[^>]+?>":"", " {2,}":" ", "\A(?(?=\[\N+?\]\z)(*FAIL)|[\s\S]+)":""
+;; > regex101 steps: 4 + 5 + 8 + 4 + 23
+; Substitute="\A[^\[]+":"", "\]\K[\s\S]+":"", "<[^>]+?>":"", " {2,}":" ", "\A(?(?=\[\N+?\]\z)(*FAIL)|[\s\S]+)":""
+;; > regex101 steps: 8 + 4
+Substitute="<[^>]+?>":"", " {2,}":" "
 
+
+;;
 ;; class="otd-item-headword__pronunciation-audio" | https://regex101.com/r/0cXnAR/2
+;;
 [sWebParserChild3]
 Measure=WebParser
 URL=[sWebParser]
 StringIndex=2
-RegExpSubstitute=1
+RegExp=="(https:\/\/static\.sfdict\.com\/audio\/[^\s"]+)
+StringIndex2=1
+;; RegExpSubstitute=1
 ;; > regex101 steps: 580 + 15
 ;; Substitute='\A[\s\S]*?"(https:\/\/static\.sfdict\.com\/audio[^"]+)"[\s\S]*\z':"\1", "\A(?(?!https?:\/\/.+\z)[\s\S]+|(*FAIL))":""
 ;; > regex101 steps: 34 + 71 + 15
 ;; Substitute='"https:[^"]+\K[\s\S]*':"", '\A[\s\S]*"https:':"https:", "\A(?(?=https?:\/\/.+\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 34 + 71 + 38
-Substitute='"https:[^"]+\K[\s\S]+':"", '\A[\s\S]+"https:':"https:", "\A(?(?=https:\/\/static\.sfdict\.com\/audio\S+\z)(*FAIL)|[\s\S]+)":""
+;; > regex101 steps: 31 + 71 + 38
+;; Substitute='"https:[^"]+\K[\s\S]+':"", '\A[\s\S]+"https:':"https:", "\A(?(?=https:\/\/static\.sfdict\.com\/audio\S+\z)(*FAIL)|[\s\S]+)":""
 
+
+;;
 ;; class="otd-item-headword__pos" | https://regex101.com/r/0cXnAR/3
+;;
 [sWebParserChild4]
 Measure=WebParser
 URL=[sWebParser]
 StringIndex=3
 RegExpSubstitute=1
 ;; > regex101 steps: 92 + 40 + 4 + 50 + 155
-;; Substitute="<span [\s\S]+?>[\s\S]+?<\/span>":"", "<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":"", "\A(?(?=\N*\n)[\s\S]+|(*FAIL))":""
+;; Substitute="<span [\s\S]+?>[\s\S]+?<\/span>":"", "<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N*\n)[\s\S]+|(*FAIL))":""
 ;; > regex101 steps: 92 + 40 + 4 + 6 + 21 + 7
-;; Substitute="<span [\s\S]+?>[\s\S]+?<\/span>":"", "<[\s\S]+?>":"", "\A\s+":"", "\A\N+\K[\s\S]*":"", "\A[\s\S]*\S\K\s*\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 42 + 32 + 4 + 6 + 21 + 7
-Substitute="<span [^>]+?>[^<]+?<\/span>":"", "<[^>]+?>":"", "\A\s+":"", "\A\N+\K[\s\S]*":"", "\A[\s\S]*\S\K\s*\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
+;; Substitute="<span [\s\S]+?>[\s\S]+?<\/span>":"", "<[\s\S]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
+;; > regex101 steps: (42 + 29) + 24 + 4 + 6 + 21 + 7
+;; Substitute="<span [^>]+?>[^<]+?<\/span>":"", "<[^>]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
+;; > regex101 steps: 24 + 32 + 4 + 6 + 21 + 7
+; Substitute="<span[^<]+":"", "<[^>]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
+;; > regex101 steps: 18 + 40 + 4 + 6 + 21 + 7
+Substitute='"luna-pos">\K[^<]+':"", "<[^>]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Parse Error: String value is empty. (#CURRENTSECTION#)"
 
-;; class="luna-pos" | https://regex101.com/r/0cXnAR/3
+
+;;
+;; class="luna-pos" | https://regex101.com/r/0cXnAR/3 | class="luna-pos" is missing in some cases.
+;;
 [sWebParserChild5]
 Measure=WebParser
 URL=[sWebParser]
 StringIndex=3
 RegExpSubstitute=1
 ;; > regex101 steps: 133 + 7
-Substitute='\A[\s\S]*?<span class="luna-pos">([^<]+)<\/span>[\s\S]*\z':"\1", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 42 + 78 + 7
-;; Substitute="(?m)^\s+":"", '\A[\s\S]*?<span class="luna-pos">([^<]+)<\/span>[\s\S]*\z':"\1", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 16 + 16 + 4
-;; Substitute="<\/span>\K[\s\S]+":"", "<[^>]+?>":"", "\A\s+":""
+;; Substitute='\A[\s\S]*?<span class="luna-pos">([^<]+)<\/span>[\s\S]*\z':"\1", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
+;; > regex101 steps: 133 + 6
+; Substitute='\A[\s\S]*?<span class="luna-pos">([^<]+)<\/span>[\s\S]*\z':"\1", "\A(?(?=[^<>]*[<>])[\s\S]+|(*FAIL))":""
+;; > regex101 steps: 18 + 9 + 7
+Substitute='"luna-pos"[^<]+\K[\s\S]+':"", "\A[\s\S]*>":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
 
+
+;;
 ;; class="otd-item-headword__anchors-link" | https://regex101.com/r/0cXnAR/4
+;;
 [sWebParserChild6]
 Measure=WebParser
 URL=[sWebParser]
 StringIndex=4
-RegExpSubstitute=1
+RegExp=="(https:\/\/www\.dictionary\.com\/browse\/[^\s"]+)
+StringIndex2=1
+;; RegExpSubstitute=1
 ;; > regex101 steps: 184 + 15
 ;; Substitute='\A[\s\S]*?"(https:\/\/www\.dictionary\.com\/browse\/[^"]+)"[\s\S]*\z':"\1", "\A(?(?!https?:\/\/.+\z)[\s\S]+|(*FAIL))":""
 ;; > regex101 steps: 15 + 60 + 15
 ;; Substitute='"https:[^"]+\K[\s\S]*':"", '\A[\s\S]*"https:':"https:", "\A(?(?=https?:\/\/.+\z)(*FAIL)|[\s\S]+)":""
 ;; > regex101 steps: 15 + 60 + 41
-Substitute='"https:[^"]+\K[\s\S]+':"", '\A[\s\S]+"https:':"https:", "\A(?(?=https:\/\/www\.dictionary\.com\/browse\/\S+\z)(*FAIL)|[\s\S]+)":""
+;; Substitute='"https:[^"]+\K[\s\S]+':"", '\A[\s\S]+"https:':"https:", "\A(?(?=https:\/\/www\.dictionary\.com\/browse\/\S+\z)(*FAIL)|[\s\S]+)":""
+
 
 ;;
-;; Tips: Regular expression in the Substitute option.
-;;
-;; 1. Removing html tags.
-;;    "<[^>]+?>":""    (better than "(?s)<.+?>":""  "<[\s\S]+?>":"")
-;;
-;; 2. Trimming whitespace characters at the beginning of the string.
-;;    "\A\s+":""
-;;
-;; 3. Trimming whitespace characters at the end of the string. | https://regex101.com/r/IcCySb/2
-;;    "\A[\s\S]*\S\K\s*\z":""    (better than "\s+$":"")
-;;
-;; 4. Replace the whole string with blank (empty string) if the string contains a new line character.
-;;    "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
-;;
-;; 5. Replace the whole string with blank (empty string) if the string is not a vailid url.
-;;    "\A(?(?=https?:\/\/.+\z)(*FAIL)|[\s\S]+)":""
+;; Tips: Regular expression in the RegExp and Substitute option.
 ;;
 ;; ^     Beginning of string | Beginning of line when (?m) multiline mode
 ;; $     End of line string | End of line when (?m) multiline mode
@@ -902,15 +922,46 @@ Substitute='"https:[^"]+\K[\s\S]+':"", '\A[\s\S]+"https:':"https:", "\A(?(?=http
 ;; (?=...)  positive look ahead
 ;; (?!...)  negative look ahead
 ;;
+;; @description about (?siU)
+;;   s modifier: single line. Dot matches newline characters
+;;   i modifier: insensitive. Case insensitive match (ignores case of [a-zA-Z])
+;;   U modifier: Ungreedy. The match becomes lazy by default. Now a ? following a quantifier makes it greedy
+;;
+;;   > `(?U).+` and `.+?` are ungreedy (lazy), `.+` and `(?U).+?' are greedy.
+;;   > `[\s\S]+` is equivalent to `(?s).+`
+;;
+;; 1. Removing html tags.
+;;    "<[^>]+?>":""    (better than "(?s)<.+?>":""  "<[\s\S]+?>":"")
+;;
+;; 2. Trimming whitespace characters at the beginning of the string.
+;;    "\A\s+":""
+;;
+;; 3. Trimming whitespace characters at the end of the string. | https://regex101.com/r/IcCySb/3
+;;    "\A[\s\S]*\S\K\s+\z":""    (better than "\s+$":"")
+;;    "\A(?(?=\s+\z)\s+\z|[\s\S]*\S\K\s+\z)":""
+;;
+;; 4. Replace the whole string with blank (empty string) if the string contains `<` or `>` (possibly html tags).
+;;    "\A(?(?=[^<>]*[<>])[\s\S]+|(*FAIL))":""
+;;
+;; 5. Replace the whole string with blank (empty string) if the string contains a new line character.
+;;    "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
+;;
+;; 6. Replace the whole string with blank (empty string) if the string is not a valid url.
+;;    '\A(?(?=https?:\/\/[^\s"<>]+\z)(*FAIL)|[\s\S]+)':""
+;;    "\A(?(?=https?:\/\/example\.com\/path[^\n"<>]*\z)(*FAIL)|[\s\S]+)":""
+;;
 ;; @see  Measure substitute    | https://docs.rainmeter.net/manual/measures/general-options/substitute/
 ;; @see  PCRE Regex Cheatsheet | https://www.debuggex.com/cheatsheet/regex/pcre
 ;; @see  pcresyntax            | https://www.rexegg.com/pcre-doc/08.37/pcresyntax.html
 ;; @see  Regex Tutorial        | https://www.rexegg.com
 ;; 
 ;; @see  Online regex testing  | https://regex101.com
-;;       > Settings for measure Substitute option | https://regex101.com/r/OhQm7f/1
+;;       1. Settings for WebParser measure RegExp option | https://regex101.com/r/5AIPKp/1
+;;       > FLAVOR: PCRE (PHP <7.3), FUNCTION: Match, REGEX FLAGS: none
+;;       2. Settings for measure Substitute option | https://regex101.com/r/5AIPKp/2
 ;;       > FLAVOR: PCRE (PHP <7.3), FUNCTION: Substitution, REGEX FLAGS: global
 ;;
+
 
 [aUpdateBackground]
 Measure=String
@@ -947,7 +998,7 @@ MeasureName2=sWebParserChild2
 MeasureName3=sWebParserChild5
 FontColor=FFFFFF
 FontSize=(#FONTSIZE_LABEL1#*#$#)
-Padding=(17*#FONTSIZE_LABEL1#/72*#$#),0,(15*#FONTSIZE_LABEL1#/72*#$#),(11*#FONTSIZE_LABEL1#/72*#$#)
+Padding=(Round(17*#FONTSIZE_LABEL1#/72*#$#)),0,(Round(15*#FONTSIZE_LABEL1#/72*#$#)),(Round(11*#FONTSIZE_LABEL1#/72*#$#))
 TooltipText=%2  %3
 
 [Label2]
@@ -958,7 +1009,7 @@ W=(Trunc(#CONTENT_W#*#$#))
 ClipString=2
 FontColor=CDCDCD
 FontSize=(3/4*#FONTSIZE_LABEL1#*#$#)
-Padding=(17*3/4*#FONTSIZE_LABEL1#/72*#$#),0,(15*3/4*#FONTSIZE_LABEL1#/72*#$#),(11*3/4*#FONTSIZE_LABEL1#/72*#$#)
+Padding=(Round(17*3/4*#FONTSIZE_LABEL1#/72*#$#)),0,(Round(15*3/4*#FONTSIZE_LABEL1#/72*#$#)),(Round(11*3/4*#FONTSIZE_LABEL1#/72*#$#))
 Text=Loading...
 
 ;;
