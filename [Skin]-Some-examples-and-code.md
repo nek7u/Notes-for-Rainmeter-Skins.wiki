@@ -699,7 +699,7 @@ _end                            = nil
 
 Skin: An example of Web Scraping with WebParser. **Word of the Day** by `https://www.dictionary.com`  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/webscraping_example/webscraping.preview.png)  
-Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-10-24/WebScraping.Example.rmskin) (8 KB, GitHub.com)  
+Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-10-25/WebScraping.Example.rmskin) (8 KB, GitHub.com)  
 > 💡 Skin scaling  
 > &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling > 100% - 500%  
 
@@ -725,7 +725,7 @@ ACT1=[!DeactivateConfigGroup "#ROOTCONFIG#\@Contexts"][!WriteKeyValue Rainmeter 
 [Metadata]
 Name=WebScraping.Example
 Author=https://github.com/nek7u
-Version=2023-10-24
+Version=2023-10-25
 License=
 Information=An example of Web Scraping with WebParser.|"Word of the Day" by https://www.dictionary.com||Feel free to copy code and use it for any purposes.
 
@@ -802,18 +802,11 @@ OnRegExpErrorAction=[!SetOption Label2 Text "Regular expression error. Failed to
 Measure=WebParser
 URL=[sWebParser]
 StringIndex=1
-RegExp=<h1[^>]+>\K[^<>]+
+RegExp=(?i)<h1[^>]+>\K[^<>]+
 ;; RegExp=<h1[^>]+>([^<>]+)
 ;; StringIndex2=1
-;; RegExpSubstitute=1
-;; > regex101 steps: 61 + 4 + 28 + 19
-;; Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N*\n)[\s\S]+|(*FAIL))":"", "^$":"Word of the Day"
-;; > regex101 steps: 61 + 4 + 6 + 7
-;; Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
-;; > regex101 steps: 61 + 4 + 6 + 9 + 7
-;; Substitute="<[\s\S]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
-;; > regex101 steps: 12 + 4 + 6 + 9 + 7
-;; Substitute="<[^>]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
+RegExpSubstitute=1
+Substitute="\A(?(?=[^<>]*[<>])[\s\S]+|(*FAIL))":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Word of the Day"
 
 
 ;;
@@ -825,14 +818,7 @@ URL=[sWebParser]
 StringIndex=2
 RegExp=\[[^\]]+\]
 RegExpSubstitute=1
-;; > regex101 steps: 277 + 28 + 4 + 23
-;; Substitute="\A[\s\S]*?(\[.+?\])[\s\S]*\z":"\1", "<[\s\S]+?>":"", " {2,}":" ", "\A(?(?!\[.+?\]\z)[\s\S]+|(*FAIL))":""
-;; > regex101 steps: 5 + 47 + 28 + 4 + 23
-;; Substitute="\]\K[\s\S]+":"", "[\s\S]*\[":"[", "<[\s\S]+?>":"", " {2,}":" ", "\A(?(?=\[\N+?\]\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 4 + 5 + 8 + 4 + 23
-; Substitute="\A[^\[]+":"", "\]\K[\s\S]+":"", "<[^>]+?>":"", " {2,}":" ", "\A(?(?=\[\N+?\]\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 8 + 4
-Substitute="<[^>]+?>":"", " {2,}":" "
+Substitute="<[^>]+?>":"", " {2,}":" ", "\A(?(?=\[\N+\]\z)(*FAIL)|[\s\S]+)":""
 
 
 ;;
@@ -842,15 +828,10 @@ Substitute="<[^>]+?>":"", " {2,}":" "
 Measure=WebParser
 URL=[sWebParser]
 StringIndex=2
-RegExp=="(https:\/\/static\.sfdict\.com\/audio\/[^\s"]+)
+RegExp=(?i)="(https:\/\/static\.sfdict\.com\/audio\/[^"\s]+)
 StringIndex2=1
-;; RegExpSubstitute=1
-;; > regex101 steps: 580 + 15
-;; Substitute='\A[\s\S]*?"(https:\/\/static\.sfdict\.com\/audio[^"]+)"[\s\S]*\z':"\1", "\A(?(?!https?:\/\/.+\z)[\s\S]+|(*FAIL))":""
-;; > regex101 steps: 34 + 71 + 15
-;; Substitute='"https:[^"]+\K[\s\S]*':"", '\A[\s\S]*"https:':"https:", "\A(?(?=https?:\/\/.+\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 31 + 71 + 38
-;; Substitute='"https:[^"]+\K[\s\S]+':"", '\A[\s\S]+"https:':"https:", "\A(?(?=https:\/\/static\.sfdict\.com\/audio\S+\z)(*FAIL)|[\s\S]+)":""
+RegExpSubstitute=1
+Substitute='(?i)\A(?(?=https:\/\/static\.sfdict\.com\/audio\/[^"\s<>]+\z)(*FAIL)|[\s\S]+)':""
 
 
 ;;
@@ -861,16 +842,7 @@ Measure=WebParser
 URL=[sWebParser]
 StringIndex=3
 RegExpSubstitute=1
-;; > regex101 steps: 92 + 40 + 4 + 50 + 155
-;; Substitute="<span [\s\S]+?>[\s\S]+?<\/span>":"", "<[\s\S]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N*\n)[\s\S]+|(*FAIL))":""
-;; > regex101 steps: 92 + 40 + 4 + 6 + 21 + 7
-;; Substitute="<span [\s\S]+?>[\s\S]+?<\/span>":"", "<[\s\S]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: (42 + 29) + 24 + 4 + 6 + 21 + 7
-;; Substitute="<span [^>]+?>[^<]+?<\/span>":"", "<[^>]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 24 + 32 + 4 + 6 + 21 + 7
-; Substitute="<span[^<]+":"", "<[^>]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 18 + 40 + 4 + 6 + 21 + 7
-Substitute='"luna-pos">\K[^<]+':"", "<[^>]+?>":"", "\A\s+":"", "\A\N+\K\n[\s\S]*":"", "\A[\s\S]*\S\K\s+\z":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":"", "\A\z":"Parse Error: String value is empty. (#CURRENTSECTION#)"
+Substitute='"luna-pos">\K[^<]+':"", "<[^>]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
 
 
 ;;
@@ -881,11 +853,6 @@ Measure=WebParser
 URL=[sWebParser]
 StringIndex=3
 RegExpSubstitute=1
-;; > regex101 steps: 133 + 7
-;; Substitute='\A[\s\S]*?<span class="luna-pos">([^<]+)<\/span>[\s\S]*\z':"\1", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 133 + 6
-; Substitute='\A[\s\S]*?<span class="luna-pos">([^<]+)<\/span>[\s\S]*\z':"\1", "\A(?(?=[^<>]*[<>])[\s\S]+|(*FAIL))":""
-;; > regex101 steps: 18 + 9 + 7
 Substitute='"luna-pos"[^<]+\K[\s\S]+':"", "\A[\s\S]*>":"", "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
 
 
@@ -896,15 +863,10 @@ Substitute='"luna-pos"[^<]+\K[\s\S]+':"", "\A[\s\S]*>":"", "\A(?(?=\N+\z)(*FAIL)
 Measure=WebParser
 URL=[sWebParser]
 StringIndex=4
-RegExp=="(https:\/\/www\.dictionary\.com\/browse\/[^\s"]+)
+RegExp=(?i)="(https:\/\/www\.dictionary\.com\/browse\/[^"\s]+)
 StringIndex2=1
-;; RegExpSubstitute=1
-;; > regex101 steps: 184 + 15
-;; Substitute='\A[\s\S]*?"(https:\/\/www\.dictionary\.com\/browse\/[^"]+)"[\s\S]*\z':"\1", "\A(?(?!https?:\/\/.+\z)[\s\S]+|(*FAIL))":""
-;; > regex101 steps: 15 + 60 + 15
-;; Substitute='"https:[^"]+\K[\s\S]*':"", '\A[\s\S]*"https:':"https:", "\A(?(?=https?:\/\/.+\z)(*FAIL)|[\s\S]+)":""
-;; > regex101 steps: 15 + 60 + 41
-;; Substitute='"https:[^"]+\K[\s\S]+':"", '\A[\s\S]+"https:':"https:", "\A(?(?=https:\/\/www\.dictionary\.com\/browse\/\S+\z)(*FAIL)|[\s\S]+)":""
+RegExpSubstitute=1
+Substitute='(?i)\A(?(?=https:\/\/www\.dictionary\.com\/browse\/[^"\s<>]+\z)(*FAIL)|[\s\S]+)':""
 
 
 ;;
@@ -936,9 +898,9 @@ StringIndex2=1
 ;; 2. Trimming whitespace characters at the beginning of the string.
 ;;    "\A\s+":""
 ;;
-;; 3. Trimming whitespace characters at the end of the string. | https://regex101.com/r/IcCySb/3
-;;    "\A[\s\S]*\S\K\s+\z":""    (better than "\s+$":"")
-;;    "\A(?(?=\s+\z)\s+\z|[\s\S]*\S\K\s+\z)":""
+;; 3. Trimming whitespace characters at the end of the string. | https://regex101.com/r/IcCySb/2
+;;    "\A[\s\S]*\S\K\s*\z":""    (better than "\s+$":"")
+;;    "\A(?(?=\s+\z)\s+\z|[\s\S]*\S\K\s*\z)":""
 ;;
 ;; 4. Replace the whole string with blank (empty string) if the string contains `<` or `>` (possibly html tags).
 ;;    "\A(?(?=[^<>]*[<>])[\s\S]+|(*FAIL))":""
@@ -947,8 +909,8 @@ StringIndex2=1
 ;;    "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
 ;;
 ;; 6. Replace the whole string with blank (empty string) if the string is not a valid url.
-;;    '\A(?(?=https?:\/\/[^\s"<>]+\z)(*FAIL)|[\s\S]+)':""
-;;    "\A(?(?=https?:\/\/example\.com\/path[^\n"<>]*\z)(*FAIL)|[\s\S]+)":""
+;;    '\A(?(?=https?:\/\/[^"\s<>]+\z)(*FAIL)|[\s\S]+)':""
+;;    '\A(?(?=https?:\/\/example\.com\/path[^"\s<>]*\z)(*FAIL)|[\s\S]+)':""
 ;;
 ;; @see  Measure substitute    | https://docs.rainmeter.net/manual/measures/general-options/substitute/
 ;; @see  PCRE Regex Cheatsheet | https://www.debuggex.com/cheatsheet/regex/pcre
