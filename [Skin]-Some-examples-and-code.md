@@ -725,7 +725,7 @@ ACT1=[!DeactivateConfigGroup "#ROOTCONFIG#\@Contexts"][!WriteKeyValue Rainmeter 
 [Metadata]
 Name=WebScraping.Example
 Author=https://github.com/nek7u
-Version=2023-10-25
+Version=2023-11-06
 License=
 Information=An example of Web Scraping with WebParser.|"Word of the Day" by https://www.dictionary.com||Feel free to copy code and use it for any purposes.
 
@@ -741,10 +741,16 @@ ContextTitle3=Settings#SYMBOL_SUBMENU#
 ContextAction3=[!SetVariable INC "#ROOTCONFIGPATH#@Contexts\Settings.inc"]#ACT1#
 ContextTitle4=-
 ContextAction4=[]
-ContextTitle5=Refresh skin
-ContextAction5=[!Refresh]
-ContextTitle6=Unload skin
-ContextAction6=[!DeactivateConfig]
+ContextTitle5=Manage Rainmeter
+ContextAction5=[!Manage Skins "#CURRENTCONFIG#" "#CURRENTFILE#"]
+ContextTitle6=About Rainmeter
+ContextAction6=[!About Skins]
+ContextTitle7=-
+ContextAction7=[]
+ContextTitle8=Refresh skin
+ContextAction8=[!Refresh]
+ContextTitle9=Unload skin
+ContextAction9=[!DeactivateConfig]
 DefaultSnapEdges=0
 DefaultKeepOnScreen=0
 MouseActionCursor=0
@@ -754,6 +760,11 @@ RightMouseUpAction=[!SkinCustomMenu]
 ;;
 ;; DefaultUpdateDivider | https://docs.rainmeter.net/manual/skins/rainmeter-section/#DefaultUpdateDivider
 ;;
+
+
+;; ================
+;;     Measures    
+;; ================
 
 
 [sWebParser]
@@ -774,9 +785,9 @@ Header4=Connection: close
 UserAgent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:118.0) Gecko/20100101 Firefox/118.0
 UpdateDivider=1
 UpdateRate=60
-FinishAction=[!SetOption Label2 Text "%1"][!UpdateMeterGroup gLabel][!UpdateMeasure aUpdateBackground]
-OnConnectErrorAction=[!SetOption Label2 Text "Network connection error. Unable to open url."][!UpdateMeter Label2][!UpdateMeasure aUpdateBackground]
-OnRegExpErrorAction=[!SetOption Label2 Text "Regular expression error. Failed to parse the web page."][!UpdateMeter Label2][!UpdateMeasure aUpdateBackground]
+FinishAction=[!UpdateMeasure sLastCheckedAt][!SetOption Label2 Text "%1"][!UpdateMeterGroup gLabel][!UpdateMeasure aUpdateBackground]
+OnConnectErrorAction=[!UpdateMeasure sLastCheckedAt][!SetOption Label2 Text "Network connection error. Unable to open url."][!UpdateMeter Label2][!UpdateMeasure aUpdateBackground]
+OnRegExpErrorAction=[!UpdateMeasure sLastCheckedAt][!SetOption Label2 Text "Regular expression error. Failed to parse the web page."][!UpdateMeter Label2][!UpdateMeasure aUpdateBackground]
 
 ;;
 ;; Notes: UpdateRate option
@@ -816,7 +827,7 @@ URL=[sWebParser]
 StringIndex=2
 RegExp=\[[^\]]+\]
 RegExpSubstitute=1
-Substitute="<[^>]+?>":"", " {2,}":" ", "\A(?(?=\[\N+\]\z)(*FAIL)|[\s\S]+)":""
+Substitute="<[^>]+>":"", " {2,}":" ", "\A(?(?=\[\N+\]\z)(*FAIL)|[\s\S]+)":""
 
 
 ;;
@@ -840,7 +851,7 @@ Measure=WebParser
 URL=[sWebParser]
 StringIndex=3
 RegExpSubstitute=1
-Substitute='"luna-pos">\K[^<]+':"", "<[^>]+?>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
+Substitute='"luna-pos">\K[^<]+':"", "<[^>]+>":"", "\A\s+":"", "\A[\s\S]*\S\K\s*\z":""
 
 
 ;;
@@ -881,9 +892,10 @@ Substitute='(?i)\A(?(?=https:\/\/www\.dictionary\.com\/browse\/[^"\s<>]+\z)(*FAI
 ;; (?(condition)yes-pattern|no-pattern)
 ;; (?=...)  positive look ahead
 ;; (?!...)  negative look ahead
+;; (?:...)  non-capturing group
 ;;
 ;; @description about (?siU)
-;;   s modifier: single line. Dot matches newline characters
+;;   s modifier: single line. Dot `.` matches newline characters
 ;;   i modifier: insensitive. Case insensitive match (ignores case of [a-zA-Z])
 ;;   U modifier: Ungreedy. The match becomes lazy by default. Now a ? following a quantifier makes it greedy
 ;;
@@ -891,23 +903,21 @@ Substitute='(?i)\A(?(?=https:\/\/www\.dictionary\.com\/browse\/[^"\s<>]+\z)(*FAI
 ;;   > `[\s\S]+` is equivalent to `(?s).+`
 ;;
 ;; 1. Removing html tags.
-;;    "<[^>]+?>":""    (better than "(?s)<.+?>":""  "<[\s\S]+?>":"")
+;;    "<[^>]+>":""    (better than "(?s)<.+?>":""  "<[\s\S]+?>":"")
 ;;
 ;; 2. Trimming whitespace characters at the beginning of the string.
 ;;    "\A\s+":""
 ;;
-;; 3. Trimming whitespace characters at the end of the string. | https://regex101.com/r/IcCySb/2
-;;    "\A[\s\S]*\S\K\s*\z":""    (better than "\s+$":"")
-;;    "\A(?(?=\s+\z)\s+\z|[\s\S]*\S\K\s*\z)":""
+;; 3. Trimming whitespace characters at the end of the string. | https://regex101.com/r/IcCySb/5
+;;    "\A(?:\s+|[\s\S]*\S\K\s*)\z":""    (much better than "\s+$":"")
 ;;
 ;; 4. Replace the whole string with blank (empty string) if the string contains `<` or `>` (possibly html tags).
-;;    "\A(?(?=[^<>]*[<>])[\s\S]+|(*FAIL))":""
+;;    "\A(?(?=[^<>]*[<>])[\s\S]+|(*FAIL))":""    ("\A(?(?=[^<>]*\z)(*FAIL)|[\s\S]+)":"" causes unnecessary backtracking.)
 ;;
 ;; 5. Replace the whole string with blank (empty string) if the string contains a new line character.
-;;    "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""
+;;    "\A(?(?=\N+\z)(*FAIL)|[\s\S]+)":""    ("\A(?(?=[^\n]+\z)(*FAIL)|[\s\S]+)":"" causes unnecessary backtracking.)
 ;;
 ;; 6. Replace the whole string with blank (empty string) if the string is not a valid url.
-;;    '\A(?(?=https?:\/\/[^"\s<>]+\z)(*FAIL)|[\s\S]+)':""
 ;;    '\A(?(?=https?:\/\/example\.com\/path[^"\s<>]*\z)(*FAIL)|[\s\S]+)':""
 ;;
 ;; @see  Measure substitute    | https://docs.rainmeter.net/manual/measures/general-options/substitute/
@@ -916,10 +926,19 @@ Substitute='(?i)\A(?(?=https:\/\/www\.dictionary\.com\/browse\/[^"\s<>]+\z)(*FAI
 ;; @see  Regex Tutorial        | https://www.rexegg.com
 ;; 
 ;; @see  Online regex testing  | https://regex101.com
-;;       1. Settings for WebParser measure RegExp option | https://regex101.com/r/5AIPKp/1
-;;       > FLAVOR: PCRE (PHP <7.3), FUNCTION: Match, REGEX FLAGS: none
-;;       2. Settings for measure Substitute option | https://regex101.com/r/5AIPKp/2
-;;       > FLAVOR: PCRE (PHP <7.3), FUNCTION: Substitution, REGEX FLAGS: global
+;;       1. Settings for WebParser measure RegExp option | https://regex101.com/r/AZUNvH/1
+;;          > FLAVOR: PCRE (PHP <7.3), FUNCTION: Match, REGEX FLAGS: none
+;;       2. Settings for measure Substitute option | https://regex101.com/r/AZUNvH/2
+;;          > FLAVOR: PCRE (PHP <7.3), FUNCTION: Substitution, REGEX FLAGS: global
+;;
+
+
+[sLastCheckedAt]
+Measure=Time
+Format=%F %T
+
+;;
+;; Time measure Format codes       | https://docs.rainmeter.net/manual/measures/time/#FormatCodes
 ;;
 
 
@@ -929,6 +948,12 @@ DynamicVariables=1
 Group=gAction
 OnUpdateAction=[!SetOption Background H "([Label1:H]+[Label2:H]+2*Trunc(#CONTENT_M#*#$#))"][!SetOption Background W "(Max([Label1:W],[Label2:W])+2*Trunc(#CONTENT_M#*#$#))"][!UpdateMeter Background][!Redraw]
 Disabled=1
+
+
+;; ================
+;;      Meters     
+;; ================
+
 
 [Background]
 Meter=Image
@@ -968,12 +993,12 @@ MeasureName=sWebParserChild4
 W=(Trunc(#CONTENT_W#*#$#))
 ClipString=2
 FontColor=CDCDCD
-FontSize=(3/4*#FONTSIZE_LABEL1#*#$#)
-Padding=(Round(17*3/4*#FONTSIZE_LABEL1#/72*#$#)),0,(Round(15*3/4*#FONTSIZE_LABEL1#/72*#$#)),(Round(11*3/4*#FONTSIZE_LABEL1#/72*#$#))
+FontSize=(0.75*#FONTSIZE_LABEL1#*#$#)
+Padding=(Round(17*0.75*#FONTSIZE_LABEL1#/72*#$#)),0,(Round(15*0.75*#FONTSIZE_LABEL1#/72*#$#)),(Round(11*0.75*#FONTSIZE_LABEL1#/72*#$#))
 Text=Loading...
 
 ;;
-;; String meter ClipString option | https://docs.rainmeter.net/manual/meters/string/#ClipString
+;; String meter ClipString | https://docs.rainmeter.net/manual/meters/string/#ClipString
 ;;
 
 ;;
