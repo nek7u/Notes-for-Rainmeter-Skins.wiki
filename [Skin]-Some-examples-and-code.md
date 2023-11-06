@@ -699,7 +699,7 @@ _end                            = nil
 
 Skin: An example of Web Scraping with WebParser. **Word of the Day** by `https://www.dictionary.com`  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/webscraping_example/webscraping.preview.png)  
-Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-10-25/WebScraping.Example.rmskin) (8 KB, GitHub.com)  
+Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-11-06/WebScraping.Example.rmskin) (8 KB, GitHub.com)  
 > 💡 Skin scaling  
 > &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling > 100% - 500%  
 
