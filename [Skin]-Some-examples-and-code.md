@@ -207,6 +207,16 @@ Download: 📦 [Demo.ImageViewer.rmskin](https://github.com/nek7u/Notes-for-Rain
 
 <p><br></p>
 
+**Meter MouseActionCursorName options**
+```ini
+[GripTop]
+Meter=Image
+MouseActionCursorName=SIZE_NS
+```
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/demo_imageviewer/win10_standard_cursor.png)
+
+<p><br></p>
+
 **Skin.ini**  
 
 ```ini
