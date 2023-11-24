@@ -2,7 +2,7 @@
 
 ### Weather.com
 
->#### Units parameter in the request `units={s|m|h|e}`
+>#### HTTP request parameter `units={s|m|h|e}`
 
 |units|s  (SI)|m  (Metric)|h  (Hybrid, en-GB)|e  (Imperial, en-US)|
 |:----------:|:----------:|:----------:|:----------:|:----------:|
