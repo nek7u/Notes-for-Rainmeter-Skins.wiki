@@ -33,7 +33,8 @@ weather.com Daily Forecast daypart
 [Pressure Unit Convertor](https://www.weather.gov/epz/wxcalc_pressureconvert)  
 [UV Index](https://en.wikipedia.org/wiki/Ultraviolet_index)  
 [List of public broadcasters by country](https://en.wikipedia.org/wiki/List_of_public_broadcasters_by_country)  
-
+[Unicode CLDR Survey Tool](https://cldr.unicode.org/index/survey-tool)  
+[Survey Tool - Speed and Acceleration for Spanish](https://st.unicode.org/cldr-apps/v#/es/SpeedAcceleration/)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
