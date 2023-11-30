@@ -709,7 +709,7 @@ _end                            = nil
 
 Skin: An example of Web Scraping with WebParser. **Word of the Day** by `https://www.dictionary.com`  
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/skin/webscraping_example/webscraping.preview.png)  
-Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-11-06/WebScraping.Example.rmskin) (8 KB, GitHub.com)  
+Download: 📦 [WebScraping.Example.rmskin](https://github.com/nek7u/Notes-for-Rainmeter-Skins/releases/download/2023-11-30/WebScraping.Example.rmskin) (8 KB, GitHub.com)  
 > 💡 Skin scaling  
 > &nbsp;&nbsp;Right-click on the skin: Menu > Settings > Skin scaling > 100% - 500%  
 
@@ -735,7 +735,7 @@ ACT1=[!DeactivateConfigGroup "#ROOTCONFIG#\@Contexts"][!WriteKeyValue Rainmeter 
 [Metadata]
 Name=WebScraping.Example
 Author=https://github.com/nek7u
-Version=2023-11-06
+Version=2023-11-30
 License=
 Information=An example of Web Scraping with WebParser.|"Word of the Day" by https://www.dictionary.com||Feel free to copy code and use it for any purposes.
 
@@ -787,11 +787,10 @@ Measure=WebParser
 ;; @debug
 URL=https://www.dictionary.com/e/word-of-the-day/
 RegExp=(?siU)<div class="otd-item-headword__word">(.+)<div class="otd-item-headword__pronunciation">(.+)<div class="otd-item-headword__word-list">.+<div class="otd-item-headword__pos">(.+)<div class="otd-item-headword__anchors">(.+)<div class="otd-socials">
-Flags=ForceReload|NoCookies|NoCacheWrite
-Header=Cache-Control: no-store
-Header2=DNT: 1
-Header3=Sec-GPC: 1
-Header4=Connection: close
+Flags=Resync|NoCookies
+Header=DNT: 1
+Header2=Sec-GPC: 1
+Header3=Connection: close
 UserAgent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:118.0) Gecko/20100101 Firefox/118.0
 UpdateDivider=1
 UpdateRate=60
