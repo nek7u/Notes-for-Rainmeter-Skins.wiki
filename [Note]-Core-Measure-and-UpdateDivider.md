@@ -2,6 +2,10 @@
 
 <img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/note/core_measure/skin_update_cycle.svg" width="80%" />
 
+<p><br></p>
+
+**Skin Type and Core Measures**  
+
 
 Skin Type|Skin Update|Core Measure|Trigger Action
 :-|:-|:-|:-
