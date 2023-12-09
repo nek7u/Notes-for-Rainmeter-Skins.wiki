@@ -1,5 +1,7 @@
 <p><br></p>
 
+![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/note/core_measure/skin_update_cycle.svg)
+
 <img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/note/core_measure/skin_update_cycle.svg" width="75%" />
 
 
