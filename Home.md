@@ -11,7 +11,7 @@ DefaultUpdateDivider=-1
 AccurateText=1
 MouseActionCursor=0
 ```
-### [Rainmeter]
+**[Rainmeter]**  
 [Rainmeter Documentation](https://docs.rainmeter.net/)  
 [How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774) - Rainmeter Forum  
 [About a `Update=1000`](https://forum.rainmeter.net/viewtopic.php?t=28548#p148890) - Rainmeter Forum  
