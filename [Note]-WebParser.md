@@ -1,11 +1,13 @@
+### WebParser RegExp option
+
 ```ini
 [MeasureParent]
 Measure=WebParser
 URL=https://example.com/
-RegExp=^[\s\S]*$
+RegExp=\A[\s\S]*\z
 ```
 
-### `.*` and `.+` are greedy by default.
+**`.*` and `.+` are greedy by default.**
 Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by <https://regex101.com/>  
 |RegExp|-|match|steps|
 |:--|:--:|:--|:--:|
@@ -23,13 +25,17 @@ Test string `ABCDEFGHIJKLMNOPQRSTUVWXYZ` by <https://regex101.com/>
 > **a+**: One or more of a  
 > **U** modifier: Ungreedy. The match becomes lazy by default. Now a ? following a quantifier makes it greedy  
 
-### What is the best regular expressions for WebaParser measure to fetch a whole contents?
-#### 1. Online tool for testing
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
+
+
+**What is the best regular expressions for WebaParser measure to fetch a whole contents?**
+
+1. Online tool for testing
 [https://regex101.com/](https://regex101.com/)  
 FLAVOR `PCRE(PHP <7.3)` FUNCTION `Match` REGEX FLAGS `none`  
 > [PCRE in the Rainmeter](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/pcre.h) not PCRE2  
 
-#### 2. Sample text
+2. Sample text
 (300 byte, LF)  
 ```txt
 Rainmeter allows you to display customizable skins on your desktop, from hardware usage meters to fully functional audio visualizers.
@@ -40,7 +46,7 @@ Rainmeter is open source software distributed free of charge under the terms of 
 xyz
 ```
 
-#### 3. Results
+3. Results
 
 **Capture with `()`** and **Non-Capture**
 |RegExp|steps||RegExp|steps|
@@ -51,8 +57,8 @@ xyz
 |`(?s)^(.*?)$`|607||`(?s)^.*?$`|305|
 |`^([\s\S]*)$`|6||`^[\s\S]*$`|4|
 |`^([\s\S]*?)$`|606||`^[\s\S]*?$`|304|
-|`\A([\s\S]*)\Z`|6||`\A[\s\S]*\Z`|4|
-|`\A([\s\S]*?)\Z`|606||`\A[\s\S]*?\Z`|304|
+|`\A([\s\S]*)\z`|6||`\A[\s\S]*\z`|4|
+|`\A([\s\S]*?)\z`|606||`\A[\s\S]*?\z`|304|
 |`([\s\S]*)`|4||`[\s\S]*`|2|
 |`(?s)(?(?=.)(.+))`|10||`(?s)(?(?=.).+)`|8|
 |`(?s)^(?(?=.)(.+))$`|12||`(?s)^(?(?=.).+)$`|10|
@@ -71,12 +77,13 @@ Basically, it desn't be required to use the capture expression `()` in the WebPa
 [MeasureParent]
 Measure=WebParser
 URL=https://example.com/
-RegExp=^[\s\S]*$
+RegExp=\A[\s\S]*\z
 ```
 
-#### 4. References
+4. References
 > [PCRE Regex Cheatsheet](https://www.debuggex.com/cheatsheet/regex/pcre)  
 > [WebParser measure](https://docs.rainmeter.net/manual/measures/webparser/), [Resources for regular expressions](https://docs.rainmeter.net/manual/skins/option-types/#Resources) - Rainmeter Docs  
 > [PCRE backreference (backtrack|backtracking)](https://www.google.com/search?q=PCRE%20backreference%20(backtrack|backtracking)&hl=en&nfpr=1&lr=lang_en) - Google search   
 
 
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
