@@ -9,8 +9,7 @@ Requires `Download=1` option to use this mode.
 Name|Value
 :-|:-
 Options|URL, UpdateRate, <br>Download, DownloadFile, ProxyServer, <br>FinishAction, OnConnectErrorAction, OnDownloadErrorAction
-Http Request Headers|HTTP Command: GET<br>URI:          /<br>HTTP Version: HTTP/1.1<br>User-Agent:   Rainmeter WebParser plugin<br>Host:         example.com
-
+Http Request Headers|HTTP Command:    GET<br>URI:             /<br>HTTP Version:    HTTP/1.1<br>Accept:          */*<br>UA-CPU:          AMD64<br>Accept-Encoding: gzip, deflate<br>User-Agent:      Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 10.0; Win64; x64; Trident/7.0)<br>Host:            example.com<br>Connection:      Keep-Alive
 
 <p><br></p>
 
@@ -21,7 +20,8 @@ Requires `RegExp=...` option to use this mode.
 Name|Value
 :-|:-
 Options|URL, UpdateRate, <br>RegExp, StringIndex, StringIndex2, DecodeCharacterReference, DecodeCodePoints, <br>Debug, Debug2File, ErrorString, LogSubstringErrors, CodePage, ProxyServer, UserAgent, Header, Flags, ForceReload, <br>FinishAction, OnConnectErrorAction, OnRegExpErrorAction
-Http Request Headers|HTTP Command:    GET<br>URI:             /<br>HTTP Version:    HTTP/1.1<br>Accept:          */*<br>UA-CPU:          AMD64<br>Accept-Encoding: gzip, deflate<br>User-Agent:      Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 10.0; Win64; x64; Trident/7.0)<br>Host:            example.com<br>Connection:      Keep-Alive
+Http Request Headers|HTTP Command: GET<br>URI:          /<br>HTTP Version: HTTP/1.1<br>User-Agent:   Rainmeter WebParser plugin<br>Host:         example.com
+
 
 
 <p><br></p>
