@@ -30,7 +30,7 @@ HTTP Request Method|GET
 HTTP Version|HTTP/1.1
 HTTP Request Headers|User-Agent:   Rainmeter WebParser plugin<br>Host:         example.com
 
-* wininet cache location is `C:\Users\%UserName%\AppData\Local\Microsoft\Windows\INetCache`.  
+* wininet cache location is `C:\Users\%UserName%\AppData\Local\Microsoft\Windows\INetCache`  
 * WebParser cache location is `C:\Users\%UserName%\AppData\Local\Temp\Rainmeter-Cache`  
 * You can not use `Accept-Encoding` header.  
 
