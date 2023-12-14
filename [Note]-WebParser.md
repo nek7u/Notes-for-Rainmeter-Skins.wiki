@@ -14,7 +14,7 @@ HTTP Version|HTTP/1.1
 HTTP Request Headers|Accept:          \*/\*<br>UA-CPU:          AMD64<br>Accept-Encoding: gzip, deflate<br>User-Agent:      Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 10.0; Win64; x64; Trident/7.0)<br>Host:            example.com<br>Connection:      Keep-Alive
 
 * You can not modify any http request headers  
-* `Accept-Encoding: gzip, deflate` header is useful for reducing network traffic  
+* `Accept-Encoding: gzip, deflate` header is useful for reducing server side network traffic  
 
 
 <p><br></p>
