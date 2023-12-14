@@ -19,7 +19,7 @@ Requires `RegExp=...` option to use this mode.
 
 Name|Value
 :-|:-
-Options|URL, UpdateRate, <br>RegExp, StringIndex, StringIndex2, DecodeCharacterReference, DecodeCodePoints, <br>Debug, Debug2File, ErrorString, LogSubstringErrors, CodePage, ProxyServer, UserAgent, Header, Flags, ForceReload, <br>FinishAction, OnConnectErrorAction, OnRegExpErrorAction
+Options|URL, UpdateRate, <br>RegExp, StringIndex, StringIndex2, DecodeCharacterReference, DecodeCodePoints, <br>Debug, Debug2File, ErrorString, LogSubstringErrors, CodePage, ProxyServer, <br>UserAgent, Header, Flags, ForceReload, <br>FinishAction, OnConnectErrorAction, OnRegExpErrorAction
 Http Request Headers|HTTP Command: GET<br>URI:          /<br>HTTP Version: HTTP/1.1<br>User-Agent:   Rainmeter WebParser plugin<br>Host:         example.com
 
 
