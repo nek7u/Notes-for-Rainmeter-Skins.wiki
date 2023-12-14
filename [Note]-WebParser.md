@@ -13,8 +13,8 @@ HTTP Command|GET
 HTTP Version|HTTP/1.1
 HTTP Request Headers|Accept:          \*/\*<br>UA-CPU:          AMD64<br>Accept-Encoding: gzip, deflate<br>User-Agent:      Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 10.0; Win64; x64; Trident/7.0)<br>Host:            example.com<br>Connection:      Keep-Alive
 
-* You can not set any http request headers  
-* `Accept-Encoding: gzip, deflate` header is useful for reducing server side network traffic  
+* You can not set any http request headers.  
+* `Accept-Encoding: gzip, deflate` header is useful for reducing server side network traffic.  
 
 
 <p><br></p>
@@ -30,14 +30,18 @@ HTTP Command|GET
 HTTP Version|HTTP/1.1
 HTTP Request Headers|User-Agent:   Rainmeter WebParser plugin<br>Host:         example.com
 
+* wininet cache location is `C:\Users\%UserName%\AppData\Local\Microsoft\Windows\INetCache`.  
+* WebParser cache location is `C:\Users\%UserName%\AppData\Local\Temp\Rainmeter-Cache`  
+* You can not use `Accept-Encoding` header.  
 
 
 <p><br></p>
 
-> Cache Location: `C:\Users\%UserName%\AppData\Local\Microsoft\Windows\INetCache`  
+
+
 > [WebParser measure](https://docs.rainmeter.net/manual/measures/webparser/) (Rainmeter Documentation)  
 > [wininet.h](https://learn.microsoft.com/windows/win32/api/wininet/), [InternetOpenUrlA function](https://learn.microsoft.com/windows/win32/api/Wininet/nf-wininet-internetopenurla) (Microsoft Learn)  
-
+> [HTTP Headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers) (MDN Web Docs)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
