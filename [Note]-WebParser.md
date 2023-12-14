@@ -50,7 +50,9 @@ OnConnectErrorAction=...
 OnRegExpErrorAction=...
 FinishAction=...
 ```
-**Why should it be set `Header=Connection: close` option?**  
+**Q. Why should it be set `Header=Connection: close` option?**  
+**A. Setting `Header=Connection: close` on a WebParser measure is nice for HTTP 1.1 server and client.**  
+
 > The **Connection** general header controls whether the network connection stays open after the current transaction finishes. If the value sent is `keep-alive`, the connection is persistent and not closed, allowing for subsequent requests to the same server to be done. - [HTTP Header Connection](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Connection) (MDN Web Docs)  
 
 * HTTP Header `Connection` would be set as both request header and response header.  
@@ -61,7 +63,7 @@ FinishAction=...
 1. If `Header=Connection: close` is NOT set on the WebParser measure, the network connection (TCP) is kept 60 - 100 seconds from the last transaction.  
 2. If `Header=Connection: close` is set on the WebParser measure, the network connection (TCP) is immediately disconnected after the last transaction.
 
-**Setting `Header=Connection: close` on a WebParser measure is nice for HTTP 1.1 server and client.**  
+
 
 <p><br></p>
 
