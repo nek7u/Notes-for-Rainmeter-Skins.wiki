@@ -4,7 +4,7 @@
 
 #### **Downloader Mode**  
 
-Requires `Download=1` option to use this mode.  
+Requires `Download=1` option to use **Downloader mode**.  
 
 Name|Value
 :-|:-
@@ -13,7 +13,7 @@ HTTP Request Method|GET
 HTTP Version|HTTP/1.1
 HTTP Request Headers|Accept:          \*/\*<br>UA-CPU:          AMD64<br>Accept-Encoding: gzip, deflate<br>User-Agent:      Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 10.0; Win64; x64; Trident/7.0)<br>Host:            example.com<br>Connection:      Keep-Alive
 
-* You can not set any http request headers.  
+* We can not set any http request headers.  
 * `Accept-Encoding: gzip, deflate` header is useful for reducing server side network traffic.  
 
 
@@ -21,7 +21,7 @@ HTTP Request Headers|Accept:          \*/\*<br>UA-CPU:          AMD64<br>Accept-
 
 #### **Parser Mode**  
 
-Requires `RegExp=...` option to use this mode.  
+Requires `RegExp=...` option to use **Parser mode**.  
 
 Name|Value
 :-|:-
@@ -30,9 +30,9 @@ HTTP Request Method|GET
 HTTP Version|HTTP/1.1
 HTTP Request Headers|User-Agent:   Rainmeter WebParser plugin<br>Host:         example.com
 
-* wininet cache location is `C:\Users\%UserName%\AppData\Local\Microsoft\Windows\INetCache`  
-* WebParser cache location is `C:\Users\%UserName%\AppData\Local\Temp\Rainmeter-Cache`  
-* You can not use `Accept-Encoding` header.  
+* [wininet](https://learn.microsoft.com/windows/win32/api/wininet/) cache location is `C:\Users\%UserName%\AppData\Local\Microsoft\Windows\INetCache`  
+* [WebParser](https://docs.rainmeter.net/manual/measures/webparser/) cache location is `C:\Users\%UserName%\AppData\Local\Temp\Rainmeter-Cache`  
+* We can not use `Accept-Encoding` header.  
 
 <p><br></p>
 
@@ -42,14 +42,18 @@ Measure=WebParser
 URL=https://www.example.com/
 RegExp=\A[\s\S]*\z
 Flags=Resync | NoCookies
-Header=DNT: 1
-Header2=Sec-GPC: 1
-Header3=Connection: close
+Header=Connection: close
+Header2=DNT: 1
+Header3=Sec-GPC: 1
 UserAgent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/120.0
 OnConnectErrorAction=...
 OnRegExpErrorAction=...
 FinishAction=...
 ```
+**Why should it be set `Header=Connection: close` option?**  
+> The **Connection** general header controls whether the network connection stays open after the current transaction finishes. If the value sent is `keep-alive`, the connection is persistent and not closed, allowing for subsequent requests to the same server to be done. - [HTTP Header Connection](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Connection) (MDN Web Docs)  
+
+
 
 <p><br></p>
 
