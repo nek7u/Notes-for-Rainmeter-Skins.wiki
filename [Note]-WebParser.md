@@ -8,7 +8,7 @@ Requires `Download=1` option to use this mode.
 
 Name|Value
 :-|:-
-Available options|URL, UpdateRate, <br>Download, DownloadFile, ProxyServer, <br>FinishAction, OnConnectErrorAction, OnDownloadErrorAction
+Available options|URL, UpdateRate, <br>Download, DownloadFile, ProxyServer, <br>FinishAction, OnConnectErrorAction, OnDownloadErrorAction, <br>[General Measure Options](https://docs.rainmeter.net/manual/measures/general-options/)
 HTTP Request Method|GET
 HTTP Version|HTTP/1.1
 HTTP Request Headers|Accept:          \*/\*<br>UA-CPU:          AMD64<br>Accept-Encoding: gzip, deflate<br>User-Agent:      Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 10.0; Win64; x64; Trident/7.0)<br>Host:            example.com<br>Connection:      Keep-Alive
@@ -25,7 +25,7 @@ Requires `RegExp=...` option to use this mode.
 
 Name|Value
 :-|:-
-Available options|URL, UpdateRate, <br>RegExp, StringIndex, StringIndex2, DecodeCharacterReference, DecodeCodePoints, <br>Debug, Debug2File, ErrorString, LogSubstringErrors, CodePage, ProxyServer, <br>UserAgent, Header, Flags, ForceReload, <br>FinishAction, OnConnectErrorAction, OnRegExpErrorAction
+Available options|URL, UpdateRate, <br>RegExp, StringIndex, StringIndex2, DecodeCharacterReference, DecodeCodePoints, <br>Debug, Debug2File, ErrorString, LogSubstringErrors, CodePage, ProxyServer, <br>UserAgent, Header, Flags, ForceReload, <br>FinishAction, OnConnectErrorAction, OnRegExpErrorAction, <br>[General Measure Options](https://docs.rainmeter.net/manual/measures/general-options/)
 HTTP Request Method|GET
 HTTP Version|HTTP/1.1
 HTTP Request Headers|User-Agent:   Rainmeter WebParser plugin<br>Host:         example.com
