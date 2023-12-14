@@ -34,6 +34,22 @@ HTTP Request Headers|User-Agent:   Rainmeter WebParser plugin<br>Host:         e
 * WebParser cache location is `C:\Users\%UserName%\AppData\Local\Temp\Rainmeter-Cache`  
 * You can not use `Accept-Encoding` header.  
 
+<p><br></p>
+
+```ini
+[sWebParser]
+Measure=WebParser
+URL=https://www.example.com/
+RegExp=\A[\s\S]*\z
+Flags=Resync | NoCookies
+Header=DNT: 1
+Header2=Sec-GPC: 1
+Header3=Connection: close
+UserAgent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/120.0
+OnConnectErrorAction=...
+OnRegExpErrorAction=...
+FinishAction=...
+```
 
 <p><br></p>
 
