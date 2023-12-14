@@ -2,7 +2,7 @@
 
 <br>
 
-> **Downloader Mode**  
+#### **Downloader Mode**  
 
 Requires `Download=1` option to use this mode.  
 
@@ -13,7 +13,7 @@ Http Request Headers|HTTP Command:    GET<br>URI:             /<br>HTTP Version:
 
 <p><br></p>
 
-> **Parser Mode**  
+#### **Parser Mode**  
 
 Requires `RegExp=...` option to use this mode.  
 
