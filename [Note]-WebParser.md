@@ -13,7 +13,7 @@ HTTP Request Method|GET
 HTTP Version|HTTP/1.1
 HTTP Request Headers|Accept:          \*/\*<br>UA-CPU:          AMD64<br>Accept-Encoding: gzip, deflate<br>User-Agent:      Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 10.0; Win64; x64; Trident/7.0)<br>Host:            example.com<br>Connection:      Keep-Alive
 
-* We can not set any http request headers.  
+* We can not set any HTTP request headers.  
 * `Accept-Encoding: gzip, deflate` header is useful for reducing server side network traffic.  
 
 
@@ -32,7 +32,7 @@ HTTP Request Headers|User-Agent:   Rainmeter WebParser plugin<br>Host:         e
 
 * [wininet](https://learn.microsoft.com/windows/win32/api/wininet/) cache location is `C:\Users\%UserName%\AppData\Local\Microsoft\Windows\INetCache`  
 * [WebParser](https://docs.rainmeter.net/manual/measures/webparser/) cache location is `C:\Users\%UserName%\AppData\Local\Temp\Rainmeter-Cache`  
-* We can not use `Accept-Encoding` header.  
+* We can set HTTP request [headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers) excepting [`Accept-Encoding`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept-Encoding) header. WebParser can not parse a encoded data.  
 
 <p><br></p>
 
