@@ -15,6 +15,7 @@ HTTP Request Headers|Accept:          \*/\*<br>UA-CPU:          AMD64<br>Accept-
 
 * We can not set any HTTP request headers.  
 * `Accept-Encoding: gzip, deflate` header is useful for reducing server side network traffic.  
+* `User-Agent` and `UA-CPU` depend on the environment.  
 
 
 <p><br></p>
