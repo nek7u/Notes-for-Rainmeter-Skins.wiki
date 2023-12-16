@@ -53,7 +53,7 @@ FinishAction=...
 ```
 **Q. Why should it be set `Header=Connection: close` option?**  
 **A. Setting `Header=Connection: close` on a WebParser measure is nice for HTTP/1.1 server and client.**  
-* If `Connection: close` header is NOT set on the WebParser measure, the network connection (TCP) will be kept 60 - 100 seconds from the last transaction.  
+* If `Connection: close` header is NOT set on the WebParser measure, the HTTP will be adopted a `keep-alive` mode. The network connection (TCP) will be kept 60 - 100 seconds from the last transaction.  
 * If `Connection: close` header is set on the WebParser measure, the network connection (TCP) will be immediately disconnected after the last transaction.  
 
 <p><br></p>
@@ -62,7 +62,7 @@ FinishAction=...
 
 * HTTP Header `Connection` would be set as both request header and response header.  
 * HTTP Header `Connection: keep-alive` is set  by default in HTTP/1.1 servers.  
-* HTTP Header `Connection: keep-alive` is used for a web browser. (html, css, image, script etc. are transferred in same connection)  
+* HTTP Header `Connection: keep-alive` is used for a web browser. (html, css, image, script etc. are transferred in the same connection)  
 
 
 
