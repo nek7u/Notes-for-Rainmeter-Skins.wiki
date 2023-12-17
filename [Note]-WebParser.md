@@ -51,8 +51,8 @@ OnConnectErrorAction=...
 OnRegExpErrorAction=...
 FinishAction=...
 ```
-**Q. Why should it be set `Header=Connection: close` option?**  
-**A. Setting `Header=Connection: close` on a WebParser measure is nice to HTTP/1.1 server and client.**  
+**Q. Why should it be set `Connection: close` header?**  
+**A. Setting header `Connection: close` on a WebParser measure is nice to HTTP/1.1 server and client.**  
 * If `Connection: close` header is NOT set on the WebParser measure, `keep-alive` mode is adopted by default. The network connection (TCP) will be kept 60 - 100 seconds from the last transaction.  
 * If `Connection: close` header is set on the WebParser measure, the network connection (TCP) will be immediately disconnected after the last transaction.  
 
