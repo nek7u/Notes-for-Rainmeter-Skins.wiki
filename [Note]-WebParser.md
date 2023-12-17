@@ -62,7 +62,7 @@ FinishAction=...
 
 * HTTP Header `Connection` would be set as both request header and response header.  
 * HTTP Header `Connection: keep-alive` is set  by default in HTTP/1.1 servers.  
-* HTTP Header `Connection: keep-alive` is used for a web browser. (html, css, image, script etc. are transferred in the same connection)  
+* HTTP Header `Connection: keep-alive` mechanism is designed for a web browser. (html, css, image, script etc. are transferred in the same connection)  
 
 
 
