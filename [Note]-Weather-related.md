@@ -2,7 +2,7 @@
 
 ### Weather.com
 
->#### HTTP request parameter `units={s|m|h|e}`
+> **HTTP request parameter `units={s|m|h|e}`**  
 
 |units|s  (SI)|m  (Metric)|h  (Hybrid, en-GB)|e  (Imperial, en-US)|
 |:----------:|:----------:|:----------:|:----------:|:----------:|
@@ -16,7 +16,7 @@
 |Precip. Rain|**mm**  (Millimeters)|**mm**  (Millimeters)|**mm**  (Millimeters)|**in**  (Inches)|
 |Precip. Snow|**cm**  (Centimeters)|**cm**  (Centimeters)|**cm**  (Centimeters)|**in**  (Inches)|
 
->#### Time Periods
+> **Time Periods**  
 weather.com Daily Forecast daypart
 |dayOrNight|Local Standard Time|
 |:------:|:------:|
