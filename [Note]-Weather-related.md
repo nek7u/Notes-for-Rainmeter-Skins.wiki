@@ -18,6 +18,7 @@
 
 > **Time Periods**  
 weather.com Daily Forecast daypart
+
 |dayOrNight|Local Standard Time|
 |:------:|:------:|
 |D|07:00-19:00|
