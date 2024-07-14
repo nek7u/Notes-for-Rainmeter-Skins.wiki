@@ -54,5 +54,6 @@ string.find, string.match, string.gmatch, string.gsub
 To make `^$()%.[]*+-?` literal use `%` like `%^`.
 
 > [Patterns Tutorial](http://lua-users.org/wiki/PatternsTutorial)  
+> [Frontier Pattern](http://lua-users.org/cgi-bin/wiki.pl?action=search&string=FrontierPattern&body=1)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/arrow_up.svg" /></a></p>
