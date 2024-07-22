@@ -4,7 +4,7 @@
 
 #### **Downloader Mode**  
 
-Requires `Download=1` option to use **Downloader mode**.  
+Requires `Download=1` option is set and `RegExp=...` option is **not** set to use **Downloader mode**.  
 
 Name|Value
 :-|:-
