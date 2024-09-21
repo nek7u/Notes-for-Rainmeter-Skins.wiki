@@ -11,10 +11,32 @@ DefaultUpdateDivider=-1
 AccurateText=1
 MouseActionCursor=0
 ```
+
+<p><br></p>
+
+<img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/note/core_measure/skin_update_cycle.svg" width="80%" />
+
+<p><br></p>
+
+**Skin Type and Core Measures**  
+
+
+Skin Type|Skin Update|Core Measure|Trigger Action
+:-|:-|:-|:-
+Date and Time|`Update=1000`|[Time](https://docs.rainmeter.net/manual/measures/time/)|[OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction)
+Weather|`Update=60000`|[WebParser](https://docs.rainmeter.net/manual/measures/webparser/)|[FinishAction](https://docs.rainmeter.net/manual/measures/webparser/#FinishAction)
+Web Feed|`Update=60000`|[WebParser](https://docs.rainmeter.net/manual/measures/webparser/)|[FinishAction](https://docs.rainmeter.net/manual/measures/webparser/#FinishAction)
+
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
+
+
 **[Rainmeter]**  
 [Rainmeter Documentation](https://docs.rainmeter.net/)  
 [How a skin is updated](https://forum.rainmeter.net/viewtopic.php?t=34774) - Rainmeter Forum  
 [About a `Update=1000`](https://forum.rainmeter.net/viewtopic.php?t=28548#p148890) - Rainmeter Forum  
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 
 
