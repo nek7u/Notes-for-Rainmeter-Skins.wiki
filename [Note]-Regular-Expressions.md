@@ -55,13 +55,13 @@ Link|Description
 ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/tips/regular-expressions/regex101.webparser.regexp.png)  
 
 * WebParser measure [RegExp](https://docs.rainmeter.net/manual/measures/webparser/#RegExp) option<br>
-regex101 [settings](https://regex101.com/r/AZUNvH/1): FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `none`
+regex101 [settings](https://regex101.com/r/AZUNvH/1): FLAVOR `PCRE (PHP <7.3)` FUNCTION `Match` REGEX FLAGS `none`
 * Measure [IfMatch](https://docs.rainmeter.net/manual/measures/general-options/ifmatchactions/#IfMatch) option<br>
-regex101 [settings](https://regex101.com/r/AZUNvH/1): FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `none`
+regex101 [settings](https://regex101.com/r/AZUNvH/1): FLAVOR `PCRE (PHP <7.3)` FUNCTION `Match` REGEX FLAGS `none`
 * Measure [Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) option<br>
-regex101 [settings](https://regex101.com/r/AZUNvH/2): FLAVOR `PCRE (PHP <7.3)` Function `Substitution` REGEX FLAGS `global`
+regex101 [settings](https://regex101.com/r/AZUNvH/2): FLAVOR `PCRE (PHP <7.3)` FUNCTION `Substitution` REGEX FLAGS `global`
 * String meter [InlinePattern](https://docs.rainmeter.net/manual/meters/string/inline/#InlinePattern) option<br>
-regex101 [settings](https://regex101.com/r/AZUNvH/3): FLAVOR `PCRE (PHP <7.3)` Function `Match` REGEX FLAGS `global`
+regex101 [settings](https://regex101.com/r/AZUNvH/3): FLAVOR `PCRE (PHP <7.3)` FUNCTION `Match` REGEX FLAGS `global`
 
 > 💡 These settings are not exactry same with Rainmeter's behavior.  
 > rainmeter/Library/[Measure.cpp](https://github.com/rainmeter/rainmeter/blob/cfb214594488630ac5717e273c793fe3cc6f9eab/Library/Measure.cpp#L237)  
@@ -77,7 +77,7 @@ end
 > **TEST STRING** `1234ABCD`  
 > **REGULAR EXPRESSION** `^\d`  
 > 
-> * regex101 settings: FLAVOR `PCRE (PHP <7.3)` Function `Substitution` REGEX FLAGS `global`  
+> * regex101 settings: FLAVOR `PCRE (PHP <7.3)` FUNCTION `Substitution` REGEX FLAGS `global`  
 > **RESULT** `234ABCD`
 > 
 > * Rainmeter Measure Substitute: `RegExpSubstitute=1` `Substitute="^\d":""`  
