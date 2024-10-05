@@ -14,6 +14,7 @@
 
 **Regular Expressions on Rainmeter**
 * **PCRE** [8.37](https://www.rexegg.com/pcre-doc/08.37/pcresyntax.html) (2015-04-28) - ([pcre.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/pcre.h), [config.h](https://github.com/rainmeter/rainmeter/blob/master/Library/pcre/config.h) **not PCRE2**)
+* [Differences between PCRE v8.36 and PCRE2 10.39](https://stackoverflow.com/a/73767663) - Stack Overflow  
 > PCRE 8.37 corresponds approximately with Perl 5.12, Unicode 6.3.0.  
 
 
