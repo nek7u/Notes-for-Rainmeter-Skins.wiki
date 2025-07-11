@@ -17,7 +17,7 @@
 * [Differences between PCRE v8.36 and PCRE2 10.39](https://stackoverflow.com/a/73767663) - Stack Overflow  
 > PCRE 8.37 corresponds approximately with Perl 5.12, Unicode 6.3.0.  
 
-**PCRE Metacharacters**
+**PCRE [Metacharacters](https://www.pcre.org/original/doc/html/pcrepattern.html#TOC1)**
 `\^$.[|()?*+{` (Outside square brackets), `\^-[]` (In square brackets - character class)  
 
 
