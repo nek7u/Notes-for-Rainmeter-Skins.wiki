@@ -34,6 +34,24 @@ Malgun Gothic|2048|2724|Korean
 Microsoft YaHei UI|2048|**2601**|Chinese Simplified
 Microsoft JhengHei UI|2048|**2601**|Chinese Traditional (Taiwan, Hong Kong)
 Ebrima|2048|**2781**|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
+
+<details><summary>UI Font</summary>
+
+Font|Script / Language / Country
+:-|:-
+Segoe UI|Latin, Cyrillic, Greek, Turkish, Hebrew, Arabic, Vietnamese
+Yu Gothic UI|Japanese
+Microsoft YaHei UI|Chinese Simplified
+Microsoft JhengHei UI|Chinese Traditional (Taiwan, Hong Kong)
+Malgun Gothic|Korean
+Nirmala UI|India (Hindi, Bangla, Marathi, Telugu, Tamil, etc),<br>Sri Lanka (Sinhala)
+Leelawadee UI|Thai, Cambodia (Khmer)
+Ebrima|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
+
+</details>
+
+<p><br></p>
+
 <!-- ![](https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/m/note/fonts/ascent
 .descent.svg) -->
 
