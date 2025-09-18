@@ -46,7 +46,7 @@ Microsoft JhengHei UI|Chinese Traditional (Taiwan, Hong Kong)
 Malgun Gothic|Korean
 Nirmala UI|India (Hindi, Bangla, Marathi, Telugu, Tamil, etc),<br>Sri Lanka (Sinhala)
 Leelawadee UI|Thai, Cambodia (Khmer)
-Ebrima|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
+Ebrima|Ethiopia (Amharic, Tigrinya), Eritrea (Tigrinya)
 
 </details>
 
