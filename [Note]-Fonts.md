@@ -19,7 +19,7 @@ Microsoft JhengHei UI|2048|**2601**|2080<br>1823|521<br>225|Chinese Traditional<
 Ebrima|2048|**2781**|2210<br>1638|514<br>410|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
 -->
 
-Font|EM height|Line spacing|Language / Region / Script
+Font|EM height|Line spacing|Language / Script
 :-|:-:|:-:|:-
 Segoe UI|2048|2724|Latin, Cyrillic, Greek, Turkish, Hebrew, Arabic, Vietnamese
 Segoe UI Variable|2048|2724|Latin, Cyrillic, Greek, Turkish, Hebrew, Arabic, Vietnamese
