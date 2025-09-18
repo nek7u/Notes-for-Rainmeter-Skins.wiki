@@ -37,7 +37,7 @@ Ebrima|2048|**2781**|Ethiopia (Amharic, Tigrinya),<br>Eritrea (Tigrinya)
 
 <details><summary>UI Font</summary>
 
-Font|Script / Language / Country
+Windows UI Font|Script / Language / Country
 :-|:-
 Segoe UI|Latin, Cyrillic, Greek, Turkish, Hebrew, Arabic, Vietnamese
 Yu Gothic UI|Japanese
