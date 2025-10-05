@@ -1,5 +1,5 @@
 
-**X and Y position at the skin first loading.**
+**X and Y position at the first skin loading.**
 
 <p><br></p>
 
