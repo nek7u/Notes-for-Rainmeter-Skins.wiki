@@ -9,8 +9,9 @@
 
 <p><br></p>
 
+> **Rainmeter Documentation**  
 > [Rainmeter] section [DefaultAnchorX,DefaultAnchorY](https://docs.rainmeter.net/manual/skins/rainmeter-section/defaults/#DefaultAnchorXY), [DefaultWindowX, DefaultWindowY](https://docs.rainmeter.net/manual/skins/rainmeter-section/defaults/#DefaultWindowXY) option  
-> [!SetWindowPosition](https://docs.rainmeter.net/manual/bangs/#SetWindowPosition) bang  
+> [!SetWindowPosition](https://docs.rainmeter.net/manual/bangs/#SetWindowPosition), [!SetAnchor](https://docs.rainmeter.net/manual/bangs/#SetAnchor) bang  
 
 ```ini
 [Rainmeter]
