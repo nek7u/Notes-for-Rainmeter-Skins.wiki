@@ -11,14 +11,15 @@
 
 > **Rainmeter Documentation**  
 > [Rainmeter] section [DefaultAnchorX,DefaultAnchorY](https://docs.rainmeter.net/manual/skins/rainmeter-section/defaults/#DefaultAnchorXY), [DefaultWindowX, DefaultWindowY](https://docs.rainmeter.net/manual/skins/rainmeter-section/defaults/#DefaultWindowXY) option  
-> [!SetWindowPosition](https://docs.rainmeter.net/manual/bangs/#SetWindowPosition), [!SetAnchor](https://docs.rainmeter.net/manual/bangs/#SetAnchor) bang  
+> [!SetWindowPosition](https://docs.rainmeter.net/manual/bangs/#SetWindowPosition), [!SetAnchor](https://docs.rainmeter.net/manual/bangs/#SetAnchor) bang   
+> [Monitor variables](https://docs.rainmeter.net/manual/variables/built-in-variables/#MonitorVariables)  
 
 ```ini
 [Rainmeter]
-DefaultAnchorX=
-DefaultAnchorY=
-DefaultWindowX=
-DefaultWindowY=
+; DefaultAnchorX=
+; DefaultAnchorY=
+; DefaultWindowX=
+; DefaultWindowY=
 ```
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
