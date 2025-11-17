@@ -23,10 +23,10 @@ MouseActionCursor=0
 
 Skin Type|Skin Update|Core Measure|Trigger Action
 :-|:-|:-|:-
-Date and Time|`Update=1000`|[Time](https://docs.rainmeter.net/manual/measures/time/)|[OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction)
-Weather|`Update=60000`|[WebParser](https://docs.rainmeter.net/manual/measures/webparser/)|[FinishAction](https://docs.rainmeter.net/manual/measures/webparser/#FinishAction)
-Web Feed|`Update=60000`|[WebParser](https://docs.rainmeter.net/manual/measures/webparser/)|[FinishAction](https://docs.rainmeter.net/manual/measures/webparser/#FinishAction)
-NowPlaying|`Update=1000`|[NowPlaying](https://docs.rainmeter.net/manual/measures/nowplaying/#PlayerType)<br>PlayerType=State, Position|[OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction)
+Date and Time|`Update=1000`|[Time](https://docs.rainmeter.net/manual/measures/time/)<br>`UpdateDivider=1`|[OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction)
+Weather|`Update=6000`|[WebParser](https://docs.rainmeter.net/manual/measures/webparser/)<br>`UpdateDivider=1`<br>`UpdateRate=10`|[FinishAction](https://docs.rainmeter.net/manual/measures/webparser/#FinishAction)
+Web Feed|`Update=6000`|[WebParser](https://docs.rainmeter.net/manual/measures/webparser/)<br>`UpdateDivider=1`<br>`UpdateRate=10`|[FinishAction](https://docs.rainmeter.net/manual/measures/webparser/#FinishAction)
+NowPlaying|`Update=1000`|[NowPlaying](https://docs.rainmeter.net/manual/measures/nowplaying/#PlayerType)<br>PlayerType=State, Position<br>`UpdateDivider=1`|[OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction)
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/Notes-for-Rainmeter-Skins/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
