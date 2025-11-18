@@ -24,8 +24,8 @@ MouseActionCursor=0
 Skin Type|Skin Update|Core Measure|Trigger Action
 :-|:-|:-|:-
 Date and Time|`Update=1000`|[Time](https://docs.rainmeter.net/manual/measures/time/)<br>`UpdateDivider=1`|[OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction)
-Weather|`Update=6000`|[WebParser](https://docs.rainmeter.net/manual/measures/webparser/)<br>`UpdateDivider=1`<br>`UpdateRate=10`|[FinishAction](https://docs.rainmeter.net/manual/measures/webparser/#FinishAction)
-Web Feed|`Update=6000`|[WebParser](https://docs.rainmeter.net/manual/measures/webparser/)<br>`UpdateDivider=1`<br>`UpdateRate=10`|[FinishAction](https://docs.rainmeter.net/manual/measures/webparser/#FinishAction)
+Weather|`Update=60000`|[WebParser](https://docs.rainmeter.net/manual/measures/webparser/)<br>`UpdateDivider=1`<br>`UpdateRate=10`|[FinishAction](https://docs.rainmeter.net/manual/measures/webparser/#FinishAction)
+Web Feed|`Update=60000`|[WebParser](https://docs.rainmeter.net/manual/measures/webparser/)<br>`UpdateDivider=1`<br>`UpdateRate=10`|[FinishAction](https://docs.rainmeter.net/manual/measures/webparser/#FinishAction)
 NowPlaying|`Update=1000`|[NowPlaying](https://docs.rainmeter.net/manual/measures/nowplaying/#PlayerType)<br>PlayerType=State, Position<br>`UpdateDivider=1`|[OnChangeAction](https://docs.rainmeter.net/manual/measures/general-options/#OnChangeAction)
 
 
