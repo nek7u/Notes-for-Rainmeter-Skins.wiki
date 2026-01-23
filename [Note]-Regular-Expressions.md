@@ -2,7 +2,7 @@
 * YouTube [Video](https://www.youtube.com/watch?v=EkluES9Rvak) `48:18` by O'Reilly  
 * [Learn Regex - The easy way](https://github.com/ziishaned/learn-regex/blob/master/README.md)  
 
-**Resources**  
+**Links**  
 * [REXEGG](https://www.rexegg.com)
 * [Regular-Expressions.info](https://www.regular-expressions.info)
 * Perl Compatible Regular Expressions ([PCRE](https://www.pcre.org/))
