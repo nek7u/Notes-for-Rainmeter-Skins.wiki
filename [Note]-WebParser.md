@@ -2,7 +2,7 @@
 
 <br>
 
-#### **Downloader Mode**  
+#### **Download Mode**  
 
 Requires `Download=1` option is set and `RegExp=...` option is **not** set to use **Downloader mode**.  
 
@@ -20,7 +20,7 @@ HTTP Request Headers|Accept:          \*/\*<br>UA-CPU:          AMD64<br>Accept-
 
 <p><br></p>
 
-#### **Parser Mode**  
+#### **Parse Mode (Fetch)**  
 
 Requires `RegExp=...` option to use **Parser mode**.  
 
